@@ -1,6 +1,6 @@
 # dot
 
-**17 سكربتًا حصريًا.**
+**19 سكربتًا حصريًا.**
 
 # تعليمات توزيع السكربتات
 - هذا مجلد تخطيط، ليس إذن نشر. نفذ فقط السكربتات المملوكة لمستودعك في MY-SCRIPTS.json؛ قائمة TOPIC-ALLOCATION.json للمنع من التكرار فقط.
@@ -145,3 +145,19 @@
 **Visual story:** Cool inactive empty kettle, mineral deposit macro, clean vs scaled base, illustrative mineral particles, manual; no boiling demonstration, no chemical procedure or health claims.
 
 **Source:** https://www.documents.philips.com/assets/20210504/77142089f06f45dbba6aad1e014f1116.pdf — DOT_RESERVED_PLANNING_ONLY
+
+## C110 — ليش الثلج المتراكم داخل الفريزر ممكن يزيد استهلاكه؟
+
+**English voice:** Check your freezer for frost. Moisture entering a cold freezer can freeze onto its interior. Over time, buildup takes up space and can restrict airflow. Some models defrost automatically, while others need periodic manual defrosting. Check which type you own. Follow the instructions for your model rather than scraping ice off the walls.
+
+**Visual story:** Staged empty freezer clean vs frost-coated interior; ice crystal macro; visual change in airflow clearance; model manual, separate caption overlays. No food or health claim.
+
+**Source:** https://producthelp.whirlpool.com/Refrigeration/Freezers/Product_Info/Product_Assistance/How_to_Avoid_Frost_Build_Up — DOT_RESERVED_PLANNING_ONLY
+
+## C111 — ليش الغبار على الألواح الشمسية ممكن يخفض إنتاجها؟
+
+**English voice:** Dust can block useful light. Solar panels convert arriving light into electricity, so dirt on the glass may reduce their output. The effect depends on local dust, weather, and panel design. Compare your system readings under similar conditions. If the manufacturer recommends cleaning, follow its instructions or use a qualified service. Never climb onto a roof for this check.
+
+**Visual story:** Staged ground-mounted clean and dusty solar module, macro light scattering on glass, matched before/after visual with no numeric reading, monitoring screen abstract no statistics; use qualified service. Avoid living things, rooftop climbing or sun/astronomy illustration.
+
+**Source:** https://betterbuildingssolutioncenter.energy.gov/sites/default/files/73822.pdf — DOT_RESERVED_PLANNING_ONLY

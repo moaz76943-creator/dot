@@ -788,6 +788,22 @@
       "category": "Home appliance maintenance",
       "script_sha256": "2fb86b1e263c0c74ebb97176ae7724e72e4e95c2e6be89febdbffa3af0902a81",
       "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C110",
+      "repo": "dot",
+      "title_ar": "ليش الثلج المتراكم داخل الفريزر ممكن يزيد استهلاكه؟",
+      "category": "Home energy and maintenance",
+      "script_sha256": "14215310b495207e5da192a808063dcfa44540376e6677d3e7b305e5c19a2ca6",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C111",
+      "repo": "dot",
+      "title_ar": "ليش الغبار على الألواح الشمسية ممكن يخفض إنتاجها؟",
+      "category": "Home energy and maintenance",
+      "script_sha256": "4b16f70c7a59c4ecb13fa7115edf0d111096a024f57182f93b8a1672bceed55a",
+      "state": "DOT_RESERVED"
     }
   ],
   "hold": [
