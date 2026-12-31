@@ -764,6 +764,30 @@
       "category": "Home appliance maintenance",
       "script_sha256": "f3767e654d39d89fe8d5acd5794bf0d2c2dc4d950d5bfdaba008896ce794600c",
       "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C107",
+      "repo": "dot",
+      "title_ar": "ليش شفط المكنسة بضعف لما الفلتر يتّسخ؟",
+      "category": "Home appliance maintenance",
+      "script_sha256": "192c59d833c1bf5aeab089b5802d1a8fd8a4a83c6c16009f0c4a7d00fb092ec1",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C108",
+      "repo": "dot",
+      "title_ar": "ليش الغسالة بتهتز لما تعصر الملابس؟",
+      "category": "Home appliance maintenance",
+      "script_sha256": "cfcfb9dcf623bedc898ce956e1b000aea4b145ddba7bbd40b42bd03acebc687e",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C109",
+      "repo": "dot",
+      "title_ar": "ليش بتتراكم طبقة بيضا داخل الغلاية؟",
+      "category": "Home appliance maintenance",
+      "script_sha256": "2fb86b1e263c0c74ebb97176ae7724e72e4e95c2e6be89febdbffa3af0902a81",
+      "state": "DOT_RESERVED"
     }
   ],
   "hold": [

@@ -1,6 +1,6 @@
 # dot
 
-**14 سكربتًا حصريًا.**
+**17 سكربتًا حصريًا.**
 
 # تعليمات توزيع السكربتات
 - هذا مجلد تخطيط، ليس إذن نشر. نفذ فقط السكربتات المملوكة لمستودعك في MY-SCRIPTS.json؛ قائمة TOPIC-ALLOCATION.json للمنع من التكرار فقط.
@@ -121,3 +121,27 @@
 **Visual story:** Tall dish visibly obstructs a stationary spray arm, labeled illustration; Repositioned dish leaves clear path, immediate comparison; Close up stationary nozzle shape
 
 **Source:** https://www.whirlpool.com/blog/kitchen/dishwasher-not-cleaning.html — DOT_RESERVED_PLANNING_ONLY
+
+## C107 — ليش شفط المكنسة بضعف لما الفلتر يتّسخ؟
+
+**English voice:** A vacuum needs air to move through the filter and hose. Dust can block the filter and reduce airflow, making pickup weaker. A blocked hose can cause similar trouble. Switch the vacuum off before checking it, empty the bin if needed, and clean or replace the filter only as the maker recommends. A washable filter must be completely dry before it goes back.
+
+**Visual story:** Turned-off vacuum, clean vs dust-covered filter, qualitative airflow contrast, empty bin, dry filter and model manual; no live operation or unsafe disassembly.
+
+**Source:** https://www.dyson.com/support/journey/troubleshooting/493909-01 — DOT_RESERVED_PLANNING_ONLY
+
+## C108 — ليش الغسالة بتهتز لما تعصر الملابس؟
+
+**English voice:** A washer spins wet laundry quickly to remove water. When heavy items bunch up on one side, the drum may vibrate more. An uneven floor can make the shaking worse. If a load is unbalanced, follow your model’s instructions to pause and redistribute it safely. Check that the washer is level. Persistent shaking with balanced loads may need service.
+
+**Visual story:** Inactive washer drum, staged laundry bunch vs distributed, isolated conceptual rotating weights, stable level base and manual; no live open operation or body parts.
+
+**Source:** https://www.whirlpool.com/blog/washers-and-dryers/how-to-stop-washer-shaking.html — DOT_RESERVED_PLANNING_ONLY
+
+## C109 — ليش بتتراكم طبقة بيضا داخل الغلاية؟
+
+**English voice:** When hard water heats up, dissolved minerals can form a white deposit called limescale. It can build up on the heating surface and reduce heating performance. How quickly it forms depends on your water and how often you use the kettle. Check the manual for the correct descaling method. Let the kettle cool before inspecting it.
+
+**Visual story:** Cool inactive empty kettle, mineral deposit macro, clean vs scaled base, illustrative mineral particles, manual; no boiling demonstration, no chemical procedure or health claims.
+
+**Source:** https://www.documents.philips.com/assets/20210504/77142089f06f45dbba6aad1e014f1116.pdf — DOT_RESERVED_PLANNING_ONLY
