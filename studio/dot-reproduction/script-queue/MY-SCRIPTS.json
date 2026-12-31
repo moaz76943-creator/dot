@@ -211,6 +211,22 @@
       "voice_script_en": "The same image can look different on two screens. Displays vary in how they reproduce color, and software may interpret the color information differently. Ambient light and calibration also change what you see. So a product photo is not a perfect color sample. For an important color choice, compare real samples or use a properly calibrated display.",
       "duration_target": "25-30 seconds",
       "status": "DOT_RESERVED_PLANNING_ONLY"
+    },
+    {
+      "id": "C106",
+      "category": "Home appliance maintenance",
+      "title_ar": "ليش بعض الصحون ما بتنظف؟ لا تسكّر ذراع الرش",
+      "hook_en": "Don't block the spray arm.",
+      "narration_en": "Don't block the spray arm. A dishwasher needs water to reach the plates and bowls. Tall items can obstruct the rotating spray arm. Stacked dishes can shield surfaces from the jets. Leave room between items and check that nothing obstructs the arm before starting. Follow the loading instructions for your model.",
+      "visual_story": "Tall dish visibly obstructs a stationary spray arm, labeled illustration; Repositioned dish leaves clear path, immediate comparison; Close up stationary nozzle shape; Inside rack, water paths represented conceptually without operating an open dishwasher; Two stacked dishes shield surfaces; Spaced dishes reveal surfaces; Comparison of layouts; Closed dishwasher next to loading manual, no hands",
+      "source_id": "official-source",
+      "source_url": "https://www.whirlpool.com/blog/kitchen/dishwasher-not-cleaning.html",
+      "source_status": "SOURCE_CHECKED_PLAN_ONLY_REVIEW_BEFORE_RENDER",
+      "priority": "A",
+      "priority_rank": 14,
+      "voice_script_en": "Don't block the spray arm. A dishwasher needs water to reach the plates and bowls. Tall items can obstruct the rotating spray arm. Stacked dishes can shield surfaces from the jets. Leave room between items and check that nothing obstructs the arm before starting. Follow the loading instructions for your model.",
+      "duration_target": "25-30 seconds",
+      "status": "DOT_RESERVED_PLANNING_ONLY"
     }
   ]
 }

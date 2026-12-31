@@ -1,6 +1,6 @@
 # dot
 
-**13 سكربتًا حصريًا.**
+**14 سكربتًا حصريًا.**
 
 # تعليمات توزيع السكربتات
 - هذا مجلد تخطيط، ليس إذن نشر. نفذ فقط السكربتات المملوكة لمستودعك في MY-SCRIPTS.json؛ قائمة TOPIC-ALLOCATION.json للمنع من التكرار فقط.
@@ -113,3 +113,11 @@
 **Visual story:** Two screens show same color swatch; Original physical swatch; Monitor panel macro
 
 **Source:** https://helpx.adobe.com/photoshop/desktop/adjust-color/color-profiles/color-management-in-photoshop.html — DOT_RESERVED_PLANNING_ONLY
+
+## C106 — ليش بعض الصحون ما بتنظف؟ لا تسكّر ذراع الرش
+
+**English voice:** Don't block the spray arm. A dishwasher needs water to reach the plates and bowls. Tall items can obstruct the rotating spray arm. Stacked dishes can shield surfaces from the jets. Leave room between items and check that nothing obstructs the arm before starting. Follow the loading instructions for your model.
+
+**Visual story:** Tall dish visibly obstructs a stationary spray arm, labeled illustration; Repositioned dish leaves clear path, immediate comparison; Close up stationary nozzle shape
+
+**Source:** https://www.whirlpool.com/blog/kitchen/dishwasher-not-cleaning.html — DOT_RESERVED_PLANNING_ONLY

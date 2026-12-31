@@ -756,6 +756,14 @@
       "category": "Practical technology",
       "script_sha256": "03f6eb3d4f313bdfde9689e49ea7b9b8fc6acdb969659bd5d02f08332752bb49",
       "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C106",
+      "repo": "dot",
+      "title_ar": "ليش بعض الصحون ما بتنظف؟ لا تسكّر ذراع الرش",
+      "category": "Home appliance maintenance",
+      "script_sha256": "f3767e654d39d89fe8d5acd5794bf0d2c2dc4d950d5bfdaba008896ce794600c",
+      "state": "DOT_RESERVED"
     }
   ],
   "hold": [
