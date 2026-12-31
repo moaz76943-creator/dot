@@ -1,0 +1,2 @@
+# DOT — Cultural reels studio
+A standalone, review-only, CPU-oriented reproducible visual and audio pipeline. Start with [studio/dot-reproduction/START-HERE-AR.md](studio/dot-reproduction/START-HERE-AR.md). The 100 culturally focused scripts are drafts requiring individual source and visual review; no language lessons. See approved-reels/2026-12-31 for the owner-reviewed archive when populated. Owner approval is not platform release approval. No music; no direct publishing or scheduling. Independent release gates remain mandatory.
