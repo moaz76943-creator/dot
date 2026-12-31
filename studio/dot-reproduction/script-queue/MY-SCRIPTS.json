@@ -307,6 +307,22 @@
       "voice_script_en": "Dust can block useful light. Solar panels convert arriving light into electricity, so dirt on the glass may reduce their output. The effect depends on local dust, weather, and panel design. Compare your system readings under similar conditions. If the manufacturer recommends cleaning, follow its instructions or use a qualified service. Never climb onto a roof for this check.",
       "duration_target": "25-30 seconds",
       "status": "DOT_RESERVED_PLANNING_ONLY"
+    },
+    {
+      "id": "C112",
+      "category": "Home energy and shopping literacy",
+      "title_ar": "لما تشتري لمبة، ليش لازم تشوف اللومن مش الواط؟",
+      "hook_en": "Choose brightness by lumens.",
+      "narration_en": "Choose brightness by lumens. Watts tell you how much power a bulb uses, not how much light it produces. Two different bulbs can give similar light while using different amounts of power. When shopping, find the lumen rating you need, then compare the watt ratings of compatible bulbs. Check the fitting and light color too.",
+      "visual_story": "Two inert LED/incandescent-style bulb examples and illuminated lamp scenes, equal visual brightness only as staged illustration, blank box with editable title lumens vs watts, no numeric claims or live wiring.",
+      "source_id": "official-source",
+      "source_url": "https://www.energystar.gov/products/learn-about-brightness",
+      "source_status": "SOURCE_CHECKED_PLAN_ONLY_REVIEW_BEFORE_RENDER",
+      "priority": "A",
+      "priority_rank": 20,
+      "voice_script_en": "Choose brightness by lumens. Watts tell you how much power a bulb uses, not how much light it produces. Two different bulbs can give similar light while using different amounts of power. When shopping, find the lumen rating you need, then compare the watt ratings of compatible bulbs. Check the fitting and light color too.",
+      "duration_target": "25-30 seconds",
+      "status": "DOT_RESERVED_PLANNING_ONLY"
     }
   ]
 }

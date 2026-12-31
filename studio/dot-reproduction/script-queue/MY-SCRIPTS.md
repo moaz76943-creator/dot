@@ -1,6 +1,6 @@
 # dot
 
-**19 سكربتًا حصريًا.**
+**20 سكربتًا حصريًا.**
 
 # تعليمات توزيع السكربتات
 - هذا مجلد تخطيط، ليس إذن نشر. نفذ فقط السكربتات المملوكة لمستودعك في MY-SCRIPTS.json؛ قائمة TOPIC-ALLOCATION.json للمنع من التكرار فقط.
@@ -161,3 +161,11 @@
 **Visual story:** Staged ground-mounted clean and dusty solar module, macro light scattering on glass, matched before/after visual with no numeric reading, monitoring screen abstract no statistics; use qualified service. Avoid living things, rooftop climbing or sun/astronomy illustration.
 
 **Source:** https://betterbuildingssolutioncenter.energy.gov/sites/default/files/73822.pdf — DOT_RESERVED_PLANNING_ONLY
+
+## C112 — لما تشتري لمبة، ليش لازم تشوف اللومن مش الواط؟
+
+**English voice:** Choose brightness by lumens. Watts tell you how much power a bulb uses, not how much light it produces. Two different bulbs can give similar light while using different amounts of power. When shopping, find the lumen rating you need, then compare the watt ratings of compatible bulbs. Check the fitting and light color too.
+
+**Visual story:** Two inert LED/incandescent-style bulb examples and illuminated lamp scenes, equal visual brightness only as staged illustration, blank box with editable title lumens vs watts, no numeric claims or live wiring.
+
+**Source:** https://www.energystar.gov/products/learn-about-brightness — DOT_RESERVED_PLANNING_ONLY

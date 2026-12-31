@@ -804,6 +804,14 @@
       "category": "Home energy and maintenance",
       "script_sha256": "4b16f70c7a59c4ecb13fa7115edf0d111096a024f57182f93b8a1672bceed55a",
       "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C112",
+      "repo": "dot",
+      "title_ar": "لما تشتري لمبة، ليش لازم تشوف اللومن مش الواط؟",
+      "category": "Home energy and shopping literacy",
+      "script_sha256": "08ecaa837546f5c5d819b7647c70b962948eef1077ed69a7192357c93599050c",
+      "state": "DOT_RESERVED"
     }
   ],
   "hold": [
