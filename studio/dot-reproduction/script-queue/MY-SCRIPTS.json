@@ -403,6 +403,38 @@
       "voice_script_en": "Your fridge fights the heat next door. A refrigerator has to remove heat from its interior. Placing it beside a heat source, or in direct sunlight, can make that job harder. When planning your kitchen, choose a cooler location and leave the clearances required by the manufacturer. It is a different kind of energy saving: reducing the heat the fridge must remove.",
       "duration_target": "25-30 seconds",
       "status": "DOT_RESERVED_PLANNING_ONLY"
+    },
+    {
+      "id": "C118",
+      "category": "Kitchen shopping literacy",
+      "title_ar": "كيف تعرف إذا طنجرتك مناسبة للطبخ بالحث؟",
+      "hook_en": "Test the pan with a magnet.",
+      "narration_en": "Not every metal pan works on an induction cooktop. Check the bottom with an ordinary magnet while the pan is cool. If the magnet holds firmly, the base is likely compatible. Aluminum and copper pans need a suitable magnetic base to work. Check the manufacturer label, size requirements and instructions before buying. The test can save you from buying the wrong cookware.",
+      "visual_story": "Two cool pans and a rounded magnet, one adheres to base; Matched closeup magnet on one pan vs separate from second; Unpowered smooth induction cooktop photographed at rest; Macro of layered magnetic base sample, inert model; Copper-like and steel-like pots side by side; Small magnetic base disc demonstrated as illustrative material; Blank package with separate compatibility text overlay; Final magnet on pan base beside unpowered cooker",
+      "source_id": "official-source",
+      "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16895",
+      "source_status": "SOURCE_CHECKED_PLAN_ONLY_REVIEW_BEFORE_RENDER",
+      "priority": "A",
+      "priority_rank": 26,
+      "voice_script_en": "Not every metal pan works on an induction cooktop. Check the bottom with an ordinary magnet while the pan is cool. If the magnet holds firmly, the base is likely compatible. Aluminum and copper pans need a suitable magnetic base to work. Check the manufacturer label, size requirements and instructions before buying. The test can save you from buying the wrong cookware.",
+      "duration_target": "25-30 seconds",
+      "status": "DOT_RESERVED_PLANNING_ONLY"
+    },
+    {
+      "id": "C119",
+      "category": "Water conservation",
+      "title_ar": "ليش خزان الحمام عنده زرين مختلفين؟",
+      "hook_en": "These buttons use different amounts.",
+      "narration_en": "On a dual-flush toilet, the two settings are designed for different uses. The reduced setting releases less water and is meant for liquid waste. The full setting is intended for solid waste. Check the labels or the instructions for your model. Choosing the reduced setting when appropriate can save water, without replacing the toilet or making any plumbing changes.",
+      "visual_story": "Two clean rounded tank buttons, separate volumes in inert model; Closeup paired button sizes without invented symbols; Two clean translucent containers staged unequal volumes; Closed white cistern product view; Clean water model reduced mode with qualitative water level; Clean water model full mode, not measured volume; Manual/packaging blank overlay check model labels; Final two clean model volumes and actionable choice",
+      "source_id": "official-source",
+      "source_url": "https://www.epa.gov/watersense/residential-toilets",
+      "source_status": "SOURCE_CHECKED_PLAN_ONLY_REVIEW_BEFORE_RENDER",
+      "priority": "A",
+      "priority_rank": 27,
+      "voice_script_en": "On a dual-flush toilet, the two settings are designed for different uses. The reduced setting releases less water and is meant for liquid waste. The full setting is intended for solid waste. Check the labels or the instructions for your model. Choosing the reduced setting when appropriate can save water, without replacing the toilet or making any plumbing changes.",
+      "duration_target": "25-30 seconds",
+      "status": "DOT_RESERVED_PLANNING_ONLY"
     }
   ]
 }

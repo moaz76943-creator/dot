@@ -1,6 +1,6 @@
 # dot
 
-**25 سكربتًا حصريًا.**
+**27 سكربتًا حصريًا.**
 
 # تعليمات توزيع السكربتات
 - هذا مجلد تخطيط، ليس إذن نشر. نفذ فقط السكربتات المملوكة لمستودعك في MY-SCRIPTS.json؛ قائمة TOPIC-ALLOCATION.json للمنع من التكرار فقط.
@@ -209,3 +209,19 @@
 **Visual story:** Two miniature kitchen arrangements rotate, fridge beside modeled oven vs separate; Close-up warm illustrative light reaching fridge side; Cross-section inert model depicts heat transfer to surroundings
 
 **Source:** https://www.energystar.gov/products/refrigerators — DOT_RESERVED_PLANNING_ONLY
+
+## C118 — كيف تعرف إذا طنجرتك مناسبة للطبخ بالحث؟
+
+**English voice:** Not every metal pan works on an induction cooktop. Check the bottom with an ordinary magnet while the pan is cool. If the magnet holds firmly, the base is likely compatible. Aluminum and copper pans need a suitable magnetic base to work. Check the manufacturer label, size requirements and instructions before buying. The test can save you from buying the wrong cookware.
+
+**Visual story:** Two cool pans and a rounded magnet, one adheres to base; Matched closeup magnet on one pan vs separate from second; Unpowered smooth induction cooktop photographed at rest
+
+**Source:** https://products.geappliances.com/appliance/gea-support-search-content?contentId=16895 — DOT_RESERVED_PLANNING_ONLY
+
+## C119 — ليش خزان الحمام عنده زرين مختلفين؟
+
+**English voice:** On a dual-flush toilet, the two settings are designed for different uses. The reduced setting releases less water and is meant for liquid waste. The full setting is intended for solid waste. Check the labels or the instructions for your model. Choosing the reduced setting when appropriate can save water, without replacing the toilet or making any plumbing changes.
+
+**Visual story:** Two clean rounded tank buttons, separate volumes in inert model; Closeup paired button sizes without invented symbols; Two clean translucent containers staged unequal volumes
+
+**Source:** https://www.epa.gov/watersense/residential-toilets — DOT_RESERVED_PLANNING_ONLY

@@ -852,6 +852,22 @@
       "category": "Kitchen energy",
       "script_sha256": "d0e6a4ec80df5bb0a3dba017c827f0163f38b726ea8546ee67388033687ca531",
       "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C118",
+      "repo": "dot",
+      "title_ar": "كيف تعرف إذا طنجرتك مناسبة للطبخ بالحث؟",
+      "category": "Kitchen shopping literacy",
+      "script_sha256": "3451e430db4f40a1008fefa619e599e7d98fd33b39288df8799a00d821033646",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C119",
+      "repo": "dot",
+      "title_ar": "ليش خزان الحمام عنده زرين مختلفين؟",
+      "category": "Water conservation",
+      "script_sha256": "e44e538dadb792798504ebfbe80c9ea30ace2c72b4b36bc40b796b7ba5ca25cd",
+      "state": "DOT_RESERVED"
     }
   ],
   "hold": [
