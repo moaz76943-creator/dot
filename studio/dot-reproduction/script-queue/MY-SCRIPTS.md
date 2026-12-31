@@ -1,6 +1,6 @@
 # dot
 
-**20 سكربتًا حصريًا.**
+**25 سكربتًا حصريًا.**
 
 # تعليمات توزيع السكربتات
 - هذا مجلد تخطيط، ليس إذن نشر. نفذ فقط السكربتات المملوكة لمستودعك في MY-SCRIPTS.json؛ قائمة TOPIC-ALLOCATION.json للمنع من التكرار فقط.
@@ -169,3 +169,43 @@
 **Visual story:** Two inert LED/incandescent-style bulb examples and illuminated lamp scenes, equal visual brightness only as staged illustration, blank box with editable title lumens vs watts, no numeric claims or live wiring.
 
 **Source:** https://www.energystar.gov/products/learn-about-brightness — DOT_RESERVED_PLANNING_ONLY
+
+## C113 — ليش زيادة مسحوق الغسيل ممكن تطوّل الغسلة؟
+
+**English voice:** More soap can mean more rinsing. Excess detergent can create too much foam. Some washers respond by adding rinse cycles, using additional water and taking longer. Follow the detergent label for your load size and the type of washer. If your washer requires high efficiency detergent, use that type. More bubbles do not mean a cleaner load.
+
+**Visual story:** Two clear inert drum models, foam rises rapidly in one; Macro bubbles fill the over-foamed compartment; Closed washer exterior and generic time display adds a rinse segment
+
+**Source:** https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/Other_Error_Codes/SUD_or_Sd_-_Front_Load_Washer — DOT_RESERVED_PLANNING_ONLY
+
+## C114 — كيف توفر مساحة بالآيفون بدون حذف بيانات التطبيق؟
+
+**English voice:** Remove the app, keep its data. On an iPhone, offloading an unused app frees the space occupied by the app itself, while preserving its documents and data. Open Settings, General, then iPhone Storage. Select an unused app and choose Offload App. You can reinstall it later if available. Back up anything important first. Deleting the app is a different action.
+
+**Visual story:** 3D phone storage stack frees app blocks but retains document blocks; Macro app bundle exits, saved document tiles remain; Phone rotates to illustrative Settings panel
+
+**Source:** https://support.apple.com/en-gb/108429 — DOT_RESERVED_PLANNING_ONLY
+
+## C115 — ليش شاشة تلفونك بتستهلك البطارية وانت مش مستخدمه؟
+
+**English voice:** Your idle screen still uses power. A bright screen left on after you stop using your phone can drain its battery unnecessarily. On Android, open Display settings, lower the brightness to a comfortable level, and choose a shorter screen timeout. Adaptive brightness can help too. The names vary by phone. You are saving battery during use, not changing the battery capacity.
+
+**Visual story:** Two phones on table, one screen switches off while the other stays lit; Visible emitted light fades across identical neutral table; Illustrative time blocks accumulate on still-lit screen
+
+**Source:** https://support.google.com/android/answer/7664692 — DOT_RESERVED_PLANNING_ONLY
+
+## C116 — ليش التجفيف التلقائي ممكن يوفر كهرباء عن المؤقت؟
+
+**English voice:** Dry clothes do not need extra heat. A fixed drying timer can keep a dryer running even after laundry is dry. Models with a moisture sensor can detect when drying is complete and end the cycle automatically. If your dryer offers sensor drying, try the appropriate setting for your fabric. It can avoid unnecessary drying time and reduce energy use.
+
+**Visual story:** Two closed dryer drums rotate; one slows and stops while other continues; Macro damp textile with droplets, stylized drying progression; Dry textile macro paired with moving generic timer
+
+**Source:** https://www.energystar.gov/products/clothes_dryers — DOT_RESERVED_PLANNING_ONLY
+
+## C117 — موقع الثلاجة بالمطبخ ممكن يرفع صرفها؟
+
+**English voice:** Your fridge fights the heat next door. A refrigerator has to remove heat from its interior. Placing it beside a heat source, or in direct sunlight, can make that job harder. When planning your kitchen, choose a cooler location and leave the clearances required by the manufacturer. It is a different kind of energy saving: reducing the heat the fridge must remove.
+
+**Visual story:** Two miniature kitchen arrangements rotate, fridge beside modeled oven vs separate; Close-up warm illustrative light reaching fridge side; Cross-section inert model depicts heat transfer to surroundings
+
+**Source:** https://www.energystar.gov/products/refrigerators — DOT_RESERVED_PLANNING_ONLY

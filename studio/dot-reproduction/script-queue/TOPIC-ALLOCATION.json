@@ -812,6 +812,46 @@
       "category": "Home energy and shopping literacy",
       "script_sha256": "08ecaa837546f5c5d819b7647c70b962948eef1077ed69a7192357c93599050c",
       "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C113",
+      "repo": "dot",
+      "title_ar": "ليش زيادة مسحوق الغسيل ممكن تطوّل الغسلة؟",
+      "category": "Laundry efficiency",
+      "script_sha256": "1b796a03744f3698f5c4b4b3c08d147dc359aeada41c6d328081e68b9aee738c",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C114",
+      "repo": "dot",
+      "title_ar": "كيف توفر مساحة بالآيفون بدون حذف بيانات التطبيق؟",
+      "category": "Digital storage",
+      "script_sha256": "e2ba44aa09a7ab1ddc7d61e66ec037835fa0ab29e77cbae1fc91f0b0be3f6297",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C115",
+      "repo": "dot",
+      "title_ar": "ليش شاشة تلفونك بتستهلك البطارية وانت مش مستخدمه؟",
+      "category": "Digital battery life",
+      "script_sha256": "a07f62451b1d377ac61bece22c28cf6c8c3124a49ba491cd62e39c86853f473b",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C116",
+      "repo": "dot",
+      "title_ar": "ليش التجفيف التلقائي ممكن يوفر كهرباء عن المؤقت؟",
+      "category": "Laundry efficiency",
+      "script_sha256": "dd4fda908c43779810f14a9287e4883b5f98add1e5d10ed0bc63ea94ff1366f9",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C117",
+      "repo": "dot",
+      "title_ar": "موقع الثلاجة بالمطبخ ممكن يرفع صرفها؟",
+      "category": "Kitchen energy",
+      "script_sha256": "d0e6a4ec80df5bb0a3dba017c827f0163f38b726ea8546ee67388033687ca531",
+      "state": "DOT_RESERVED"
     }
   ],
   "hold": [
