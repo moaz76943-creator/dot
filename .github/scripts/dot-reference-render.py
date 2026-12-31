@@ -6,6 +6,7 @@ import hashlib, json, os, platform, re, subprocess, sys, time, urllib.request
 from pathlib import Path
 
 REPO="moaz76943-creator/dot"
+DISABLING_FLAGS={"--no-sandbox","--disable-setuid-sandbox","--disable-seccomp-filter-sandbox","--disable-namespace-sandbox","--disable-gpu-sandbox","--disable-sandbox"}
 SOURCE="studio/dot-reproduction/live-engine/dot-muse-repro-starter"
 BOOTSTRAP="studio/dot-reproduction/live-engine/bootstrap/runtime-lock.json"
 REF="oven-director-v3.html"
@@ -100,15 +101,82 @@ def framehash(video,out):
  with out.open("wb") as f:subprocess.run(["ffmpeg","-v","error","-i",str(video),"-map","0:v:0","-f","framehash","-hash","sha256","-"],stdout=f,check=True,timeout=60)
  if sum(1 for line in out.read_text().splitlines() if line and not line.startswith("#"))!=60:raise ValueError("decoded frame hash count mismatch")
  return sha(out)
-def render(source,chrome,cache,dest,log):
+def own_children(pid):
+ # Traverse only this launched process tree. Read-only /proc inspection;
+ # do not read any unrelated process arguments or modify security settings.
+ found=set();visit=[pid]
+ while visit:
+  current=visit.pop()
+  if current in found:continue
+  found.add(current)
+  try:
+   for task in Path(f"/proc/{current}/task").iterdir():
+    try:visit.extend(map(int,(task/"children").read_text().split()))
+    except (OSError,ValueError):pass
+  except OSError:pass
+ return found
+
+def sandbox_sample(pid,chromium,seen):
+ descendants=own_children(pid)
+ known_browser={key[0] for key,row in seen.items() if row["role"]=="browser" and row["identity"]=="kernel_exe"}
+ for child in sorted(descendants):
+  path=Path(f"/proc/{child}")
+  try:
+   identity="kernel_exe"
+   try:
+    exe=(path/"exe").resolve(strict=True)
+    if exe!=chromium:continue
+   except PermissionError:
+    # The native sandbox may prevent ptrace-style reading of its renderer's exe.
+    # Inspect only the descendants of an already proven matching browser.
+    if not any(child in own_children(b) for b in known_browser if b in descendants):continue
+    identity="verified_browser_descendant_exact_argv0"
+   args=(path/"cmdline").read_bytes().decode("utf-8","replace").split("\x00")
+   if identity!="kernel_exe" and (not args or args[0]!=str(chromium)):continue
+   flags={a.split("=",1)[0] for a in args if a.startswith("--")}
+   status={}
+   for line in (path/"status").read_text().splitlines():
+    k,_,v=line.partition(":")
+    if k in ("NoNewPrivs","Seccomp","Seccomp_filters"):status[k]=v.strip()
+   roles=[a.split("=",1)[1] for a in args if a.startswith("--type=")]
+   role=roles[0] if roles else "browser"
+   if role=="browser" and identity=="kernel_exe":known_browser.add(child)
+   key=(child,role)
+   seen[key]={"role":role,"identity":identity,"sandbox_disabling_flags":sorted(flags&DISABLING_FLAGS),"kernel":status}
+  except (OSError,ValueError,IndexError):pass
+
+def render(source,chrome,cache,dest,log,sandbox_report):
  engine=source/"engine_snapshot"
  args=["bash",str(engine/RUNTIME),"node",str(engine/CLI),"render",REF,"-o",str(dest),"--fps","30","--scale","1","--quality","high","--workers","2","--capture","beginframe","--muted","--frames","0-60","--no-cache"]
  # Deliberately do not forward GitHub tokens, authentication, or workflow inputs.
  env={k:os.environ[k] for k in ("PATH","HOME","LANG","LC_ALL","TZ") if k in os.environ}
  env.update(DOT_CHROMIUM_ARCHIVE=str(chrome),DOT_CHROMIUM_CACHE=str(cache),TZ="Asia/Amman")
- t=time.monotonic()
- with log.open("wb") as f:
-  subprocess.run(args,cwd=source,env=env,stdout=f,stderr=subprocess.STDOUT,check=True,timeout=180)
+ if os.getuid()==0:raise ValueError("refusing root browser execution; native sandbox required")
+ # Inspect the same pinned renderer's actual argument factory, without starting a browser.
+ browser=engine/"tools/givemotion/package/src/browser.js"
+ cmd=["node","--input-type=module","-e",f"import {{chromeArgs}} from {json.dumps(browser.as_uri())}; console.log(JSON.stringify(chromeArgs({{kind:'shell',beginFrame:true,gl:'swiftshader',scale:1}})));"]
+ planned=json.loads(subprocess.check_output(cmd,env=env,text=True,timeout=30))
+ planned_bad=sorted({a.split("=",1)[0] for a in planned if a.startswith("--")}&DISABLING_FLAGS)
+ if planned_bad:raise ValueError("planned browser args disable native sandbox")
+ t=time.monotonic();seen={};code=None;chromium=(cache/"chromium").resolve()
+ try:
+  with log.open("wb") as f:
+   proc=subprocess.Popen(args,cwd=source,env=env,stdout=f,stderr=subprocess.STDOUT)
+   while proc.poll() is None:
+    sandbox_sample(proc.pid,chromium,seen)
+    if time.monotonic()-t>180:
+     proc.terminate();proc.wait(timeout=10);raise TimeoutError("render exceeded allowed benchmark time")
+    time.sleep(.05)
+   code=proc.returncode
+ finally:
+  entries=list(seen.values())
+  disabled=sorted({a for row in entries for a in row["sandbox_disabling_flags"]})
+  active=[row for row in entries if row["role"]=="renderer" and row["kernel"].get("NoNewPrivs")=="1" and row["kernel"].get("Seccomp")=="2"]
+  report={"uid":os.getuid(),"planned_runtime_sandbox_disabling_flags":planned_bad,"observed_runtime_sandbox_disabling_flags":disabled,"observed_browser_processes":entries,"chromium_browser_observed":any(x["role"]=="browser" and x["identity"]=="kernel_exe" for x in entries),"renderer_kernel_sandbox_observed":bool(active),"render_exit_code":code,"sandbox_security_settings_modified":False,"scope":"same pinned native Chromium, own-process read-only command and kernel observations"}
+  report["pass"]=code==0 and not disabled and report["chromium_browser_observed"] and report["renderer_kernel_sandbox_observed"]
+  dump(sandbox_report,report)
+ if code!=0:raise ValueError("native Chromium render failed; see render.log and sandbox evidence; no sandbox retry")
+ if not report["pass"]:raise ValueError("native sandbox operation not verified; hold this output, no retry")
  if not dest.is_file():raise ValueError("render produced no file")
  return round(time.monotonic()-t,3)
 def main():
@@ -134,13 +202,14 @@ def main():
   chrome=work/"chromium-141.0.0.tgz"
   dl=time.monotonic();download_chromium(chrome);receipt["runtime_download_seconds"]=round(time.monotonic()-dl,3)
   cache=work/"unpacked";video=out/"oven-reference.mp4"
-  receipt["render_seconds"]=render(source,chrome,cache,video,out/"render.log")
+  receipt["render_seconds"]=render(source,chrome,cache,video,out/"render.log",out/"sandbox-proof.json")
+  receipt["native_sandbox_verified"]=json.loads((out/"sandbox-proof.json").read_text())["pass"]
   info,rec=probe(video);dump(out/"ffprobe.json",info);receipt["output"]=rec
   receipt["output"]["framehash_sha256"]=framehash(video,out/"framehash.sha256")
   receipt["chromium"]=first([str(cache/"chromium"),"--version"])
   if "141.0.7390.0" not in receipt["chromium"]:raise ValueError("Chromium runtime version mismatch")
   # Second independent render: no cache and same inputs on same host.
-  repeat=work/"repeat.mp4";receipt["repeat_render_seconds"]=render(source,chrome,cache,repeat,out/"repeat-render.log")
+  repeat=work/"repeat.mp4";receipt["repeat_render_seconds"]=render(source,chrome,cache,repeat,out/"repeat-render.log",out/"repeat-sandbox-proof.json")
   _,rep=probe(repeat);receipt["repeat_output_sha256"]=rep["sha256"]
   repeat_hash=framehash(repeat,out/"repeat-framehash.sha256")
   receipt["repeat_framehash_sha256"]=repeat_hash

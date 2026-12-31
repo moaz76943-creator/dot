@@ -9,7 +9,7 @@ concurrency:
 jobs:
   reference:
     if: github.repository == 'moaz76943-creator/dot' && github.event.repository.private == false && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-22.04 # standard public runner; retain native Chromium sandbox
     timeout-minutes: 10
     steps:
       - name: Checkout exact dispatch commit, reference source only
