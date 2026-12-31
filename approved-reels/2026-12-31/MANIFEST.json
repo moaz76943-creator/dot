@@ -1,0 +1,144 @@
+{
+  "owner_approved_count": 12,
+  "total_master_bytes": 185258138,
+  "status": "OWNER_APPROVED_REVIEW_ONLY_NOT_PLATFORM_PUBLISHED",
+  "publication_count_verified": 0,
+  "excluded": [
+    "035 language rejected",
+    "036 furniture rejected",
+    "030 original rejected; revised and 031 schedule request not counted as explicit approval",
+    "037 pending owner feedback"
+  ],
+  "items": [
+    {
+      "reel_id": "018",
+      "title_ar": "توفير ماء الصنبور",
+      "title_en": "Save Water at the Faucet",
+      "topic_key": "faucet_aerator_water_saving",
+      "master": "018-faucet_aerator_water_saving/master.mp4",
+      "bytes": 10370673,
+      "sha256": "f30505130586e4c501b6056dc68796d90acacb3089e329629c7a703b101566a9",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "014",
+      "title_ar": "الغسيل البارد",
+      "title_en": "Cold Wash, Less Energy",
+      "topic_key": "cold_wash_energy",
+      "master": "014-cold_wash_energy/master.mp4",
+      "bytes": 23299228,
+      "sha256": "24109a8f944d11ff08c0239cf5bb0651a77ddfcb1e00f61bb59dec3a33073458",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "019",
+      "title_ar": "مكان الراوتر",
+      "title_en": "Move Your Router for Better Coverage",
+      "topic_key": "wifi_router_placement",
+      "master": "019-wifi_router_placement/master.mp4",
+      "bytes": 13411560,
+      "sha256": "b536921cdd610a2a3bb1234a51bde7ed0f61c6230eb44779c735b527fa35ca6f",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "020",
+      "title_ar": "التسرب الخفي",
+      "title_en": "Spot a Hidden Water Leak",
+      "topic_key": "hidden_water_meter_leak",
+      "master": "020-hidden_water_meter_leak/master.mp4",
+      "bytes": 12656815,
+      "sha256": "ad6a4b22a45b6695650e2b61c059e9950319daf9029e099d540d22979779e4ec",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "021",
+      "title_ar": "الكهرباء في وضع الاستعداد",
+      "title_en": "Standby Power Can Cost Money",
+      "topic_key": "standby_electronics_power",
+      "master": "021-standby_electronics_power/master.mp4",
+      "bytes": 10026323,
+      "sha256": "f533ffaa8041f06fee7016a7189d172d45c361fab5d95a02d8ded0b6f2e8a3ce",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "022",
+      "title_ar": "النسخ الاحتياطي",
+      "title_en": "Three Copies Protect Files",
+      "topic_key": "three_two_one_backup",
+      "master": "022-three_two_one_backup/master.mp4",
+      "bytes": 7582339,
+      "sha256": "2aa8e441845a13485fa8a58a95cf080db9eb19aa22ad8beccc632aa3730b1020",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "027",
+      "title_ar": "ضغط الإطارات البارد",
+      "title_en": "Check the Door Label",
+      "topic_key": "cold_tire_pressure",
+      "master": "027-cold_tire_pressure/master.mp4",
+      "bytes": 12957345,
+      "sha256": "5b5e702efe77948ff68a803f9b137db4333403f10eabb398233c4d99bc786dbf",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "024",
+      "title_ar": "ملء غسالة الصحون",
+      "title_en": "Full Dishwasher Loads Can Save Water",
+      "topic_key": "dishwasher_full_load",
+      "master": "024-dishwasher_full_load/master.mp4",
+      "bytes": 9570555,
+      "sha256": "e2ade3149c1cc3441510105cdb7266f251c7d6c67e9aa5ac5d994d55dbe94b55",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "013",
+      "title_ar": "الستائر شتاءً",
+      "title_en": "Close Curtains at Night",
+      "topic_key": "winter_curtain_timing",
+      "master": "013-winter_curtain_timing/master.mp4",
+      "bytes": 16768820,
+      "sha256": "d501bc8d05e23e9a3daff37a778fea2715878a1e5b7972d19ef6b8db6eb479c8",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "028",
+      "title_ar": "فلتر وبر النشافة",
+      "title_en": "Clean the Dryer Lint Filter",
+      "topic_key": "dryer_lint_filter",
+      "master": "028-dryer_lint_filter/master.mp4",
+      "bytes": 27105695,
+      "sha256": "3294447be59a2990b666ddfca2ed6f5551affab58526a2520390e94e2f6b48fc",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "033",
+      "title_ar": "الخريطة بدون إنترنت",
+      "topic_key": "offline_maps_before_trip",
+      "master": "033-offline_maps_before_trip/master.mp4",
+      "bytes": 24241815,
+      "sha256": "ec2b86984fd661a5c93e5dc8695a58f647b624de5a3eea5ac6486c2f61e7e53c",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    },
+    {
+      "reel_id": "034",
+      "title_ar": "هدر حرارة الفرن",
+      "topic_key": "oven_window_avoid_repeated_opening",
+      "master": "034-oven_window_avoid_repeated_opening/master.mp4",
+      "bytes": 17266970,
+      "sha256": "271eb69ba7ec3616419f037aa025fb138d62ff663ecd9b38b13d41d6a7ecd376",
+      "status": "OWNER_APPROVED_REVIEW_ONLY",
+      "release": "HOLD_INDEPENDENT_GATES"
+    }
+  ]
+}

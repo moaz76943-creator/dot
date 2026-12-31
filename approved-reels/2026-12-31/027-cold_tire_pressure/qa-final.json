@@ -1,0 +1,73 @@
+{
+  "reel_id": "027",
+  "status": "REVIEW_SENT_NOT_PUBLISHED",
+  "source_archive_bytes": 54854625,
+  "source_archive_sha256": "6603f78e46b07660b0c17711500473f9fa39e01e7f31d964ea5bac51ed5c78f9",
+  "master_bytes": 12957345,
+  "mobile_bytes": 3981947,
+  "duration_s": 26.033333,
+  "final": {
+    "pass": true,
+    "master": {
+      "frames": 781,
+      "blank": {
+        "frames": 781,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.0,
+        "true_peak_dbtp": -2.9,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "5b5e702efe77948ff68a803f9b137db4333403f10eabb398233c4d99bc786dbf"
+    },
+    "mobile": {
+      "frames": 781,
+      "blank": {
+        "frames": 781,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.1,
+        "true_peak_dbtp": -2.5,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "a361a96b938078935e31eb07bcf44b5d0b872c590d6d16e118b1d78d0beb5274"
+    },
+    "asr": {
+      "pass": true,
+      "source_words": 74,
+      "decoded_words": 74,
+      "exact_asr": true,
+      "within_180ms": 74,
+      "outliers": []
+    },
+    "mobile_bytes": 3981947,
+    "status": "LOCAL_REVIEW_TECHNICAL_ONLY; watch actual frames and reject creative defects; never publish"
+  },
+  "hook": {
+    "pass": true,
+    "errors": [],
+    "spoken_benefit_end_s": 1.1,
+    "editorial_score": 17,
+    "scope": "observed local review; no predicted views or Gemini approval"
+  },
+  "caption_pixels": {
+    "sampled_frames": 261,
+    "nonempty": 224,
+    "bounds": [
+      277,
+      1285,
+      805,
+      1608
+    ],
+    "pass": true,
+    "runtime_s": 9.828,
+    "scope": "Actual transparent ASS rendered over black at 10fps, not final scene contrast; final MP4 separately reviewed."
+  },
+  "visual_review": "Final actual contact sheet and 4fps opening viewed, corrected clock stand contrast and mock placard text placement. Some caption still overlays lower part of mock placard and spare tire; actual real-looking opening and gauge plus stylized 3D. No external Gemini rating or 20-tool proof; not release eligible. No measured pressures or actual driving."
+}

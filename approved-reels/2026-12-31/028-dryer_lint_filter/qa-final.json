@@ -1,0 +1,250 @@
+{
+  "reel_id": "028",
+  "status": "REVIEW_SENT_NOT_PUBLISHED",
+  "source_archive_bytes": 88312296,
+  "source_archive_sha256": "ce83eab842b9bac1ed250bd677390c44d748a2607044a092e1e69452b309ca12",
+  "master_bytes": 27105695,
+  "mobile_bytes": 4069423,
+  "raw_bytes": 45129637,
+  "raw_sha256": "05471a57fbc57885c905da7b66c9900bafa2b2ef8f3e949b51d9c5f91e7d1005",
+  "duration_s": 26.766666666666666,
+  "final": {
+    "pass": true,
+    "master": {
+      "frames": 803,
+      "blank": {
+        "frames": 803,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.0,
+        "true_peak_dbtp": -2.9,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "3294447be59a2990b666ddfca2ed6f5551affab58526a2520390e94e2f6b48fc"
+    },
+    "mobile": {
+      "frames": 803,
+      "blank": {
+        "frames": 803,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.1,
+        "true_peak_dbtp": -2.5,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "35f6e60dd3457aaba71edfdec71675486decf0d8032dcbba340c3ee79fd6bd35"
+    },
+    "asr": {
+      "pass": true,
+      "source_words": 74,
+      "decoded_words": 74,
+      "exact_asr": true,
+      "within_180ms": 74,
+      "outliers": []
+    },
+    "mobile_bytes": 4069423,
+    "status": "LOCAL_REVIEW_TECHNICAL_ONLY; watch actual frames and reject creative defects; never publish"
+  },
+  "raw_qa": {
+    "pass": true,
+    "metrics": {
+      "pulse": {
+        "duration_s": 27.0,
+        "pulses": 46,
+        "pulse_times_s": [
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          6.0,
+          6.5,
+          7.0,
+          8.5,
+          9.0,
+          9.5,
+          10.0,
+          10.5,
+          11.0,
+          11.5,
+          12.0,
+          12.5,
+          13.0,
+          13.5,
+          14.0,
+          14.5,
+          15.0,
+          15.5,
+          16.0,
+          16.5,
+          17.0,
+          17.5,
+          18.0,
+          18.5,
+          19.0,
+          22.0,
+          22.5,
+          23.0,
+          23.5,
+          24.0,
+          24.5,
+          25.0,
+          25.5,
+          26.0,
+          26.5
+        ],
+        "longest_gap_s": 3.0,
+        "longest_gap_window_s": [
+          19.0,
+          22.0
+        ],
+        "mean_diff": 20.99,
+        "defects": [],
+        "pass": true
+      },
+      "motion": {
+        "duration_s": 26.8,
+        "flashes_total": 6,
+        "worst_flashes_per_s": 1,
+        "stutter_cycles": 0,
+        "stutter_windows": [],
+        "defects": [],
+        "pass": true
+      },
+      "freeze": {
+        "windows": 260,
+        "max_ssim": 0.851526,
+        "threshold": 0.992,
+        "lag_s": 0.8,
+        "freeze_windows": [],
+        "pass": true
+      },
+      "blank": {
+        "frames": 803,
+        "blank_frames": [],
+        "pass": true
+      }
+    },
+    "scope": "decoded audition only; not final or creative approval",
+    "composition_advisory": {
+      "ranked_pairs": [
+        {
+          "shot_pair": [
+            1,
+            10
+          ],
+          "sample_times_s": [
+            1.8,
+            21.5
+          ],
+          "max_ssim": 0.3901,
+          "median_ssim": 0.3367
+        },
+        {
+          "shot_pair": [
+            3,
+            10
+          ],
+          "sample_times_s": [
+            6.0,
+            19.9
+          ],
+          "max_ssim": 0.3733,
+          "median_ssim": 0.3239
+        },
+        {
+          "shot_pair": [
+            6,
+            10
+          ],
+          "sample_times_s": [
+            11.1,
+            19.9
+          ],
+          "max_ssim": 0.2856,
+          "median_ssim": 0.2759
+        },
+        {
+          "shot_pair": [
+            1,
+            6
+          ],
+          "sample_times_s": [
+            1.8,
+            12.1
+          ],
+          "max_ssim": 0.2779,
+          "median_ssim": 0.2724
+        },
+        {
+          "shot_pair": [
+            1,
+            3
+          ],
+          "sample_times_s": [
+            1.8,
+            6.0
+          ],
+          "max_ssim": 0.2767,
+          "median_ssim": 0.2113
+        }
+      ],
+      "pairs_compared": 55,
+      "scope": "Advisory only: prioritize manual review of similar compositions. Camera/crops, lighting, and unrelated symmetric objects can mislead."
+    },
+    "cadence": {
+      "pass": true,
+      "nominal_fps": "30",
+      "avg_fps": "30",
+      "required_fps": "30",
+      "scope": "Cadence metadata only. Render preview at intended native FPS; never upsample a low-FPS preview to pass."
+    },
+    "seconds": 9.39
+  },
+  "caption_pixels": {
+    "sampled_frames": 268,
+    "nonempty": 249,
+    "bounds": [
+      276,
+      1372,
+      807,
+      1564
+    ],
+    "pass": true,
+    "bad_frames": [],
+    "runtime_s": 3.104,
+    "scope": "actual ASS overlay pixel bounds on black, final scene contrast separately reviewed"
+  },
+  "hook": {
+    "pass": true,
+    "errors": [],
+    "spoken_benefit_end_s": 1.96,
+    "editorial_score": 17,
+    "scope": "observed local review; no predicted views or Gemini approval"
+  },
+  "render": {
+    "full_final_s": 181.4,
+    "native_30fps_preview_s": 55.9,
+    "native_30fps_preview_pass": true,
+    "raw_final_stutters": 0,
+    "preview_stutters": 0,
+    "note": "No rerender/repair needed; not evidence of universal speed."
+  },
+  "visual_review": "Actual full mobile 1fps sheet and 4fps opening viewed; matched original lint peel clear by1.25s, full native spoken benefit ends1.96. Manual, fitted curved mesh, separated filter and lint, stationary dryer, plain vent, generic service phone. 3D physical airflow ribbon and insert still stylized, not measured simulation. Captions lower curved screen 1530; readable with stroke, no out-of-bounds. No independent Gemini, 20-tool evidence, API or registry approval; local review only.",
+  "delivery_messages": [
+    "<PRIVATE_REFERENCE>",
+    "<PRIVATE_REFERENCE>"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "reel_id": "022",
+  "status": "REVIEW_SENT_NOT_PUBLISHED",
+  "duration_s": 25.1,
+  "frames": 753,
+  "raw_render_s": 223.5,
+  "review": {
+    "pass": true,
+    "master": {
+      "frames": 753,
+      "blank": {
+        "frames": 753,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.0,
+        "true_peak_dbtp": -3.1,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "2aa8e441845a13485fa8a58a95cf080db9eb19aa22ad8beccc632aa3730b1020"
+    },
+    "mobile": {
+      "frames": 753,
+      "blank": {
+        "frames": 753,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.0,
+        "true_peak_dbtp": -2.2,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "7389cc0213fc77765da24d9535e17247c05c809e5cb0b78af9724134c0082ea6"
+    },
+    "asr": {
+      "pass": true,
+      "source_words": 65,
+      "decoded_words": 65,
+      "exact_asr": true,
+      "within_180ms": 65,
+      "outliers": []
+    },
+    "mobile_bytes": 4224248,
+    "status": "LOCAL_REVIEW_TECHNICAL_ONLY; watch actual frames and reject creative defects; never publish"
+  },
+  "raw_mechanical": {
+    "pass": true,
+    "metrics": {
+      "pulse": {
+        "duration_s": 25.0,
+        "pulses": 26,
+        "pulse_times_s": [
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.5,
+          4.0,
+          5.5,
+          7.0,
+          7.5,
+          8.5,
+          11.0,
+          13.5,
+          15.0,
+          16.5,
+          17.0,
+          18.0,
+          18.5,
+          19.0,
+          19.5,
+          21.5,
+          22.5,
+          23.0,
+          23.5,
+          24.0,
+          24.5
+        ],
+        "longest_gap_s": 2.5,
+        "longest_gap_window_s": [
+          11.0,
+          13.5
+        ],
+        "mean_diff": 13.92,
+        "defects": [],
+        "pass": true
+      },
+      "motion": {
+        "duration_s": 25.1,
+        "flashes_total": 1,
+        "worst_flashes_per_s": 1,
+        "stutter_cycles": 3,
+        "defects": [],
+        "pass": true
+      },
+      "freeze": {
+        "windows": 243,
+        "max_ssim": 0.985355,
+        "threshold": 0.992,
+        "lag_s": 0.8,
+        "freeze_windows": [],
+        "pass": true
+      },
+      "blank": {
+        "frames": 753,
+        "blank_frames": [],
+        "pass": true
+      }
+    },
+    "seconds": 5.14,
+    "scope": "decoded audition only; not final or creative approval"
+  },
+  "hook": {
+    "pass": true,
+    "errors": [],
+    "spoken_benefit_end_s": 1.88,
+    "editorial_score": 17,
+    "scope": "observed local review; no predicted views or Gemini approval"
+  },
+  "caption_bbox": {
+    "sampled_frames": 215,
+    "x_min": 272,
+    "x_max": 808,
+    "y_min": 1329,
+    "y_max": 1531,
+    "pass": true
+  },
+  "creative_review": "Actual exported mobile full 1fps and hook4fps inspected; physical slide separates laptop from two visible backup devices, no personal data, clear matched blank desktop, case lid closes, recovered document and connected external drive visible. Mid 3D material deliberately illustrative, less photoreal. Three stutter cycles within existing thresholds. No Gemini/20-tool/publication approval."
+}

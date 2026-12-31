@@ -1,0 +1,140 @@
+{
+  "reel_id": "020",
+  "status": "REVIEW_SENT_NOT_PUBLISHED",
+  "duration_s": 26.3,
+  "frames": 789,
+  "raw_render_s": 247.0,
+  "review": {
+    "pass": true,
+    "master": {
+      "frames": 789,
+      "blank": {
+        "frames": 789,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.1,
+        "true_peak_dbtp": -2.9,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "ad6a4b22a45b6695650e2b61c059e9950319daf9029e099d540d22979779e4ec"
+    },
+    "mobile": {
+      "frames": 789,
+      "blank": {
+        "frames": 789,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.1,
+        "true_peak_dbtp": -2.5,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "4d6b506d672017c3f3f0c75ef3d64b0c408f2928aec128675fb14aa8db148cf5"
+    },
+    "asr": {
+      "pass": true,
+      "source_words": 77,
+      "decoded_words": 77,
+      "exact_asr": true,
+      "within_180ms": 77,
+      "outliers": []
+    },
+    "mobile_bytes": 4361663,
+    "status": "LOCAL_REVIEW_TECHNICAL_ONLY; watch actual frames and reject creative defects; never publish"
+  },
+  "raw_mechanical": {
+    "pass": true,
+    "metrics": {
+      "pulse": {
+        "duration_s": 26.5,
+        "pulses": 29,
+        "pulse_times_s": [
+          2.0,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          9.0,
+          9.5,
+          10.0,
+          10.5,
+          11.0,
+          11.5,
+          14.5,
+          15.0,
+          15.5,
+          16.0,
+          16.5,
+          17.0,
+          17.5,
+          18.0,
+          18.5,
+          21.5,
+          22.5,
+          23.0,
+          25.0,
+          25.5,
+          26.0
+        ],
+        "longest_gap_s": 3.5,
+        "longest_gap_window_s": [
+          5.5,
+          9.0
+        ],
+        "mean_diff": 20.45,
+        "defects": [],
+        "pass": true
+      },
+      "motion": {
+        "duration_s": 26.3,
+        "flashes_total": 3,
+        "worst_flashes_per_s": 1,
+        "stutter_cycles": 0,
+        "defects": [],
+        "pass": true
+      },
+      "freeze": {
+        "windows": 255,
+        "max_ssim": 0.908319,
+        "threshold": 0.992,
+        "lag_s": 0.8,
+        "freeze_windows": [],
+        "pass": true
+      },
+      "blank": {
+        "frames": 789,
+        "blank_frames": [],
+        "pass": true
+      }
+    },
+    "seconds": 6.96,
+    "scope": "decoded audition only; not final or creative approval"
+  },
+  "hook": {
+    "pass": true,
+    "errors": [],
+    "spoken_benefit_end_s": 1.66,
+    "editorial_score": 16,
+    "scope": "observed local review; no predicted views or Gemini approval"
+  },
+  "caption_bbox": {
+    "sampled": 230,
+    "x": [
+      275,
+      804
+    ],
+    "y": [
+      1372,
+      1531
+    ]
+  },
+  "visual_review": "Actual mobile full 1fps and first 2s 4fps viewed: faucet stream visually stops as meter rotor continues; register, lock, clock, appliance, phone distinctly visible. 3D is stylized and stream thin; further realism needed. No verified Gemini, 20-tool audit or publication."
+}

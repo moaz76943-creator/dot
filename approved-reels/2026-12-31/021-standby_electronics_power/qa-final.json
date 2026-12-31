@@ -1,0 +1,156 @@
+{
+  "reel_id": "021",
+  "status": "REVIEW_SENT_NOT_PUBLISHED",
+  "duration_s": 26.2,
+  "frames": 786,
+  "raw_render_s": 243.8,
+  "review": {
+    "pass": true,
+    "master": {
+      "frames": 786,
+      "blank": {
+        "frames": 786,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.1,
+        "true_peak_dbtp": -2.8,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "f533ffaa8041f06fee7016a7189d172d45c361fab5d95a02d8ded0b6f2e8a3ce"
+    },
+    "mobile": {
+      "frames": 786,
+      "blank": {
+        "frames": 786,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.1,
+        "true_peak_dbtp": -1.8,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "ba958f001bfed33925e385a723a5790269189f33dd4e45f84062958b1ca9d224"
+    },
+    "asr": {
+      "pass": true,
+      "source_words": 67,
+      "decoded_words": 67,
+      "exact_asr": true,
+      "within_180ms": 67,
+      "outliers": []
+    },
+    "mobile_bytes": 4154826,
+    "status": "LOCAL_REVIEW_TECHNICAL_ONLY; watch actual frames and reject creative defects; never publish"
+  },
+  "raw_mechanical": {
+    "pass": true,
+    "metrics": {
+      "pulse": {
+        "duration_s": 26.0,
+        "pulses": 24,
+        "pulse_times_s": [
+          0.5,
+          1.5,
+          2.0,
+          4.0,
+          4.5,
+          6.5,
+          8.5,
+          9.0,
+          10.0,
+          10.5,
+          11.0,
+          11.5,
+          12.5,
+          14.0,
+          16.5,
+          17.0,
+          17.5,
+          18.0,
+          19.0,
+          20.0,
+          20.5,
+          21.0,
+          21.5,
+          23.5
+        ],
+        "longest_gap_s": 2.5,
+        "longest_gap_window_s": [
+          23.5,
+          26.0
+        ],
+        "mean_diff": 22.11,
+        "defects": [],
+        "pass": true
+      },
+      "motion": {
+        "duration_s": 26.2,
+        "flashes_total": 8,
+        "worst_flashes_per_s": 1,
+        "stutter_cycles": 2,
+        "defects": [],
+        "pass": true
+      },
+      "freeze": {
+        "windows": 254,
+        "max_ssim": 0.964504,
+        "threshold": 0.992,
+        "lag_s": 0.8,
+        "freeze_windows": [],
+        "pass": true
+      },
+      "blank": {
+        "frames": 786,
+        "blank_frames": [],
+        "pass": true
+      }
+    },
+    "seconds": 6.01,
+    "scope": "decoded audition only; not final or creative approval"
+  },
+  "hook": {
+    "pass": true,
+    "errors": [],
+    "spoken_benefit_end_s": 1.56,
+    "editorial_score": 17,
+    "scope": "observed local review; no predicted views or Gemini approval"
+  },
+  "caption_bbox": {
+    "sampled_frames": 237,
+    "x": [
+      274,
+      807
+    ],
+    "y": [
+      1332,
+      1611
+    ]
+  },
+  "caption_region_report": {
+    "events_per_region": [
+      7,
+      6
+    ],
+    "regions": [
+      {
+        "start_s": 6.35,
+        "end_s": 8.75,
+        "center_y": 1530,
+        "reason": "Actual full export caption overlapped illuminated meter display; lower center keeps display readable."
+      },
+      {
+        "start_s": 23.26,
+        "end_s": 26.2,
+        "center_y": 1360,
+        "reason": "Actual final preview captions overlapped power strip rocker; raise center to cable area, clear action."
+      }
+    ],
+    "scope": "positions only; actual pixel bbox and frame review required"
+  },
+  "creative_review": "Actual exported mobile full sheet, hook, meter and switch frames inspected. Hook realistic dynamic photo transition; mid 3D stylized and meter caption still overlaps lower edge of nonnumeric bars, but bars visible, switch indicator unobstructed, captions readable. 17/20 hook local only. No Gemini/20-tool/publish approval."
+}

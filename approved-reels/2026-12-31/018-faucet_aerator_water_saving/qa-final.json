@@ -1,0 +1,150 @@
+{
+  "reel_id": "018",
+  "status": "REVIEW_SENT_NOT_PUBLISHED",
+  "duration_s": 26.0,
+  "frames": 780,
+  "raw_render_s": 218.1,
+  "review": {
+    "pass": true,
+    "master": {
+      "frames": 780,
+      "blank": {
+        "frames": 780,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.0,
+        "true_peak_dbtp": -2.9,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "f30505130586e4c501b6056dc68796d90acacb3089e329629c7a703b101566a9"
+    },
+    "mobile": {
+      "frames": 780,
+      "blank": {
+        "frames": 780,
+        "blank_frames": [],
+        "pass": true
+      },
+      "audio": {
+        "lufs": -14.1,
+        "true_peak_dbtp": -2.6,
+        "silences_over_045s": [],
+        "pass": true
+      },
+      "sha256": "7a12d2ee63edf233b702c83939e4467650df9a89c97e86c0f3aab53e76d44d53"
+    },
+    "asr": {
+      "pass": true,
+      "source_words": 76,
+      "decoded_words": 76,
+      "exact_asr": true,
+      "within_180ms": 76,
+      "outliers": []
+    },
+    "mobile_bytes": 4180956,
+    "status": "LOCAL_REVIEW_TECHNICAL_ONLY; watch actual frames and reject creative defects; never publish"
+  },
+  "raw_mechanical": {
+    "pass": true,
+    "metrics": {
+      "pulse": {
+        "duration_s": 26.0,
+        "pulses": 37,
+        "pulse_times_s": [
+          2.0,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          6.0,
+          6.5,
+          8.0,
+          8.5,
+          9.0,
+          9.5,
+          10.0,
+          10.5,
+          11.0,
+          11.5,
+          12.0,
+          12.5,
+          13.0,
+          13.5,
+          14.0,
+          14.5,
+          15.0,
+          15.5,
+          16.0,
+          16.5,
+          17.0,
+          19.0,
+          22.5,
+          23.0,
+          23.5,
+          24.0,
+          24.5,
+          25.0,
+          25.5
+        ],
+        "longest_gap_s": 3.5,
+        "longest_gap_window_s": [
+          19.0,
+          22.5
+        ],
+        "mean_diff": 19.84,
+        "defects": [],
+        "pass": true
+      },
+      "motion": {
+        "duration_s": 26.0,
+        "flashes_total": 6,
+        "worst_flashes_per_s": 1,
+        "stutter_cycles": 2,
+        "defects": [],
+        "pass": true
+      },
+      "freeze": {
+        "windows": 252,
+        "max_ssim": 0.904392,
+        "threshold": 0.992,
+        "lag_s": 0.8,
+        "freeze_windows": [],
+        "pass": true
+      },
+      "blank": {
+        "frames": 780,
+        "blank_frames": [],
+        "pass": true
+      }
+    },
+    "seconds": 18.99,
+    "scope": "decoded audition only; not final or creative approval"
+  },
+  "final_hook": {
+    "pass": true,
+    "errors": [],
+    "spoken_benefit_end_s": 1.92,
+    "editorial_score": 17,
+    "scope": "observed local review; no predicted views or Gemini approval"
+  },
+  "pipeline_stages_s": {
+    "raw": 19.694,
+    "mux": 24.559,
+    "mobile": 15.312,
+    "verify": 30.723
+  },
+  "review_method": "actual exported 1fps sheet and first two seconds 4fps, actual final decoded transcript and sound measurements; no continuous audio listening claim",
+  "creative_retrospective": {
+    "stronger": "Physical simultaneous cup flow comparison; spoken less water ends at 1.92s. Supports retention more directly than 015 photo slide and 2.66s payoff.",
+    "weakness": "Stylized chrome and water rods/tubes still simplified; diameter comparison at 17–19s small on screen, some photos primarily camera reveal; no measured fluid-rate claim, label illustration. Raw render 218.1s too slow for 90s target.",
+    "next": "Use selective realistic material reflection only where necessary; separate subject layers and actual physical movement, avoid tiny objects. Improve long CPU renders with cache and exact partial fixes; evaluate new topic independent. No need to resend 018."
+  },
+  "first_full_pipeline_proof": true,
+  "no_release": "Gemini>=85, 20 tool manifest and actual publish registry not verified"
+}
