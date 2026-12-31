@@ -1,6 +1,6 @@
 # dot
 
-**8 سكربتات حصرية.**
+**13 سكربتًا حصريًا.**
 
 # تعليمات توزيع السكربتات
 - هذا مجلد تخطيط، ليس إذن نشر. نفذ فقط السكربتات المملوكة لمستودعك في MY-SCRIPTS.json؛ قائمة TOPIC-ALLOCATION.json للمنع من التكرار فقط.
@@ -73,3 +73,43 @@
 **Visual story:** Container transfers from empty rail wagon to crane to unoccupied cargo ship; same verified dimensions
 
 **Source lead:** https://www.imo.org/en/ourwork/safety/pages/containers-default.aspx — SOURCE_LEAD_REQUIRES_ITEM_FACT_CHECK
+
+## C101 — لماذا تتلاشى الفاتورة الورقية؟
+
+**English voice:** A receipt can lose its print. Thermal receipts often use paper that changes color when heated by the printer. High heat or prolonged light can make the image fade or darken. If you need a receipt for a return or warranty, save a clear digital copy and keep the original away from heat and direct light.
+
+**Visual story:** Blank thermal paper in miniature printer; Heat print appearing as separate overlay; Receipt on a tabletop
+
+**Source:** https://ftp.epson.com/latin/drivers/Impresoras/oposuser/t80usr_man_en.pdf#page=31 — DOT_RESERVED_PLANNING_ONLY
+
+## C102 — ليش كابل الشحن المشابه ممكن يكون أبطأ؟
+
+**English voice:** Two USB C cables can look identical and still have different power ratings. The connector shape alone does not tell you its charging capability. The charger, device, and cable must support the needed power together. Before replacing your charger, check the cable rating and the maker’s requirements. A higher rating alone does not guarantee faster charging.
+
+**Visual story:** Two cables with identical plugs; Cable construction macro in protected enclosure; Rounded charger and cable
+
+**Source:** https://www.usb.org/usb-charger-pd — DOT_RESERVED_PLANNING_ONLY
+
+## C103 — المشترك الكهربائي مش دائمًا واقي من ارتفاع الجهد
+
+**English voice:** A power strip and a surge protector may look similar, but they are not the same. A plain strip adds outlets. A surge protector is designed to limit certain brief voltage spikes. That does not mean either can handle unlimited load, and no protector guarantees safety in every event. Check the label and certified rating, and follow the manufacturer’s instructions.
+
+**Visual story:** Two unplugged strips; Side view of similar housings; Plain strip outlets
+
+**Source:** https://www.ul.com/insights/guide-power-strips-and-surge-protectors — DOT_RESERVED_PLANNING_ONLY
+
+## C104 — ليش السماعات ما بتحجب كل الأصوات؟
+
+**English voice:** Noise cancelling headphones are often better at reducing steady background hum than sudden sounds. Microphones detect environmental noise, and the electronics produce an opposing sound signal. The padded ear cups help block more noise physically. But changing sounds can still get through. Choose them for your actual environment, not the promise of total silence.
+
+**Visual story:** Unworn headphone product photo; Mechanical fan hum source; Microphone housing macro
+
+**Source:** https://www.bose.com/stories/how-do-noise-cancelling-headphones-work — DOT_RESERVED_PLANNING_ONLY
+
+## C105 — ليش لون نفس الصورة بيختلف بين شاشتين؟
+
+**English voice:** The same image can look different on two screens. Displays vary in how they reproduce color, and software may interpret the color information differently. Ambient light and calibration also change what you see. So a product photo is not a perfect color sample. For an important color choice, compare real samples or use a properly calibrated display.
+
+**Visual story:** Two screens show same color swatch; Original physical swatch; Monitor panel macro
+
+**Source:** https://helpx.adobe.com/photoshop/desktop/adjust-color/color-profiles/color-management-in-photoshop.html — DOT_RESERVED_PLANNING_ONLY

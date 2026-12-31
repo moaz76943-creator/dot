@@ -716,6 +716,46 @@
       "category": "Measurement",
       "script_sha256": "ea1df8bc00c5bd9cc200eb3c0913010846502f36264980dcfb7eef1cb0528db3",
       "state": "ASSIGNED_SCRIPT_ONLY"
+    },
+    {
+      "id": "C101",
+      "repo": "dot",
+      "title_ar": "لماذا تتلاشى الفاتورة الورقية؟",
+      "category": "Home and documents",
+      "script_sha256": "8882413ced4983b90543f436905d2d4402247574e4316e4b2483033be6194aab",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C102",
+      "repo": "dot",
+      "title_ar": "ليش كابل الشحن المشابه ممكن يكون أبطأ؟",
+      "category": "Practical technology",
+      "script_sha256": "14cb1d8757b409065b337fbf449e4853737bedafcefababe4cbfd4d9e0eced80",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C103",
+      "repo": "dot",
+      "title_ar": "المشترك الكهربائي مش دائمًا واقي من ارتفاع الجهد",
+      "category": "Electrical product literacy",
+      "script_sha256": "bfc3facdc7d32f661282c7ec777289d0df0e3a9c5753880ba8a36fa319f7a5e7",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C104",
+      "repo": "dot",
+      "title_ar": "ليش السماعات ما بتحجب كل الأصوات؟",
+      "category": "Practical technology",
+      "script_sha256": "8e7959321b36c2ec8587be039d848f21bfd4129772c5ef3710dfb864aba20572",
+      "state": "DOT_RESERVED"
+    },
+    {
+      "id": "C105",
+      "repo": "dot",
+      "title_ar": "ليش لون نفس الصورة بيختلف بين شاشتين؟",
+      "category": "Practical technology",
+      "script_sha256": "03f6eb3d4f313bdfde9689e49ea7b9b8fc6acdb969659bd5d02f08332752bb49",
+      "state": "DOT_RESERVED"
     }
   ],
   "hold": [
