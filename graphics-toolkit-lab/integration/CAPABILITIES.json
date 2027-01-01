@@ -135,5 +135,40 @@
     "exact_decoded_frame_order": true,
     "source": "performance/segment-reuse/benchmark.json",
     "not_complete_reel_speed": true
+  },
+  "additional_source_quarantine": {
+    "status": "SOURCE_ONLY_NOT_EXECUTED",
+    "path": "upstream-audit/quarantine-next/MANIFEST.json",
+    "files": 22,
+    "bytes": 250170,
+    "tools": [
+      "Manifold Apache-2.0",
+      "glTF-Transform MIT"
+    ],
+    "runtime_hold": true
+  },
+  "liquid_effect_lab": {
+    "status": "PASS_TESTS_AND_VISUAL_AUDITION_HOLD_PRODUCTION",
+    "source": "core/effects-lab/README.md",
+    "tests": 4,
+    "quality_presets": [
+      "preview",
+      "balanced",
+      "detail"
+    ],
+    "effect_choices": [
+      "rise",
+      "pulse"
+    ],
+    "visual_test": "rise still frames only, not pulse or full video",
+    "stable_engine_changed": false
+  },
+  "mesh_preflight": {
+    "status": "PASS_SYNTHETIC_FIXTURES_ONLY",
+    "source": "performance/mesh-preflight/README.md",
+    "tests": 9,
+    "purpose": "bounded offline topology, bounds, signed volume for closed meshes, normal/UV/material identity; exclude explicit open surfaces from solid requirements",
+    "limitations": "no self-intersection or exact topology certification, no glTF or Manifold integration yet",
+    "benchmark_scope": "512 cubes with 4096 vertices and 6144 triangles; not live imported assets"
   }
 }

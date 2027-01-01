@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2027-01-01T21:40:35.846446+00:00",
+  "scope": "Source quarantine; no execution, install, publication, package lifecycle, binary, credentials, existing manifest modification",
+  "repos": [
+    {
+      "url": "https://github.com/elalish/manifold",
+      "commit": "aed97383acd094afca00a20968bc1c1cf9bb3167",
+      "license": "Apache-2.0 plus preserved upstream notices embedded in math.h/linalg.h",
+      "dependency_status": "Public C++ header include closure; actual native Boolean implementation not copied, compiler/link library and build dependencies required. TS math.ts imports type-only Vec3 from manifold-3d; no runtime performed.",
+      "functions": [
+        "Manifold::Status/IsEmpty/NumVert/NumTri/Genus/SurfaceArea/Volume/GetMeshGL",
+        "Manifold::Boolean/BatchBoolean/Simplify/Decompose",
+        "Euler-to-quaternion conversion, quaternion multiply, vector cross/dot/normalization/distance",
+        "Header-only deterministic trigonometric and linalg operations"
+      ],
+      "limitations": [
+        "Full native mesh engine is HOLD; header declarations do not implement Boolean topology.",
+        "WASM CAD gltf-io includes network helper and external glTF packages, deliberately excluded.",
+        "Manifold math.h includes adapted FreeBSD/musl notices and Sun Microsystems permission; linalg.h attributes its public-domain source, preserved verbatim."
+      ],
+      "tool": "manifold",
+      "tree": "820efb390a3e467c6bffb30cfb21ecfd2295cd86",
+      "tree_entries": 672,
+      "files": [
+        {
+          "path": "LICENSE",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/LICENSE"
+        },
+        {
+          "path": "bindings/wasm/LICENSE",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/bindings/wasm/LICENSE"
+        },
+        {
+          "path": "bindings/wasm/manifold-cad/LICENSE",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/bindings/wasm/manifold-cad/LICENSE"
+        },
+        {
+          "path": "bindings/wasm/manifold-cad/lib/math.ts",
+          "bytes": 3107,
+          "sha256": "db1504bb877bb40b2ff26d450901c264c1bc1fba976623ecd5d2cdb93135bc1e",
+          "git_blob": "07c19c1469c6798c1399882bc4b8fca47c167e86",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/bindings/wasm/manifold-cad/lib/math.ts"
+        },
+        {
+          "path": "include/manifold/manifold.h",
+          "bytes": 14312,
+          "sha256": "a5b287e7afd45dfbba9fed8867c89014787a08fde3b4ada95b9205174c4d77ca",
+          "git_blob": "2027997e0b64516ec101248d5ac202ec00c510ef",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/include/manifold/manifold.h"
+        },
+        {
+          "path": "include/manifold/mesh.h",
+          "bytes": 13595,
+          "sha256": "49b2818fd390d701c1788f3ee0769e5a8723d3f9050436d0f08a33fee5fbd11c",
+          "git_blob": "b4eb1963c692ab5a6600b4e068031356f40e9f20",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/include/manifold/mesh.h"
+        },
+        {
+          "path": "include/manifold/math.h",
+          "bytes": 15687,
+          "sha256": "fa1a70c4476673713368f796eea45475f8cd387873cff3b15d1d0a72d65c663b",
+          "git_blob": "f7cbe8222b37aba927d43fd785cc0cc463f283f2",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/include/manifold/math.h"
+        },
+        {
+          "path": "include/manifold/linalg.h",
+          "bytes": 79551,
+          "sha256": "14ba389023fac52a6407b754866b6da5ecb4c43e55ffcfb4b66e0302a44b587a",
+          "git_blob": "43330e324fbb8ef0d2d32e04b27970b1a6e66ba4",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/include/manifold/linalg.h"
+        },
+        {
+          "path": "include/manifold/common.h",
+          "bytes": 26217,
+          "sha256": "e8e392e1a5d96a718ddc3cebd4bfbdeae549274d12a418d89692b169b4d261b3",
+          "git_blob": "1c8a891bb02b895d94a45be360e2c3f54f178daa",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/include/manifold/common.h"
+        },
+        {
+          "path": "include/manifold/cross_section.h",
+          "bytes": 4414,
+          "sha256": "ed42abeade28f558061556b60e0cae24d4e944b72b2a27a661fd80d39717f698",
+          "git_blob": "7c7d136f4f290df8cc9cf006bcd43e1cb6d8cb06",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/include/manifold/cross_section.h"
+        },
+        {
+          "path": "include/manifold/vec_view.h",
+          "bytes": 4012,
+          "sha256": "47dad88de84a0662b42473dc3ef1cce90ad316fa97c6075881e2196c5cc44c67",
+          "git_blob": "b5fcc8288ef72d3fcc579fb8dddf376ee211c7a8",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/include/manifold/vec_view.h"
+        },
+        {
+          "path": "include/manifold/optional_assert.h",
+          "bytes": 2212,
+          "sha256": "0ee34e61e838a0d8f9c5600507067d486e68452be39b9f8b37e44458acf1e233",
+          "git_blob": "d08a6318fcce1a1937be64d0985d1f112e443dcd",
+          "url": "https://github.com/elalish/manifold/blob/aed97383acd094afca00a20968bc1c1cf9bb3167/include/manifold/optional_assert.h"
+        }
+      ],
+      "bytes": 197178,
+      "status": "VERIFIED_PINNED_SOURCE_ONLY; SAFETY_REVIEW_FOR_EXECUTION_NOT_DONE; PROMOTION_HOLD"
+    },
+    {
+      "url": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT for root and packages/functions (verified separately)",
+      "dependency_status": "Local transform source closure complete, requires audited external @gltf-transform/core, @gltf-transform/extensions type-only, ndarray type-only, ndarray-pixels runtime; JS-to-TS module resolution and compiler. No package manifests or installation scripts.",
+      "functions": [
+        "weld/weldPrimitive (matching vertex attributes)",
+        "compactPrimitive/compactAttribute (remove unreachable vertices/remap indices)",
+        "dedup (reuse equivalent document resources)",
+        "cleanPrimitive (remove triangles with repeated vertex indices only)",
+        "getBounds, getPrimitiveVertexCount, getSceneVertexCount, getNodeVertexCount, getMeshVertexCount",
+        "hashLookup and typed resource helper functions"
+      ],
+      "limitations": [
+        "Runtime HOLD: core document graph and external dependencies are not installed.",
+        "No meshopt/Draco/quantize/simplify dependency was imported; those add an additional native/WASM closure and must be qualified separately.",
+        "Vertex weld/dedup does not guarantee watertight manifold; maintain UV/normal/material seams."
+      ],
+      "tool": "gltf",
+      "tree": "45294617d50ec622abdda311575e3fefa441d327",
+      "tree_entries": 559,
+      "files": [
+        {
+          "path": "LICENSE.md",
+          "bytes": 1078,
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165",
+          "git_blob": "066192ec0b90d3f593a83fcb0a694c2055269087",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/LICENSE.md"
+        },
+        {
+          "path": "packages/functions/LICENSE.md",
+          "bytes": 1078,
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165",
+          "git_blob": "066192ec0b90d3f593a83fcb0a694c2055269087",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/packages/functions/LICENSE.md"
+        },
+        {
+          "path": "packages/functions/src/weld.ts",
+          "bytes": 6444,
+          "sha256": "9ff19f47ce53e69216caa23931ff4e1eec8303b9f566090e6e03818a250d1eed",
+          "git_blob": "e3fe7d4e5855b1ff1428a097109b2bc84d1d0832",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/packages/functions/src/weld.ts"
+        },
+        {
+          "path": "packages/functions/src/compact-primitive.ts",
+          "bytes": 6247,
+          "sha256": "9ad923e0d8beca5a90573c9691b521222f3fa3999ede41e6468ab8de2ddf115a",
+          "git_blob": "c354ee6f36c40fc16bedfce8877a772b5cc72aa7",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/packages/functions/src/compact-primitive.ts"
+        },
+        {
+          "path": "packages/functions/src/dedup.ts",
+          "bytes": 12906,
+          "sha256": "955c53e7b854a55fe23a67f8181f08c8baaf939d106d6ca976edfa0377dc859f",
+          "git_blob": "271254db95654f4c0c289749e4a195ea2945a69e",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/packages/functions/src/dedup.ts"
+        },
+        {
+          "path": "packages/functions/src/clean-primitive.ts",
+          "bytes": 1179,
+          "sha256": "949c21310a9bcc0b9fcbd2c402cfbe69d27e0577fd7cc08653c3570a48060163",
+          "git_blob": "8d3f529be516a10aadaa871e0d0a4005a3ffdc5b",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/packages/functions/src/clean-primitive.ts"
+        },
+        {
+          "path": "packages/functions/src/get-vertex-count.ts",
+          "bytes": 8910,
+          "sha256": "8f4f3c1366e1964c9cd31f1408221cef44cf1e019446e9286150fe54e1df8b54",
+          "git_blob": "255398e6f52d405baf3f815bca8dcc72058557a8",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/packages/functions/src/get-vertex-count.ts"
+        },
+        {
+          "path": "packages/functions/src/get-bounds.ts",
+          "bytes": 416,
+          "sha256": "5bbe99c84a6679b83391021e557e58ec9c7dc983704f04297c53df8423fc1a28",
+          "git_blob": "92ff471f6b00074c0396e6448243188cda9e2100",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/packages/functions/src/get-bounds.ts"
+        },
+        {
+          "path": "packages/functions/src/hash-table.ts",
+          "bytes": 2934,
+          "sha256": "fe55e406fb2eb917c527346bf7e460c49bd75a9dce6fedf06415432e366f1969",
+          "git_blob": "f4d26f2c1e7b90da68b576a5db59afced18b83fa",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/packages/functions/src/hash-table.ts"
+        },
+        {
+          "path": "packages/functions/src/utils.ts",
+          "bytes": 11800,
+          "sha256": "2616135b06f9e49283360ee5f795df5086713c189c7299547d064521dd3fa2d6",
+          "git_blob": "c189c41cf89246c5b3fd2da047d679be85e0d29d",
+          "url": "https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/packages/functions/src/utils.ts"
+        }
+      ],
+      "bytes": 52992,
+      "status": "VERIFIED_PINNED_SOURCE_ONLY; SAFETY_REVIEW_FOR_EXECUTION_NOT_DONE; PROMOTION_HOLD"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+test_attributes (test_mesh_preflight.TestMesh.test_attributes) ... ok
+test_cube (test_mesh_preflight.TestMesh.test_cube) ... ok
+test_disconnected_components (test_mesh_preflight.TestMesh.test_disconnected_components) ... ok
+test_duplicate_degenerate_invalid_index (test_mesh_preflight.TestMesh.test_duplicate_degenerate_invalid_index) ... ok
+test_invalid_input (test_mesh_preflight.TestMesh.test_invalid_input) ... ok
+test_nonmanifold_edge (test_mesh_preflight.TestMesh.test_nonmanifold_edge) ... ok
+test_open_surface_allowed_or_rejected (test_mesh_preflight.TestMesh.test_open_surface_allowed_or_rejected) ... ok
+test_translated_fixture_measurement (test_mesh_preflight.TestMesh.test_translated_fixture_measurement) ... ok
+test_winding (test_mesh_preflight.TestMesh.test_winding) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.177s
+
+OK
