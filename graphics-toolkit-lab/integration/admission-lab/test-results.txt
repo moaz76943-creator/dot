@@ -1,0 +1,15 @@
+test_cas_concurrent_proposal_cannot_reuse_stale_snapshot (test_admission.AdmissionTests.test_cas_concurrent_proposal_cannot_reuse_stale_snapshot) ... ok
+test_cas_expired_or_tampered_or_changed_sample (test_admission.AdmissionTests.test_cas_expired_or_tampered_or_changed_sample) ... ok
+test_existing_changed_input_and_unknown_release_hold (test_admission.AdmissionTests.test_existing_changed_input_and_unknown_release_hold) ... ok
+test_existing_different_job_same_content_waits (test_admission.AdmissionTests.test_existing_different_job_same_content_waits) ... ok
+test_headroom_and_existing_peak_conservative (test_admission.AdmissionTests.test_headroom_and_existing_peak_conservative) ... ok
+test_no_false_evidence_and_bad_inputs_fail_closed (test_admission.AdmissionTests.test_no_false_evidence_and_bad_inputs_fail_closed) ... ok
+test_overcapacity_and_lease_identity_never_interrupts (test_admission.AdmissionTests.test_overcapacity_and_lease_identity_never_interrupts) ... ok
+test_same_batch_alias_priority_stable_and_never_duplicate (test_admission.AdmissionTests.test_same_batch_alias_priority_stable_and_never_duplicate) ... ok
+test_stale_capacity_holds_new_but_not_existing (test_admission.AdmissionTests.test_stale_capacity_holds_new_but_not_existing) ... ok
+test_worker_cpu_ram_and_disk_caps (test_admission.AdmissionTests.test_worker_cpu_ram_and_disk_caps) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK

@@ -1,0 +1,35 @@
+{
+  "scope": "SYNTHETIC_ADMISSION_OVERHEAD_ONLY",
+  "iterations": 150,
+  "requests": 80,
+  "unique_content_keys": 72,
+  "active_already_reserved": 2,
+  "proposed_new_leases": 6,
+  "new_actual_jobs_dispatched": 0,
+  "total_used_resources": {
+    "workers": 8,
+    "cpu": 16,
+    "ram_mib": 800,
+    "disk_mib": 400
+  },
+  "decision_counts": {
+    "HOLD_RESOURCE_BUDGET": 68,
+    "PROPOSE_RESERVATION_CAS_REQUIRED": 6,
+    "WAIT_CONTENT_LEASE": 6
+  },
+  "proposal_timing": {
+    "median_ms": 0.5318115,
+    "max_ms": 3.602555,
+    "p95_ms": 0.932806,
+    "total_ms": 94.242918
+  },
+  "pure_cas_timing": {
+    "median_ms": 1.361425,
+    "max_ms": 6.902127,
+    "p95_ms": 2.460379,
+    "total_ms": 240.955123
+  },
+  "actual_render_time_measured": false,
+  "production_throughput_measured": false,
+  "limit": "Arithmetic/admission overhead only; no host resource or actual renderer timing."
+}

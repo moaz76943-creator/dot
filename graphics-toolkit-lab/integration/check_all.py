@@ -202,6 +202,26 @@ CHECKS = (
            "d1f16b06016f8497e4d124d6fc329569148707e2f2d054918b972aac788db125",
            "ca466c7e20af2d042b76388585ab1a4cae42f2bc17acd17c2bb03d304080e255",),
           ("stage.mjs", "stage.test.mjs", "bench-stage.mjs", "evidence/D-E-frame54.jpg", "evidence/still-measurements.json",), integrity=True),
+    Check("historical-v15-clean-proof-digest", "integration/release-clean-proof", "digest",
+          ("c90c13d1141f7b316b6e6e0d2aa8d2c9c936683b2adfc91c774dd4cd03d7c044",),
+          ("54b03e0-proof.json",), integrity=True),
+    Check("admission-source-evidence-digest", "integration/admission-lab", "digest",
+          ("b746c90c1bc1cdeea938433923ffbea14adbea84f4d19f939fadb9aeb121cd46",
+           "8df05a7fbfaadeb0ab0a782e8a4600a155690272440ee3c383153386af3163d5",
+           "623000442883ef052033a8cdf273b08aaab811c589912890f82c3448430d47dd",
+           "df8be6dfe764294997c6fdb7fff99c759221ed6f7c58225fd6cc307777da2fa5",
+           "1da9efcdf6df7e5c6f672f32a0abae4b7109da9636bf7622f6d0c8b0d1c378b7",
+           "8b92cbd8fa9c23ef52993f275b941ed4bc39fabee1b895bdcfb528b975a1ac1f",),
+          ("admission.py", "test_admission.py", "benchmark.py", "benchmark.json", "README.md", "test-results.txt",), integrity=True),
+    Check("foil-spool-source-evidence-digest", "core/foil-spool-lab", "digest",
+          ("7be227e407ac7ffb12e7b584bca59f2d3de958e48a1df4661633d4eba5fa65a7",
+           "9b782a503f28f7deef1814f1a439f8fb52c58d3ab89cf7e38446dbc3f7eec083",
+           "cdc5439a32435d5d5619d1f948978efd1d77dd3f1157b2d0b2a38f25584d41e0",
+           "b8ec470e5e2aa00532e18651b0563b7bd2630c9ad2b9713a1c5531b912293938",
+           "fa0dad95c63434b911425e335a3251f1fa6a135a96d3b64cfb5f1d0280ff99ef",
+           "91165c223712b273c17b98aeacf138ed7fa874a54d35a19683f716e108711f0a",
+           "18cc595a9639aab9ac9a29f06e653bba4e92b0ea532ea1b1c8f62b88ab54ab11",),
+          ("spool.mjs", "spool.test.mjs", "bench-spool.mjs", "README.md", "evidence/reference-pins.json", "evidence/still-measurements.json", "evidence/v2-spool-frame15.jpg",), integrity=True),
     Check("vendor-negative", "vendor", "python", ("-m","unittest","-v","test_verify_vendor"),
           ("verify_vendor.py","test_verify_vendor.py","tools_manifest.json")),
     Check("upstream-negative", "upstream-audit", "python", ("-m","unittest","-v","test_verify_upstream"),
@@ -290,6 +310,9 @@ CHECKS = (
           ("-m","unittest","-v","test_replay_boundary"), ("replay.py","test_replay_boundary.py"), isolated=True),
     Check("foil-feed-motion-math", "core/foil-feed-lab", "node", ("--test","feed.test.mjs"), ("feed.mjs","feed.test.mjs")),
     Check("foil-stage-projection", "core/foil-feed-stage-lab", "node", ("--test","stage.test.mjs"), ("stage.mjs","stage.test.mjs")),
+    Check("admission-dry-run", "integration/admission-lab", "python",
+          ("-m","unittest","-v","test_admission"), ("admission.py","test_admission.py"), isolated=True),
+    Check("foil-spool-math", "core/foil-spool-lab", "node", ("--test","spool.test.mjs"), ("spool.mjs","spool.test.mjs")),
     Check("release-preflight", "integration/release-preflight", "python",
           ("-m","unittest","-v","test_release_preflight"),
           ("release_preflight.py","audit_clean.py","test_release_preflight.py")),
@@ -306,9 +329,9 @@ FIXED_INPUTS = ("integration/scene-contract.json",
                 "pbr-studio-demo.html","vendor/sources/three/build/three.module.js",
                 "vendor/sources/three/build/three.core.js",
                 "foil-hero-A.html","foil-hero-B.html","foil-hero-C.html",
-                "foil-feed-D.html","foil-feed-E.html")
+                "foil-feed-D.html","foil-feed-E.html","foil-spool-hook.html")
 # Fixed root-level demo identity; never opened by browser or subprocess.
-FOIL_DEMO_PINS = {'foil-hero-A.html': 'ea4c96c96ba1a847a05eea3914305aff88a121c99870bde66239c3030108807d', 'foil-hero-B.html': 'd643cb071d8c283ba8fd1a0607847ac6a3b5fdf993b6b9340ae28e0de671fda6', 'foil-hero-C.html': '47818efba996e54a230b98c8da2ddf6b59f71fed657e5f2f7282183ebffc623a', 'foil-feed-D.html': '2acf4180bb7405efb78c608dd3e03a86f8b33fa2257b571473859877119b0cd2', 'foil-feed-E.html': '040a435ef7b79806677518c5c2b0405128f01846817e21840ff75f3636d46715'}
+FOIL_DEMO_PINS = {'foil-hero-A.html': 'ea4c96c96ba1a847a05eea3914305aff88a121c99870bde66239c3030108807d', 'foil-hero-B.html': 'd643cb071d8c283ba8fd1a0607847ac6a3b5fdf993b6b9340ae28e0de671fda6', 'foil-hero-C.html': '47818efba996e54a230b98c8da2ddf6b59f71fed657e5f2f7282183ebffc623a', 'foil-feed-D.html': '2acf4180bb7405efb78c608dd3e03a86f8b33fa2257b571473859877119b0cd2', 'foil-feed-E.html': '040a435ef7b79806677518c5c2b0405128f01846817e21840ff75f3636d46715', 'foil-spool-hook.html': '906020d6eeeb698e02a761f87116e403d8f75eae3925aed3455614859164297f'}
 NATIVE_INPUTS = ("core/realism-lab/evidence/dot-realism-baseline.mp4",
                  "core/realism-lab/evidence/dot-realism-enhanced.mp4")
 GENERATED_EVIDENCE = ("performance/benchmark.json","performance/mesh-preflight/benchmark.json",
@@ -352,7 +375,9 @@ PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
     "integration/check-all-v12-result.json","integration/check-all-v12-native-result.json",
     "integration/check-all-v13-result.json","integration/check-all-v13-native-result.json",
     "integration/release-clean-proof/0e752cf-proof.json",
-    "integration/check-all-v14-result.json","integration/check-all-v14-native-result.json")
+    "integration/check-all-v14-result.json","integration/check-all-v14-native-result.json",
+    "integration/check-all-v15-result.json","integration/check-all-v15-native-result.json",
+    "integration/release-clean-proof/54b03e0-proof.json")
 
 
 def digest(path):

@@ -1,0 +1,8 @@
+7be227e407ac7ffb12e7b584bca59f2d3de958e48a1df4661633d4eba5fa65a7  core/foil-spool-lab/spool.mjs
+9b782a503f28f7deef1814f1a439f8fb52c58d3ab89cf7e38446dbc3f7eec083  core/foil-spool-lab/spool.test.mjs
+cdc5439a32435d5d5619d1f948978efd1d77dd3f1157b2d0b2a38f25584d41e0  core/foil-spool-lab/bench-spool.mjs
+b8ec470e5e2aa00532e18651b0563b7bd2630c9ad2b9713a1c5531b912293938  core/foil-spool-lab/README.md
+fa0dad95c63434b911425e335a3251f1fa6a135a96d3b64cfb5f1d0280ff99ef  core/foil-spool-lab/evidence/reference-pins.json
+91165c223712b273c17b98aeacf138ed7fa874a54d35a19683f716e108711f0a  core/foil-spool-lab/evidence/still-measurements.json
+18cc595a9639aab9ac9a29f06e653bba4e92b0ea532ea1b1c8f62b88ab54ab11  core/foil-spool-lab/evidence/v2-spool-frame15.jpg
+906020d6eeeb698e02a761f87116e403d8f75eae3925aed3455614859164297f  foil-spool-hook.html

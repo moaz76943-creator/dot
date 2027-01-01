@@ -1,0 +1,34 @@
+{
+  "status": "ONE_STILL_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "frame": 15,
+  "seconds": 0.5,
+  "stats": {
+    "mode": "spool-E",
+    "spec": {
+      "radius": 0.32,
+      "centerY": 0.326,
+      "centerZ": -1.42,
+      "width": 1.94,
+      "thickness": 0.006,
+      "coreOuter": 0.13,
+      "coreInner": 0.097,
+      "speed": 0.28,
+      "duration": 2
+    },
+    "pathLength": 3.440785565911437,
+    "contact": "sheet lower face on worktop and top meets spool bottom tangent; integral continuous strip",
+    "notPhysicalSimulation": true
+  },
+  "initMs": 1006.104,
+  "seekMs": 177.098,
+  "captureMs": 1530.847,
+  "combinedMs": 1707.945,
+  "bytes": 76579,
+  "pageErrors": [],
+  "timing": "cold host capture; no throughput claim"
+}
