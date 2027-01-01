@@ -35,3 +35,5 @@ Copied source is separated from active code. `upstream-audit/code/` is quarantin
 
 ## Native materials experiment
 [Realism lab](core/realism-lab/README.md): actual 60-frame A/B at 1080×1920 and 30fps. Baseline 39.2s, enhanced 43.6s renderer time. More convincing reflections and material separation, but chunky gear geometry still stylized; **HOLD for production quality**. No change to stable core. The test videos are development evidence only, not reels for publication.
+
+[Precision geometry C](core/realism-lab-v2/README.md): grounded base, revised tooth profile and subdued material texture; 47.1s for the same native 60-frame audition. More convincing but still stylized, production HOLD. [Native segment reuse](performance/segment-reuse/README.md) combines compatible silent segments losslessly in 0.13–0.265s; verifies exact compressed packets and decoded pixels. Full verification took 4.3–12.9s. No complete-reel speed claim.

@@ -1,0 +1,10 @@
+test_actual_incompatible_timebase (test_segment_reuse.TestSegmentReuse.test_actual_incompatible_timebase) ... ok
+test_disguised_ffconcat_and_nonregular_rejected (test_segment_reuse.TestSegmentReuse.test_disguised_ffconcat_and_nonregular_rejected) ... ok
+test_incompatible_contract (test_segment_reuse.TestSegmentReuse.test_incompatible_contract) ... ok
+test_missing_and_corrupt (test_segment_reuse.TestSegmentReuse.test_missing_and_corrupt) ... ok
+test_native_concat_and_exact_order (test_segment_reuse.TestSegmentReuse.test_native_concat_and_exact_order) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.165s
+
+OK

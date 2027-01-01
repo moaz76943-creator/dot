@@ -108,5 +108,32 @@
     },
     "hyperframes": "QUARANTINE_SOURCE_ONLY",
     "sculta": "QUARANTINE_SOURCE_ONLY"
+  },
+  "precision_geometry_experiment": {
+    "status": "PASS_NATIVE_AND_VISUAL_IMPROVEMENT_HOLD_PRODUCTION",
+    "source": "core/realism-lab-v2/evidence/measurements.json",
+    "renderer_s": 47.1,
+    "frames": 60,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "stable_engine_changed": false
+  },
+  "native_segment_reuse": {
+    "status": "PASS_SILENT_COMPATIBLE_SEGMENTS_ONLY",
+    "frames": 120,
+    "copy_s_range": [
+      0.13,
+      0.265
+    ],
+    "full_verification_s_range": [
+      4.321,
+      12.882
+    ],
+    "exact_packet_order": true,
+    "exact_decoded_frame_order": true,
+    "source": "performance/segment-reuse/benchmark.json",
+    "not_complete_reel_speed": true
   }
 }
