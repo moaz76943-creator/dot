@@ -1,0 +1,220 @@
+{
+  "all_306_files_unchanged_after": true,
+  "default": {
+    "all_pass": true,
+    "check_groups": 15,
+    "checks": [
+      {
+        "exit_code": 0,
+        "name": "vendor-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "vendor-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "core-timing",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "liquid-state",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "performance-fixture",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "mesh-preflight",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "scene-plan",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "runner-negative",
+        "status": "PASS"
+      }
+    ],
+    "elapsed_seconds": 8.176225,
+    "generated_binary_evidence": {},
+    "optional_skipped": [
+      "native-segment-reuse"
+    ],
+    "quarantine_execution": "NOT_ATTEMPTED",
+    "tracked_input_hashes_stable": true
+  },
+  "exact_blob_size_sha256_verified": true,
+  "excluded": [
+    "CHECKPOINT.json"
+  ],
+  "external_runtime": {
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1",
+    "ffmpeg_flags": {
+      "--enable-gpl": true,
+      "--enable-libass": true,
+      "--enable-libx264": true,
+      "--enable-nonfree": false,
+      "--enable-shared": true,
+      "--enable-version3": false
+    },
+    "ffmpeg_license_output": "GNU GPL enabled according to installed binary -L output; external binary not copied or redistributed. Node and Python external installed runtime; no license or complete third-party redistribution assessment made.",
+    "ffprobe": "ffprobe version 7.1.6-0+deb13u1",
+    "node": "v24.24.0",
+    "python": "Python 3.12.16"
+  },
+  "extra_source_files_after": 0,
+  "extraction_manifest_sha256": "50d0f22817324dfc8d12379c058fdc9b402682a00b86719325976859e0e9858c",
+  "limits": "No new full 1080p reel, package installation, remote publishing, or protected credentials included.",
+  "native": {
+    "all_pass": true,
+    "check_groups": 16,
+    "checks": [
+      {
+        "exit_code": 0,
+        "name": "vendor-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "vendor-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "core-timing",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "liquid-state",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "performance-fixture",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "mesh-preflight",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "scene-plan",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "runner-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "native-segment-reuse",
+        "status": "PASS"
+      }
+    ],
+    "elapsed_seconds": 13.134767,
+    "generated_binary_evidence": {
+      "performance/segment-reuse/native-A-then-B.mp4": {
+        "bytes": 2439047,
+        "sha256": "ef1b870dafc356b2564aac6dbd536c0e31e951741ba8aa4f0ccfa2fecd8b2428"
+      }
+    },
+    "optional_skipped": [],
+    "quarantine_execution": "NOT_ATTEMPTED",
+    "tracked_input_hashes_stable": true
+  },
+  "path_visual": {
+    "fail": 0,
+    "pass": 4,
+    "status": "PASS",
+    "tests": 4
+  },
+  "schema": "dot.graphics.clean-release-proof.v1",
+  "scope": "Clean private export of exact public-equivalent local source tree; no remote access or fetching packages. Test-only visual/fixture checks, not production or runtime safety certification.",
+  "source_bytes": 14837464,
+  "source_commit": "da3a596c13776501533820afda66f83918a0fcb8",
+  "source_files": 306
+}

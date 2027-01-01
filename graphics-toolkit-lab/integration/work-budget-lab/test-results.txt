@@ -1,0 +1,14 @@
+test_active_stale_no_duplicate (test_work_budget.TestBudget.test_active_stale_no_duplicate) ... ok
+test_cache_exact_verified_only (test_work_budget.TestBudget.test_cache_exact_verified_only) ... ok
+test_critical_path_budget_and_comparison (test_work_budget.TestBudget.test_critical_path_budget_and_comparison) ... ok
+test_external_shared_reservation (test_work_budget.TestBudget.test_external_shared_reservation) ... ok
+test_holds_nonblocking (test_work_budget.TestBudget.test_holds_nonblocking) ... ok
+test_invalid_cycle_and_clock (test_work_budget.TestBudget.test_invalid_cycle_and_clock) ... ok
+test_overcommitted_existing_work_preserved (test_work_budget.TestBudget.test_overcommitted_existing_work_preserved) ... ok
+test_resume_existing_and_expense_limit (test_work_budget.TestBudget.test_resume_existing_and_expense_limit) ... ok
+test_unknown_active_release_continues_other_work (test_work_budget.TestBudget.test_unknown_active_release_continues_other_work) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.028s
+
+OK

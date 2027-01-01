@@ -1,0 +1,20 @@
+✔ wide object: all projected corners inside safe area through orbit/dolly (20.348336ms)
+✔ tall object: fit respects restricted top/bottom crop (4.137337ms)
+✔ moving object/target, explicit optical shift and exact endpoint tracking (4.900133ms)
+✔ uniform dolly moves subject larger without leaving safe zone (2.308842ms)
+✔ impossible requested motion explicitly reduces to static recenter (4.241289ms)
+✔ impossible distance or crop rejected; no blind fallback pose (2.232939ms)
+✔ invalid inputs and out-of-range seeks fail (2.63983ms)
+✔ random/reverse absolute sample seeks are identical, and arbitrary frames are independently guarded (59.452385ms)
+✔ sparse sampling is not a continuous guarantee; guarded intermediate seek rejects (17.913468ms)
+✔ sparse input vectors fail explicitly before planning (1.818623ms)
+✔ off-axis planner projects actual Three perspective matrix consistently (23.726425ms)
+✔ near/far conflict rejects near-plane-crossing candidate without fallback (3.786143ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 302.822624

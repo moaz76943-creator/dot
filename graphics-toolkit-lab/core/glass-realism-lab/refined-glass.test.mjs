@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict';import test from 'node:test';
+import {T} from '../src/studio.mjs';
+import {LIQUID_PROFILE,innerRadius,containedProfile,liquidGeometry,mountRefinedGlass} from './refined-glass.mjs';
+test('liquid profile and every interpolated edge stay inside wall',()=>{assert.equal(containedProfile(),true);assert.throws(()=>innerRadius(.1));for(let i=1;i<LIQUID_PROFILE.length;i++){const [r0,y0]=LIQUID_PROFILE[i-1],[r1,y1]=LIQUID_PROFILE[i];for(let j=0;j<=100;j++){const p=j/100,r=r0+(r1-r0)*p,y=y0+(y1-y0)*p;assert.ok(r<=innerRadius(y)-.01+1e-8,'inner wall penetration')}}});
+test('lathe mesh vertices preserve containment',()=>{const g=liquidGeometry(),a=g.attributes.position.array;for(let i=0;i<a.length;i+=3){assert.ok(Math.hypot(a[i],a[i+2])<=innerRadius(a[i+1])-.01+1e-6)}assert.ok(g.index.count<12000)});
+test('D uses clear nonmetal optics and common vessel/inner coordinate origin',()=>{const renderer={},p=mountRefinedGlass({scene:new T.Scene(),renderer});assert.deepEqual(p.liquid.position.toArray(),p.glass.position.toArray());assert.equal(p.stats.roughness,.018);assert.equal(p.stats.transmission,.985);assert.equal(renderer.transmissionResolutionScale,.5);assert.equal(p.stats.waterModel,'opaque PBR proxy')});

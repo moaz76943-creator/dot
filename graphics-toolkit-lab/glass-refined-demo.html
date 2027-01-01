@@ -1,0 +1,20 @@
+<!doctype html><html data-width="1080" data-height="1920" data-fps="30" data-duration="2"><head><meta charset="utf-8"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#253847}canvas{width:100%;height:100%;display:block}</style></head><body><canvas></canvas><script type="module">
+import {T,studio,mesh,material,roundedBox} from './core/src/studio.mjs';
+import {glassEnvironment} from './core/glass-realism-lab/glass.mjs';
+import {mountRefinedGlass} from './core/glass-realism-lab/refined-glass.mjs';
+import {smooth} from './core/src/timing.mjs';
+const st=studio(document.querySelector('canvas'));glassEnvironment(st);
+const {scene,camera}=st;
+const proof=mountRefinedGlass(st);
+const floor=mesh(scene,new T.PlaneGeometry(18,18),material('black',{color:0x344757,roughness:.58}),[0,-.02,0]);floor.rotation.x=-Math.PI/2;
+const base=mesh(scene,new T.CylinderGeometry(.89,.94,.13,64),material('steel',{color:0x8aa0ac,roughness:.3}),[0,.065,0]);
+const stripeMat=new T.MeshStandardMaterial({color:0xca8e4d,metalness:.2,roughness:.36});
+const column=mesh(scene,roundedBox(.45,1.91,.37,.06),stripeMat,[-.64,1.0,-.85]);
+const second=mesh(scene,roundedBox(.24,1.91,.31,.035),material('ceramic',{color:0xddd8c7,roughness:.3}),[.35,1.0,-.93]);
+const contact=new T.Mesh(new T.PlaneGeometry(2.3,1.8),new T.ShaderMaterial({transparent:true,depthWrite:false,vertexShader:'varying vec2 p;void main(){p=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec2 p;void main(){float a=(1.-smoothstep(.25,1.,length((p-.5)*2.)))*.48;gl_FragColor=vec4(0.01,0.02,0.03,a);}'}));scene.add(contact);contact.position.y=-.009;contact.rotation.x=-Math.PI/2;
+camera.position.set(1.10,1.60,5.6);camera.fov=36;camera.updateProjectionMatrix();camera.lookAt(0,1.05,0);
+function render(t){column.position.x=-.64+.5*smooth(t/2);second.position.x=.35-.21*smooth(t/2);st.render()}
+window.__renderFrame=(i,fps=30)=>render(i/fps);
+if(window.gm?.onFrame)window.gm.onFrame(render);else render(0);
+window.DOT_GLASS_STATS=proof.stats;window.SCENE_READY=true;
+</script></body></html>

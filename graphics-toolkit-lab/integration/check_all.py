@@ -52,6 +52,16 @@ CHECKS = (
           ("state.test.mjs","state.mjs","liquid.mjs")),
     Check("path-math", "core/path-lab", "node", ("--test","path.test.mjs"),
           ("path.test.mjs","path.mjs")),
+    Check("path-visual", "core/path-visual-lab", "node", ("--test","flow.test.mjs"),
+          ("flow.test.mjs","flow-state.mjs","flow-visual.mjs")),
+    Check("camera-math", "core/camera-lab", "node", ("--test","camera.test.mjs"),
+          ("camera.test.mjs","camera.mjs")),
+    Check("camera-review", "core/camera-lab", "node", ("--test","review.test.mjs"),
+          ("review.test.mjs","camera.mjs")),
+    Check("glass-material", "core/glass-realism-lab", "node", ("--test","glass.test.mjs"),
+          ("glass.test.mjs","glass.mjs")),
+    Check("glass-refined", "core/glass-realism-lab", "node", ("--test","refined-glass.test.mjs"),
+          ("refined-glass.test.mjs","refined-glass.mjs","glass.mjs")),
     Check("performance-fixture", "performance", "python", ("-m","unittest","-v","test_performance"),
           ("test_performance.py","shot_cache.py","raw_pipe.py"), isolated=True),
     Check("mesh-preflight", "performance/mesh-preflight", "python",
@@ -60,6 +70,9 @@ CHECKS = (
     Check("scene-plan", "integration/scene-planner", "python",
           ("-m","unittest","-v","test_scene_planner"),
           ("scene_planner.py","test_scene_planner.py"), isolated=True),
+    Check("work-budget", "integration/work-budget-lab", "python",
+          ("-m","unittest","-v","test_work_budget"),
+          ("work_budget.py","test_work_budget.py"), isolated=True),
     Check("runner-negative", "integration", "python", ("-m","unittest","-v","test_check_all"),
           ("check_all.py","test_check_all.py")),
     Check("native-segment-reuse", "performance/segment-reuse", "python",
@@ -72,11 +85,15 @@ FIXED_INPUTS = ("integration/scene-contract.json",
 NATIVE_INPUTS = ("core/realism-lab/evidence/dot-realism-baseline.mp4",
                  "core/realism-lab/evidence/dot-realism-enhanced.mp4")
 GENERATED_EVIDENCE = ("performance/benchmark.json","performance/mesh-preflight/benchmark.json",
-                      "integration/scene-planner/benchmark.json")
+                      "integration/scene-planner/benchmark.json","integration/work-budget-lab/benchmark.json")
 NATIVE_EVIDENCE = ("performance/segment-reuse/benchmark.json",
                    "performance/segment-reuse/native-A-then-B.mp4")
-PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + ("core/path-lab/evidence.json",
-                                                         "core/path-lab/test-evidence.log")
+PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
+    "core/path-lab/evidence.json","core/path-lab/test-evidence.log",
+    "core/path-visual-lab/evidence/three-frame-strip.png",
+    "core/camera-lab/evidence.json","core/camera-lab/test-evidence.log",
+    "integration/check-all-result.json","integration/check-all-native-result.json",
+    "integration/check-all-isolated-result.json","integration/check-all-isolated-native-result.json")
 
 
 def digest(path):

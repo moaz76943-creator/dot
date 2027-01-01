@@ -1,0 +1,40 @@
+{
+  "status": "PASS_STILLS_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "initMs": 612.718,
+  "stats": {
+    "variant": "refined",
+    "geometryVertices": 1533,
+    "triangles": 2880,
+    "liquidVertices": 1168,
+    "transmission": 0.985,
+    "transmissionScale": 0.5,
+    "roughness": 0.018,
+    "contained": true,
+    "waterModel": "opaque PBR proxy"
+  },
+  "frames": [
+    {
+      "frame": 9,
+      "seconds": 0.3,
+      "seekMs": 1194.191,
+      "captureMs": 1406.491,
+      "combinedMs": 2600.682,
+      "bytes": 83216
+    },
+    {
+      "frame": 45,
+      "seconds": 1.5,
+      "seekMs": 4.44,
+      "captureMs": 519.773,
+      "combinedMs": 524.213,
+      "bytes": 82411
+    }
+  ],
+  "pageErrors": [],
+  "baseline": "prior B physical-half, same camera/lighting/geometry of glass; liquid geometry and optical glass parameters intentionally changed. Not repeated controlled timing."
+}

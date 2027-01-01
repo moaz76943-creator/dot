@@ -1,0 +1,9 @@
+{
+  "scope": "synthetic cost-plan forecast only; not measured render performance",
+  "sequential_projected_seconds": 12.0,
+  "bounded_projected_seconds": 6.0,
+  "deterministic_replans": 200,
+  "planner_elapsed_seconds": 0.025068576993362512,
+  "capacity_pass": true,
+  "actual_renderer_seconds": null
+}

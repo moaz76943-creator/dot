@@ -1,0 +1,100 @@
+{
+  "status": "PASS_STILLS_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "framesPerMode": 2,
+  "geometryCameraLighting": "identical except reference alpha reflection strips and optical material/scale",
+  "timing": "host performance.now wall clock",
+  "results": [
+    {
+      "quality": "alpha",
+      "initMs": 921.902,
+      "stats": {
+        "geometryVertices": 1533,
+        "triangles": 2880,
+        "transmission": 0,
+        "transmissionScale": null
+      },
+      "frames": [
+        {
+          "frame": 9,
+          "seconds": 0.3,
+          "seekMs": 450.55,
+          "captureMs": 2081.179,
+          "combinedMs": 2531.728,
+          "bytes": 53623
+        },
+        {
+          "frame": 45,
+          "seconds": 1.5,
+          "seekMs": 4.829,
+          "captureMs": 209.657,
+          "combinedMs": 214.486,
+          "bytes": 53368
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "quality": "physical-half",
+      "initMs": 617.074,
+      "stats": {
+        "geometryVertices": 1533,
+        "triangles": 2880,
+        "transmission": 0.96,
+        "transmissionScale": 0.5
+      },
+      "frames": [
+        {
+          "frame": 9,
+          "seconds": 0.3,
+          "seekMs": 618.289,
+          "captureMs": 1539.164,
+          "combinedMs": 2157.452,
+          "bytes": 81382
+        },
+        {
+          "frame": 45,
+          "seconds": 1.5,
+          "seekMs": 5.712,
+          "captureMs": 395.108,
+          "combinedMs": 400.821,
+          "bytes": 79716
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "quality": "physical-quarter",
+      "initMs": 588.221,
+      "stats": {
+        "geometryVertices": 1533,
+        "triangles": 2880,
+        "transmission": 0.96,
+        "transmissionScale": 0.25
+      },
+      "frames": [
+        {
+          "frame": 9,
+          "seconds": 0.3,
+          "seekMs": 879.589,
+          "captureMs": 1335.152,
+          "combinedMs": 2214.74,
+          "bytes": 86239
+        },
+        {
+          "frame": 45,
+          "seconds": 1.5,
+          "seekMs": 5.812,
+          "captureMs": 351.273,
+          "combinedMs": 357.085,
+          "bytes": 83905
+        }
+      ],
+      "pageErrors": []
+    }
+  ]
+}

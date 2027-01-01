@@ -206,13 +206,14 @@
   },
   "unified_lab_check": {
     "status": "PASS_LOCAL_NOT_PRODUCTION",
-    "default_groups": 15,
-    "native_groups": 16,
-    "default_s": 9.296,
-    "native_s": 15.151,
+    "default_groups": 21,
+    "native_groups": 22,
+    "default_s": 9.244,
+    "native_s": 14.69,
     "source": "integration/CHECK_ALL.md",
     "prior_evidence_unchanged": true,
-    "quarantined_code_execution": false
+    "quarantined_code_execution": false,
+    "latest_evidence": "integration/check-all-v3-native-result.json"
   },
   "path_visual_integration": {
     "status": "PASS_STILLED_LAB_HOLD_PRODUCTION",
@@ -220,5 +221,31 @@
     "tests": 4,
     "still_frames": 3,
     "no_physics_claim": true
+  },
+  "camera_lab": {
+    "status": "PASS_MATH_ONLY_HOLD_VISUAL_ADAPTER",
+    "tests": 12,
+    "source": "core/camera-lab/README.md",
+    "three_projection_independent_accuracy": 1e-10
+  },
+  "work_budget_lab": {
+    "status": "PASS_SYNTHETIC_FIXTURES_ONLY",
+    "tests": 9,
+    "projected_seq_s": 12,
+    "projected_bounded_s": 6,
+    "source": "integration/work-budget-lab/README.md",
+    "actual_renderer_throughput_measured": false
+  },
+  "glass_refinement": {
+    "status": "HOLD_PRODUCTION",
+    "source": "core/glass-realism-lab/REFINED.md",
+    "standalone_tests": 6,
+    "warm_still_A_B_C_D_ms": [
+      214.486,
+      400.821,
+      357.1,
+      524.213
+    ],
+    "limitations": "improved glass/liquid containment and curved highlights but incomplete water optics; expensive warm single-sample times, not full render throughput"
   }
 }
