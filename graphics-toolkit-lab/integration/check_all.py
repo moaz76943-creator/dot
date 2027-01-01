@@ -6,6 +6,7 @@ from dataclasses import dataclass
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -38,6 +39,29 @@ CHECKS = (
           ("verify_quarantine.py",), ("verify_quarantine.py","MANIFEST.json"), integrity=True),
     Check("lottie-quarantine-identity", "upstream-audit/quarantine-effects", "python",
           ("verify_quarantine.py",), ("verify_quarantine.py","MANIFEST.json"), integrity=True),
+    Check("filament-quarantine-identity", "upstream-audit/quarantine-pbr", "python",
+          ("verify_quarantine.py",), ("verify_quarantine.py","MANIFEST.json",
+           "filament/LICENSE","filament/shaders/src/common_defines.glsl",
+           "filament/shaders/src/common_math.glsl","filament/shaders/src/common_shading.fs",
+           "filament/shaders/src/surface_material.fs","filament/shaders/src/surface_brdf.fs",
+           "filament/shaders/src/surface_lighting.fs","filament/shaders/src/surface_shading_model_standard.fs",
+           "filament/shaders/src/surface_light_indirect.fs"), integrity=True),
+    Check("camera-evidence-pair-digest", "core/camera-visual-lab", "digest",
+          ("91892b20883af58e8b9fc497d603cb11a2d39137f614bbc694b495f8742c5b19",
+           "6d415a35116cc7e274e002538fb763619b8eb1d53971c5018018d6d192136a40",
+           "cdea09f6ea02403a660c231a104005cbb0f313a084ceecb2a98b4bd0159b414f"),
+          ("evidence/PAIR-SHA256SUMS","evidence/planned-60.png","evidence/fixed-60.png"), integrity=True),
+    Check("material-evidence-pair-digest", "core/material-surface-lab", "digest",
+          ("56b81b209b1bee126d76fdb5a0fdea6bf21a941e2a2bf54b458843176e6d3797",
+           "18ef75bd1db9e89c5303483616ab2ebdcf5a6a3f69a72c26e4da515d82d797d4"),
+          ("evidence/compare-45.png","evidence/measurements.json"), integrity=True),
+    Check("material-bc-d-evidence-digest", "core/material-surface-lab", "digest",
+          ("fc06a28352f023c4e2ac801c98cd7f307b3e3766a6c093334677c133f7f026c5",
+           "7fb1171760d31225d902a75ad45dd4f1a88d1bcbe168a7785a0fc7df1bf64159",
+           "531076405e23c6deb1091cf8e6e844fe6e22f91d9c0d2ddcd1c27e563393a1fe",
+           "997bf12ce1594fb77fe7bb4c79ead1cf542229bd8e28e4130b59ef4ed03b833e"),
+          ("evidence/corrected-B-C-45.png","evidence/corrected-measurements.json",
+           "evidence/refined-59.png","evidence/refined-measurements.json"), integrity=True),
     Check("vendor-negative", "vendor", "python", ("-m","unittest","-v","test_verify_vendor"),
           ("verify_vendor.py","test_verify_vendor.py","tools_manifest.json")),
     Check("upstream-negative", "upstream-audit", "python", ("-m","unittest","-v","test_verify_upstream"),
@@ -46,6 +70,9 @@ CHECKS = (
           ("-m","unittest","-v","test_verify_quarantine"), ("verify_quarantine.py","test_verify_quarantine.py","MANIFEST.json")),
     Check("lottie-quarantine-negative", "upstream-audit/quarantine-effects", "python",
           ("-m","unittest","-v","test_verify_quarantine"), ("verify_quarantine.py","test_verify_quarantine.py","MANIFEST.json")),
+    Check("filament-quarantine-negative", "upstream-audit/quarantine-pbr", "python",
+          ("-m","unittest","-v","test_verify_quarantine"),
+          ("verify_quarantine.py","test_verify_quarantine.py","MANIFEST.json")),
     Check("core-timing", "core", "node", ("--test","tests/timing.test.mjs"),
           ("tests/timing.test.mjs","src/timing.mjs","src/studio.mjs")),
     Check("liquid-state", "core/effects-lab", "node", ("--test","state.test.mjs"),
@@ -62,6 +89,12 @@ CHECKS = (
           ("glass.test.mjs","glass.mjs")),
     Check("glass-refined", "core/glass-realism-lab", "node", ("--test","refined-glass.test.mjs"),
           ("refined-glass.test.mjs","refined-glass.mjs","glass.mjs")),
+    Check("material-surface", "core/material-surface-lab", "node",
+          ("--test","surface.test.mjs","corrected-surface.test.mjs"),
+          ("surface.test.mjs","corrected-surface.test.mjs","surface.mjs","products.mjs","corrected-surface.mjs")),
+    Check("material-framing", "core/material-surface-lab", "node",
+          ("--test","framing.test.mjs"),
+          ("framing.test.mjs","framing.mjs","products.mjs","refined-surface.mjs")),
     Check("performance-fixture", "performance", "python", ("-m","unittest","-v","test_performance"),
           ("test_performance.py","shot_cache.py","raw_pipe.py"), isolated=True),
     Check("mesh-preflight", "performance/mesh-preflight", "python",
@@ -73,6 +106,9 @@ CHECKS = (
     Check("work-budget", "integration/work-budget-lab", "python",
           ("-m","unittest","-v","test_work_budget"),
           ("work_budget.py","test_work_budget.py"), isolated=True),
+    Check("receipt-planning", "integration/receipt-planning-lab", "python",
+          ("-m","unittest","-v","test_receipt_adapter"),
+          ("receipt_adapter.py","test_receipt_adapter.py"), isolated=True),
     Check("runner-negative", "integration", "python", ("-m","unittest","-v","test_check_all"),
           ("check_all.py","test_check_all.py")),
     Check("native-segment-reuse", "performance/segment-reuse", "python",
@@ -81,11 +117,13 @@ CHECKS = (
 )
 FIXED_INPUTS = ("integration/scene-contract.json",
                 "core/realism-lab/evidence/measurements.json",
-                "core/realism-lab-v2/evidence/measurements.json")
+                "core/realism-lab-v2/evidence/measurements.json",
+                "core/camera-visual-lab/adapter.mjs")
 NATIVE_INPUTS = ("core/realism-lab/evidence/dot-realism-baseline.mp4",
                  "core/realism-lab/evidence/dot-realism-enhanced.mp4")
 GENERATED_EVIDENCE = ("performance/benchmark.json","performance/mesh-preflight/benchmark.json",
-                      "integration/scene-planner/benchmark.json","integration/work-budget-lab/benchmark.json")
+                      "integration/scene-planner/benchmark.json","integration/work-budget-lab/benchmark.json",
+                      "integration/receipt-planning-lab/benchmark.json")
 NATIVE_EVIDENCE = ("performance/segment-reuse/benchmark.json",
                    "performance/segment-reuse/native-A-then-B.mp4")
 PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
@@ -93,7 +131,10 @@ PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
     "core/path-visual-lab/evidence/three-frame-strip.png",
     "core/camera-lab/evidence.json","core/camera-lab/test-evidence.log",
     "integration/check-all-result.json","integration/check-all-native-result.json",
-    "integration/check-all-isolated-result.json","integration/check-all-isolated-native-result.json")
+    "integration/check-all-isolated-result.json","integration/check-all-isolated-native-result.json",
+    "integration/check-all-v3-result.json","integration/check-all-v3-native-result.json",
+    "integration/check-all-v4-result.json","integration/check-all-v4-native-result.json",
+    "integration/check-all-v5-result.json","integration/check-all-v5-native-result.json")
 
 
 def digest(path):
@@ -126,6 +167,9 @@ def stage_fixture(root, isolated_root, check):
     names = [f"{check.cwd}/{name}" for name in check.files]
     if check.name == "scene-plan":
         names.extend(FIXED_INPUTS)
+    if check.name == "receipt-planning":
+        names.extend(("performance/shot_cache.py","performance/raw_pipe.py",
+                      "integration/work-budget-lab/work_budget.py"))
     if check.native:
         names.extend(NATIVE_INPUTS)
     for name in names:
@@ -160,11 +204,22 @@ def run_check(check, root, *, run=subprocess.run):
             raise ValueError("nonlocal or linked check directory")
         for file in check.files:
             regular_local(root, f"{check.cwd}/{file}")
-        command = [executable("nice"),"-n","15",executable(check.executable),*check.args]
-        child = run(command, cwd=cwd, env=clean_env(), stdout=subprocess.PIPE,
-                    stderr=subprocess.STDOUT, timeout=TIMEOUT, text=True, check=False)
-        row.update({"exit_code":child.returncode,"output_tail":child.stdout[-4000:] if child.stdout else "",
-                    "status":"PASS" if child.returncode == 0 else "FAIL"})
+        if check.executable=="digest":
+            # Fixed allowlisted relative paths and pinned hashes only; no manifest
+            # supplied pathname is followed and no subprocess/renderer starts.
+            if len(check.files)!=len(check.args) or any(not re.fullmatch(r"[0-9a-f]{64}",x) for x in check.args):
+                raise ValueError("invalid pinned digest check")
+            actual={f:digest(regular_local(root,f"{check.cwd}/{f}")) for f in check.files}
+            if actual!=dict(zip(check.files,check.args)):
+                raise ValueError("pinned evidence digest mismatch")
+            row.update({"exit_code":0,"status":"PASS","digest_only":True,
+                        "verified_sha256":actual,"output_tail":"digest identity only; no process executed"})
+        else:
+            command = [executable("nice"),"-n","15",executable(check.executable),*check.args]
+            child = run(command, cwd=cwd, env=clean_env(), stdout=subprocess.PIPE,
+                        stderr=subprocess.STDOUT, timeout=TIMEOUT, text=True, check=False)
+            row.update({"exit_code":child.returncode,"output_tail":child.stdout[-4000:] if child.stdout else "",
+                        "status":"PASS" if child.returncode == 0 else "FAIL"})
     except (OSError, ValueError, subprocess.SubprocessError) as exc:
         row["error"] = f"{type(exc).__name__}: {exc}"
     row["elapsed_seconds"] = round(time.monotonic()-start,6)

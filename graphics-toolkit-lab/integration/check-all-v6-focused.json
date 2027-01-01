@@ -1,0 +1,69 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "performance-fixture",
+      "status": "PASS",
+      "exit_code": 0,
+      "output_tail": "test_cache_and_tampering (test_performance.TestLayer.test_cache_and_tampering) ... ok\ntest_changed_during_render (test_performance.TestLayer.test_changed_during_render) ... ok\ntest_incomplete_and_wrong_quality_rejected (test_performance.TestLayer.test_incomplete_and_wrong_quality_rejected) ... ok\ntest_parallel_single_flight (test_performance.TestLayer.test_parallel_single_flight) ... ok\ntest_pipe_vs_png (test_performance.TestLayer.test_pipe_vs_png) ... ok\ntest_probe_disguised_ffconcat_refused (test_performance.TestLayer.test_probe_disguised_ffconcat_refused) ... [mov,mp4,m4a,3gp,3g2,mj2 @ 0x564fce8850c0] moov atom not found\n/tmp/dot-perf-vpsmy4sd/disguised.mp4: Invalid data found when processing input\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x56065088f100] moov atom not found\n/tmp/dot-perf-vpsmy4sd/cache/e5437588052c9f39391c05ce02fe29b108a156fa16c27a9e234b476b34dac4e2/tmp_szlt1l3/shot.mp4: Invalid data found when processing input\nok\ntest_runtime_asset_invalidation (test_performance.TestLayer.test_runtime_asset_invalidation) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 9.129s\n\nOK\n",
+      "elapsed_seconds": 9.219852
+    },
+    {
+      "name": "receipt-planning",
+      "status": "PASS",
+      "exit_code": 0,
+      "output_tail": "test_concurrent_cold_single_flight_resume_and_hit (test_receipt_adapter.TestAdapter.test_concurrent_cold_single_flight_resume_and_hit) ... ok\ntest_differing_clock_offsets_not_collapsed (test_receipt_adapter.TestAdapter.test_differing_clock_offsets_not_collapsed) ... ok\ntest_keys_are_full_content_and_qualifier_specific (test_receipt_adapter.TestAdapter.test_keys_are_full_content_and_qualifier_specific) ... ok\ntest_missing_independent_proof_or_output_changed (test_receipt_adapter.TestAdapter.test_missing_independent_proof_or_output_changed) ... ok\ntest_plan_preserves_timeline_and_proof_gates (test_receipt_adapter.TestAdapter.test_plan_preserves_timeline_and_proof_gates) ... ok\ntest_tampered_active_preserved_but_not_usable (test_receipt_adapter.TestAdapter.test_tampered_active_preserved_but_not_usable) ... ok\ntest_tampered_receipt_holds_without_rerender (test_receipt_adapter.TestAdapter.test_tampered_receipt_holds_without_rerender) ... ok\ntest_unqualified_nonblocking_and_false_receipt (test_receipt_adapter.TestAdapter.test_unqualified_nonblocking_and_false_receipt) ... ok\ntest_unqualified_or_incomplete_rejected (test_receipt_adapter.TestAdapter.test_unqualified_or_incomplete_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 14.034s\n\nOK\n",
+      "elapsed_seconds": 14.13177
+    }
+  ],
+  "protected_before": {
+    "performance/benchmark.json": "22fb0cebd6aa7a6b4365e2700edc2601f3ec3cb883550ca3aba0e2672d8d5488",
+    "integration/receipt-planning-lab/benchmark.json": "9a1f838a1447faf9ea81ebd2a2c25411cf12c7e9a802c10a063cd248aa4b2f28",
+    "integration/check-all-v5-result.json": "9282fb18fa5c326dffb6c09f5eecf6e462c75e6f6e9429938d79fb44736ddc42",
+    "integration/check-all-v5-native-result.json": "776695b140ebe48b7cf5efdeb5c6e68ca281f48ac5952ca4afef216616c2f5b0"
+  },
+  "protected_after": {
+    "performance/benchmark.json": "22fb0cebd6aa7a6b4365e2700edc2601f3ec3cb883550ca3aba0e2672d8d5488",
+    "integration/receipt-planning-lab/benchmark.json": "9a1f838a1447faf9ea81ebd2a2c25411cf12c7e9a802c10a063cd248aa4b2f28",
+    "integration/check-all-v5-result.json": "9282fb18fa5c326dffb6c09f5eecf6e462c75e6f6e9429938d79fb44736ddc42",
+    "integration/check-all-v5-native-result.json": "776695b140ebe48b7cf5efdeb5c6e68ca281f48ac5952ca4afef216616c2f5b0"
+  },
+  "generated_evidence_json": {
+    "performance/benchmark.json": {
+      "fixture": {
+        "width": 108,
+        "height": 192,
+        "fps": 30,
+        "frames": 30,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "crf": 18,
+        "preset": "medium",
+        "stage": "fixture"
+      },
+      "direct_seconds": 0.14017980600328883,
+      "png_seconds": 0.31227805300295586,
+      "png_intermediate_bytes": 1761707,
+      "direct_bytes": 17415,
+      "png_video_bytes": 17415,
+      "decoded_sha256": "10f390f68915d52548f5aa17cae64f58c3cd4b649f8fb92561b1ffcea507416d",
+      "decoded_equal": true,
+      "container_equal": true,
+      "cache_miss_seconds": 1.1806352589992457,
+      "cache_hit_seconds": 0.3716505159973167,
+      "cache_render_calls": 1,
+      "scope": "single tiny synthetic fixture, no full-video or browser speed claim"
+    },
+    "integration/receipt-planning-lab/benchmark.json": {
+      "scope": "64x96 six-frame silent fixture, one actual encode; not native/browser throughput",
+      "cold_seconds": 1.8461096969986102,
+      "contested_hit_seconds": 2.2702444220049074,
+      "subsequent_verified_hit_seconds": 0.497177172001102,
+      "actual_render_calls": 1,
+      "output_sha256": "55a4048d2750ecf214e23d389bec6a18385ea1c1445436d524795906f3dd4413",
+      "bytes": 2943,
+      "cache_receipt_sha256": "547aae12690a18d59aeae39dbac12b68fd2de5094bcf466218fea419dfc74dfe",
+      "proof_roundtrip_exact": true
+    }
+  }
+}

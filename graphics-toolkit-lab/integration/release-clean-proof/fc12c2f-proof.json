@@ -1,0 +1,280 @@
+{
+  "all_336_files_unchanged_after": true,
+  "default": {
+    "all_pass": true,
+    "check_groups": 21,
+    "checks": [
+      {
+        "exit_code": 0,
+        "name": "vendor-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "vendor-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "core-timing",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "liquid-state",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-visual",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-review",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "glass-material",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "glass-refined",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "performance-fixture",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "mesh-preflight",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "scene-plan",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "work-budget",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "runner-negative",
+        "status": "PASS"
+      }
+    ],
+    "elapsed_seconds": 10.276256,
+    "generated_binary_evidence": {},
+    "generated_evidence_sha256": {
+      "integration/scene-planner/benchmark.json": "d48397dfe55d01b8c71d8d97b4af98e24938eb53229fc6f01c390c2002bbee2e",
+      "integration/work-budget-lab/benchmark.json": "dbaee9652db6c1c62bd9db3957258c4ed33950d108c3148ce689b3e7d149021a",
+      "performance/benchmark.json": "86e15ac69d94d795d787ac97118f493d01529b63a829fa275e567354f9cedd60",
+      "performance/mesh-preflight/benchmark.json": "d8f6b8ae74c8c48b149bcd618e1aa6141bd7c5eb3f298f3670c828e4bb3a80f8"
+    },
+    "optional_skipped": [
+      "native-segment-reuse"
+    ],
+    "quarantine_execution": "NOT_ATTEMPTED",
+    "tracked_input_hashes_stable": true
+  },
+  "delta_allowlist_files": 34,
+  "delta_allowlist_sha256": "c45d1581d208180fd82b74439342e4265b9dc191efc760992f36a9421131974b",
+  "exact_blob_size_sha256_verified": true,
+  "excluded": [
+    "CHECKPOINT.json"
+  ],
+  "external_runtime": {
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1",
+    "node": "v24.24.0",
+    "python": "Python 3.12.16"
+  },
+  "extra_source_files_after": 0,
+  "extraction_manifest_sha256": "3d699f2dc846a8f42804ff14261b42c94dfab590f83aa792c4fb2d633ff82c89",
+  "limits": "No new reel/renderer/package installation, publication, or private credentials. External runtimes used as already installed; no binaries redistributed.",
+  "native": {
+    "all_pass": true,
+    "check_groups": 22,
+    "checks": [
+      {
+        "exit_code": 0,
+        "name": "vendor-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "vendor-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "core-timing",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "liquid-state",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-visual",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-review",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "glass-material",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "glass-refined",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "performance-fixture",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "mesh-preflight",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "scene-plan",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "work-budget",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "runner-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "native-segment-reuse",
+        "status": "PASS"
+      }
+    ],
+    "elapsed_seconds": 13.95605,
+    "generated_binary_evidence": {
+      "performance/segment-reuse/native-A-then-B.mp4": {
+        "bytes": 2439047,
+        "sha256": "ef1b870dafc356b2564aac6dbd536c0e31e951741ba8aa4f0ccfa2fecd8b2428"
+      }
+    },
+    "generated_evidence_sha256": {
+      "integration/scene-planner/benchmark.json": "7ed58ce291d6f5d8aa9bd0f19a714823efe83d2590e622af30dcdae57c77de7c",
+      "integration/work-budget-lab/benchmark.json": "dc8e41d00da66f09d8521b08f9ec697e9f2355b5a186aa340fc6789b28b984cb",
+      "performance/benchmark.json": "ab7d49e5268d95be1167a1389cdc670967c40322361293f8e0eb280f1c5a002f",
+      "performance/mesh-preflight/benchmark.json": "94140e9bf0ba6554ef3cf24527c8eb6ab2b1e0880713e9d2b0fbb9268f8984b0",
+      "performance/segment-reuse/benchmark.json": "f803f40c8485de336d03391696e530ecbb29cc7ab5e309251bb705d185f92918",
+      "performance/segment-reuse/native-A-then-B.mp4": "ef1b870dafc356b2564aac6dbd536c0e31e951741ba8aa4f0ccfa2fecd8b2428"
+    },
+    "optional_skipped": [],
+    "quarantine_execution": "NOT_ATTEMPTED",
+    "tracked_input_hashes_stable": true
+  },
+  "schema": "dot.graphics.clean-release-proof.v1",
+  "scope": "Independent exact local public-equivalent export; no remote access or package downloads. V3 check runner only; not a production quality or runtime security certificate.",
+  "source_bytes": 15441013,
+  "source_commit": "fc12c2fbd7fe9ce3d5f888222d5a483dcf6569dc",
+  "source_files": 336
+}

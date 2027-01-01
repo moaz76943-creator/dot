@@ -1,0 +1,11 @@
+{
+  "scope": "64x96 six-frame silent fixture, one actual encode; not native/browser throughput",
+  "cold_seconds": 1.1687545150052756,
+  "contested_hit_seconds": 1.4802283280005213,
+  "subsequent_verified_hit_seconds": 0.5685591130022658,
+  "actual_render_calls": 1,
+  "output_sha256": "55a4048d2750ecf214e23d389bec6a18385ea1c1445436d524795906f3dd4413",
+  "bytes": 2943,
+  "cache_receipt_sha256": "547aae12690a18d59aeae39dbac12b68fd2de5094bcf466218fea419dfc74dfe",
+  "proof_roundtrip_exact": true
+}

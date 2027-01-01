@@ -1,0 +1,48 @@
+{
+  "status": "PASS_STILLS_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "initMs": 787.363,
+  "stats": {
+    "mode": "corrected",
+    "geometry": {
+      "bearing": {
+        "planar": 1536,
+        "cylinder": 1152
+      },
+      "cup": {
+        "planar": 1152,
+        "cylinder": 2304
+      }
+    },
+    "normalScale": {
+      "steel": 0.115,
+      "ceramic": 0.7
+    },
+    "anisotropy": 0,
+    "textureSize": 256
+  },
+  "frames": [
+    {
+      "frame": 9,
+      "seconds": 0.3,
+      "seekMs": 688.171,
+      "captureMs": 1164.767,
+      "combinedMs": 1852.938,
+      "bytes": 121370
+    },
+    {
+      "frame": 45,
+      "seconds": 1.5,
+      "seekMs": 4.745,
+      "captureMs": 256.966,
+      "combinedMs": 261.711,
+      "bytes": 126405
+    }
+  ],
+  "pageErrors": [],
+  "baseline": "prior A/B, same triangle geometry; UV mapping, camera framing, hemisphere intensity and materials intentionally changed."
+}

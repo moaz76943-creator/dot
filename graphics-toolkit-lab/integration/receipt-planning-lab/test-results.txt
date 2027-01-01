@@ -1,0 +1,14 @@
+test_concurrent_cold_single_flight_resume_and_hit (test_receipt_adapter.TestAdapter.test_concurrent_cold_single_flight_resume_and_hit) ... ok
+test_differing_clock_offsets_not_collapsed (test_receipt_adapter.TestAdapter.test_differing_clock_offsets_not_collapsed) ... ok
+test_keys_are_full_content_and_qualifier_specific (test_receipt_adapter.TestAdapter.test_keys_are_full_content_and_qualifier_specific) ... ok
+test_missing_independent_proof_or_output_changed (test_receipt_adapter.TestAdapter.test_missing_independent_proof_or_output_changed) ... ok
+test_plan_preserves_timeline_and_proof_gates (test_receipt_adapter.TestAdapter.test_plan_preserves_timeline_and_proof_gates) ... ok
+test_tampered_active_preserved_but_not_usable (test_receipt_adapter.TestAdapter.test_tampered_active_preserved_but_not_usable) ... ok
+test_tampered_receipt_holds_without_rerender (test_receipt_adapter.TestAdapter.test_tampered_receipt_holds_without_rerender) ... ok
+test_unqualified_nonblocking_and_false_receipt (test_receipt_adapter.TestAdapter.test_unqualified_nonblocking_and_false_receipt) ... ok
+test_unqualified_or_incomplete_rejected (test_receipt_adapter.TestAdapter.test_unqualified_or_incomplete_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 14.193s
+
+OK

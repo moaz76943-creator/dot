@@ -57,3 +57,9 @@ shot, mechanical = render_cached(cache, key, inputs, trusted_render, recompute=r
 ## Limits and licensing
 
 Original Python code, no third-party source copied. The existing FFmpeg/ffprobe processes are external executables, independently licensed/configured on the host; do not redistribute binaries from this lab without checking their package and build-license terms. `fcntl`/POSIX requires Linux. Source/runtime lists are trusted caller data, and the cache must be private to trusted production workers; coordinated malicious edits, change-then-revert during a run, unlisted dependencies, and malicious receipt rewriting are outside this mechanical fixture's trust model. Rechecking with immutable input snapshots is the required production mitigation. No network access, package installation, secret access or publication occurred.
+
+### V6 cold-probe hardening (2027-01-02)
+
+The cache validator no longer allows ffprobe to auto-detect the partial output's demuxer. It requires an actual local regular .mp4 path (no symlink/directory), forces MOV, uses a file-only protocol whitelist, and explicitly disables data references/absolute external aliases. A non-video or multi-stream input is refused. The supported format remains silent local H.264 MP4 under the existing explicit spec, rather than an arbitrary upload.
+
+The new regression creates a valid tiny local MP4 from deterministic raw RGB, then a local-only ffconcat text file disguised as .mp4 pointing to that fixture. Direct probe and actual cold cache callback reject the disguised file; no output/receipt is committed. Directory and symlink inputs are also rejected. No network reference or new native browser render used. Existing tests continue validating cold/hit, corruption and exact RGB/PNG fixture equality. Identity/security scope remains the trusted callback/private-cache model; this is not a sandbox or arbitrary-media parser assurance.

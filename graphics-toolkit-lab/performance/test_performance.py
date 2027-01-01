@@ -105,6 +105,33 @@ class TestLayer(unittest.TestCase):
             encode(self.root / "short.mp4", SPEC, self.raw[:-1])
         self.assertEqual(worker_budget(active_slots=2), 0)
 
+    def test_probe_disguised_ffconcat_refused(self):
+        valid = self.root / "valid.mp4"
+        encode(valid, SPEC, self.raw)
+        self.assertEqual(probe(valid, SPEC)["frames"], SPEC["frames"])
+        fake = self.root / "disguised.mp4"
+        fake.write_text("ffconcat version 1.0\nfile 'valid.mp4'\n")
+        # Both references are local. The forced MOV demuxer must reject text,
+        # rather than open the valid local clip named by the manifest.
+        with self.assertRaises(subprocess.CalledProcessError):
+            probe(fake, SPEC)
+        linked = self.root / "linked.mp4"
+        linked.symlink_to(valid)
+        with self.assertRaisesRegex(ValueError, "local regular MP4"):
+            probe(linked, SPEC)
+        directory = self.root / "directory.mp4"
+        directory.mkdir()
+        with self.assertRaisesRegex(ValueError, "local regular MP4"):
+            probe(directory, SPEC)
+        # Test the actual cold-miss path as well as direct probe.
+        def disguised_callback(path):
+            path.write_text(f"ffconcat version 1.0\nfile '{valid}'\n")
+        key, inputs = self.key()
+        with self.assertRaises(subprocess.CalledProcessError):
+            render_cached(self.cache, key, inputs, disguised_callback, recompute=self.key)
+        self.assertFalse((self.cache / key / "receipt.json").exists())
+        self.assertFalse((self.cache / key / "shot.mp4").exists())
+
     def test_pipe_vs_png(self):
         path = self.root / "raw.mp4"
         before = time.monotonic()

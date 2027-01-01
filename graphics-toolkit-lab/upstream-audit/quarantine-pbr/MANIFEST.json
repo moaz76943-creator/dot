@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2027-01-01T22:12:21.375944+00:00",
+  "url": "https://github.com/google/filament",
+  "commit": "5c17d0061eff010ee986c20237ee2d9d57363766",
+  "tree": "249eecc8ea0a0928294de62087d032d25fd6eee0",
+  "tree_entries": 53833,
+  "license": "Apache-2.0 pinned root LICENSE; embedded attribution comments retained verbatim",
+  "notice_paths_in_root_or_shaders": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 11362,
+      "git_blob": "73774b41cafc7ca9171fa50ea9fd95da343be320",
+      "sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1",
+      "url": "https://github.com/google/filament/blob/5c17d0061eff010ee986c20237ee2d9d57363766/LICENSE"
+    },
+    {
+      "path": "shaders/src/common_defines.glsl",
+      "bytes": 870,
+      "git_blob": "eb8552441058cc64d91e6354350f57330de8803a",
+      "sha256": "91d7b31717ec867e928007f446c281d534f37ae848643826c7bf7a49c09756b1",
+      "url": "https://github.com/google/filament/blob/5c17d0061eff010ee986c20237ee2d9d57363766/shaders/src/common_defines.glsl"
+    },
+    {
+      "path": "shaders/src/common_math.glsl",
+      "bytes": 5788,
+      "git_blob": "28e67e9045f113d4a71131c40da7aea7a1de95c9",
+      "sha256": "f15caab377d3af920707f24df5647b6bcfab42b8b08a090186841c5003d8e788",
+      "url": "https://github.com/google/filament/blob/5c17d0061eff010ee986c20237ee2d9d57363766/shaders/src/common_math.glsl"
+    },
+    {
+      "path": "shaders/src/common_shading.fs",
+      "bytes": 1123,
+      "git_blob": "8d214efde6c79e50169602adab55d78a00e77b66",
+      "sha256": "81f113289271a6c4bc8ac0564238d797878b9f6d04e0b837ffcbaf24a5c621ea",
+      "url": "https://github.com/google/filament/blob/5c17d0061eff010ee986c20237ee2d9d57363766/shaders/src/common_shading.fs"
+    },
+    {
+      "path": "shaders/src/surface_material.fs",
+      "bytes": 1857,
+      "git_blob": "53cc8acb0d8070aaf1b5870dfde49d76cdbb74b0",
+      "sha256": "af220c5ad170ad637ba17d8a815e86762f7b6c5394dbf7ef21657a7a8877b749",
+      "url": "https://github.com/google/filament/blob/5c17d0061eff010ee986c20237ee2d9d57363766/shaders/src/surface_material.fs"
+    },
+    {
+      "path": "shaders/src/surface_brdf.fs",
+      "bytes": 15742,
+      "git_blob": "b9c43f5bfc4bada682edde9abe2a8ee6cbd43657",
+      "sha256": "c0d76d244ace64a35beb331784f5358a5863de351643fcb702eb66e7cb84b9f2",
+      "url": "https://github.com/google/filament/blob/5c17d0061eff010ee986c20237ee2d9d57363766/shaders/src/surface_brdf.fs"
+    },
+    {
+      "path": "shaders/src/surface_lighting.fs",
+      "bytes": 7799,
+      "git_blob": "1f740bb0db4249120f97d32e3359038327714d2f",
+      "sha256": "b19d550a9924ea169ed3eb8a1fca9c84a5a0e3bac4f96772dbfe4f0543e6c326",
+      "url": "https://github.com/google/filament/blob/5c17d0061eff010ee986c20237ee2d9d57363766/shaders/src/surface_lighting.fs"
+    },
+    {
+      "path": "shaders/src/surface_shading_model_standard.fs",
+      "bytes": 8388,
+      "git_blob": "b1018bb1e4140946827d36d614218a5f9af43468",
+      "sha256": "5b63d01833fa1fed15ec3ecbacee22aa4ebf5c1dbe4ce656109d6bd0c7ae53b5",
+      "url": "https://github.com/google/filament/blob/5c17d0061eff010ee986c20237ee2d9d57363766/shaders/src/surface_shading_model_standard.fs"
+    },
+    {
+      "path": "shaders/src/surface_light_indirect.fs",
+      "bytes": 33986,
+      "git_blob": "55fd67a7035f408e23928b8333a3aa2600a9a45f",
+      "sha256": "fc66901ed1756bb8faf28a626ea62f0ea4ec0ca098b7daf3757d1584533fc900",
+      "url": "https://github.com/google/filament/blob/5c17d0061eff010ee986c20237ee2d9d57363766/shaders/src/surface_light_indirect.fs"
+    }
+  ],
+  "bytes": 86915,
+  "scope": "source references BRDF, material and IBL/roughness shading only. No renderer, asset, build, binary or script",
+  "dependency_status": "NOT standalone shader closure. Filament shader builder/variant macros, generated MaterialInputs/PixelParams/Light/frameUniforms, samplers/DFG-LUT/cubemap/occlusion, and shading globals/quality defines are required. Not compiled, no runtime integration. Existing Three already implements GGX-Smith/Fresnel, PMREM and roughness filtering. Do not paste code into Three or count as used.",
+  "source_status": "VERIFIED_PINNED_BLOBS; SAFETY_REVIEW_FOR_EXECUTION_NOT_DONE; RUNTIME_HOLD; PRODUCTION_HOLD"
+}

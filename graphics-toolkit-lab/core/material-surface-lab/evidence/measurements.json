@@ -1,0 +1,105 @@
+{
+  "status": "PASS_STILLS_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "framesPerMode": 2,
+  "geometryCameraLighting": "same product geometry, camera path and studio lighting, only material changed",
+  "timing": "host performance.now wall clock",
+  "results": [
+    {
+      "quality": "plain",
+      "initMs": 526.573,
+      "stats": {
+        "mode": "plain",
+        "metadata": [
+          {
+            "kind": "steel",
+            "mode": "plain",
+            "size": 0,
+            "seed": 616
+          },
+          {
+            "kind": "ceramic",
+            "mode": "plain",
+            "size": 0,
+            "seed": 747
+          }
+        ],
+        "geometry": {
+          "bearing": 2688,
+          "cup": 3456
+        }
+      },
+      "frames": [
+        {
+          "frame": 9,
+          "seconds": 0.3,
+          "seekMs": 244.679,
+          "captureMs": 1765.834,
+          "combinedMs": 2010.514,
+          "bytes": 93462
+        },
+        {
+          "frame": 45,
+          "seconds": 1.5,
+          "seekMs": 4.386,
+          "captureMs": 211.08,
+          "combinedMs": 215.466,
+          "bytes": 95083
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "quality": "procedural",
+      "initMs": 542.137,
+      "stats": {
+        "mode": "procedural",
+        "metadata": [
+          {
+            "kind": "steel",
+            "mode": "procedural",
+            "size": 256,
+            "seed": 616,
+            "textureBytes": 524288,
+            "anisotropy": 0.45
+          },
+          {
+            "kind": "ceramic",
+            "mode": "procedural",
+            "size": 256,
+            "seed": 747,
+            "textureBytes": 524288,
+            "anisotropy": 0
+          }
+        ],
+        "geometry": {
+          "bearing": 2688,
+          "cup": 3456
+        }
+      },
+      "frames": [
+        {
+          "frame": 9,
+          "seconds": 0.3,
+          "seekMs": 597.202,
+          "captureMs": 1316.762,
+          "combinedMs": 1913.964,
+          "bytes": 106705
+        },
+        {
+          "frame": 45,
+          "seconds": 1.5,
+          "seekMs": 3.335,
+          "captureMs": 197.275,
+          "combinedMs": 200.61,
+          "bytes": 111685
+        }
+      ],
+      "pageErrors": []
+    }
+  ]
+}

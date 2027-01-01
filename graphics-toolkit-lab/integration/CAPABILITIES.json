@@ -206,14 +206,15 @@
   },
   "unified_lab_check": {
     "status": "PASS_LOCAL_NOT_PRODUCTION",
-    "default_groups": 21,
-    "native_groups": 22,
-    "default_s": 9.244,
-    "native_s": 14.69,
+    "default_groups": 29,
+    "native_groups": 30,
+    "default_s": 25.506,
+    "native_s": 31.109,
     "source": "integration/CHECK_ALL.md",
     "prior_evidence_unchanged": true,
     "quarantined_code_execution": false,
-    "latest_evidence": "integration/check-all-v3-native-result.json"
+    "latest_evidence": "integration/check-all-v6-native-result.json",
+    "old_reports_unchanged": true
   },
   "path_visual_integration": {
     "status": "PASS_STILLED_LAB_HOLD_PRODUCTION",
@@ -247,5 +248,52 @@
       524.213
     ],
     "limitations": "improved glass/liquid containment and curved highlights but incomplete water optics; expensive warm single-sample times, not full render throughput"
+  },
+  "material_surface_lab": {
+    "status": "HOLD_PRODUCTION",
+    "source": "core/material-surface-lab/CORRECTED-REFINED.md",
+    "standalone_tests": [
+      4,
+      3,
+      3
+    ],
+    "visual_evidence": "single D still plus earlier B/C negative evidence",
+    "limitations": "D safe framed but stylized and warm runtime unknown"
+  },
+  "camera_visual_adapter": {
+    "status": "PASS_CONTROLLED_COLOR_ID_RASTER_ONLY",
+    "source": "core/camera-visual-lab/README.md",
+    "actual_stills": 6,
+    "minimum_planned_margin_px": 14.8,
+    "fixed_violation_px": 43.2,
+    "production_approval": false
+  },
+  "receipt_planning": {
+    "status": "PASS_SMALL_FIXTURE_ONLY",
+    "source": "integration/receipt-planning-lab/README.md",
+    "tests": 9,
+    "fixture_cold_s": 1.169,
+    "fixture_contested_hit_s": 1.48,
+    "fixture_subsequent_hit_s": 0.569,
+    "one_encode_for_identical_pair": true
+  },
+  "filament_quarantine": {
+    "status": "SOURCE_IDENTITY_ONLY_HOLD_EXECUTION",
+    "source": "upstream-audit/quarantine-pbr/MANIFEST.json",
+    "files": 9,
+    "bytes": 86915,
+    "negative_tests": 5,
+    "no_shader_execution": true
+  },
+  "cold_cache_demux_hardening": {
+    "status": "PASS_FOCUSED_AND_UNIFIED_TESTS",
+    "local_mp4_mov_only": true,
+    "file_only_protocol": true,
+    "external_data_references_disabled": true,
+    "disguised_ffconcat_rejected": true,
+    "focused_tests_cache": 7,
+    "receipt_tests": 9,
+    "source": "integration/check-all-v6-focused.json",
+    "not_sandbox_replacement": true
   }
 }

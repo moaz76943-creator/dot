@@ -7,6 +7,7 @@ import os
 import shutil
 import subprocess
 import tempfile
+import stat
 import time
 from fractions import Fraction
 from pathlib import Path
@@ -87,12 +88,20 @@ def fingerprint(root, *, dependencies, runtime_files, spec, declared_complete):
 
 
 def probe(path, spec):
+    # The render contract is local regular MP4 only. Do not let auto-probing
+    # select a demuxer (e.g. disguised ffconcat), follow external references,
+    # or accept a linked file. Never invoke source code or fetch a network URI.
+    p = Path(path).absolute()
+    if (p.resolve(strict=True) != p or p.suffix.lower() != ".mp4"
+            or not stat.S_ISREG(p.lstat().st_mode)):
+        raise ValueError("expected local regular MP4 file")
     result = subprocess.check_output([
-        "ffprobe", "-v", "error", "-count_frames", "-show_streams",
-        "-of", "json", str(path)
+        "ffprobe", "-v", "error", "-protocol_whitelist", "file", "-f", "mov",
+        "-enable_drefs", "0", "-use_absolute_path", "0",
+        "-count_frames", "-show_streams", "-of", "json", "-i", str(p)
     ], text=True, timeout=120)
     streams = json.loads(result)["streams"]
-    if len(streams) != 1:
+    if len(streams) != 1 or streams[0].get("codec_type") != "video":
         raise ValueError("expected one silent video stream")
     s = streams[0]
     actual = {

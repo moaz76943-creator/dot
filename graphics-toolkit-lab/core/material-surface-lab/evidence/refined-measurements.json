@@ -1,0 +1,55 @@
+{
+  "status": "PASS_ONE_STILL_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "initMs": 793.317,
+  "stats": {
+    "mode": "refined",
+    "geometry": {
+      "bearing": {
+        "planar": 1536,
+        "cylinder": 1152
+      },
+      "cup": {
+        "planar": 1152,
+        "cylinder": 2304
+      }
+    },
+    "normalScale": {
+      "steel": 0.115,
+      "ceramic": 0.28
+    },
+    "anisotropy": 0,
+    "textureSize": 256,
+    "ceramicRoughnessMap": false,
+    "projection": {
+      "minX": -0.6901338816055301,
+      "maxX": 0.6828535435974837,
+      "minY": -0.254437964921811,
+      "maxY": 0.23495416810964187,
+      "worst": {
+        "margin": 0.2098661183944699,
+        "frame": 60
+      },
+      "pass": true,
+      "base": 6.934299779800897,
+      "plannerMinScreenMargin": 0.010098642943791855
+    },
+    "fov": 56
+  },
+  "frames": [
+    {
+      "frame": 59,
+      "seconds": 1.9666666666666666,
+      "seekMs": 545.329,
+      "captureMs": 1363.442,
+      "combinedMs": 1908.771,
+      "bytes": 88640
+    }
+  ],
+  "pageErrors": [],
+  "note": "single cold frame at worst valid sampled instant nearest theoretical closure; no warm throughput claim"
+}

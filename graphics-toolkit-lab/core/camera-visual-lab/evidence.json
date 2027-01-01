@@ -1,0 +1,196 @@
+{
+  "status": "PASS_CONTROLLED_RASTER_FRAMING_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "subjectColorRGB": [
+    0,
+    255,
+    128
+  ],
+  "backgroundColorRGB": [
+    19,
+    29,
+    43
+  ],
+  "initialABByteIdentity": true,
+  "records": [
+    {
+      "name": "planned-0.png",
+      "mode": "planned",
+      "frame": 0,
+      "pixelBoundsInclusive": [
+        80,
+        236,
+        430,
+        590
+      ],
+      "pixelCount": 80821,
+      "pngBytes": 3927,
+      "sha256": "5f9d1dad15e7036cd8ba1ee479662ca626bfe58b665eedb94cad445f62172f3f",
+      "safeMarginPixels": [
+        36.8,
+        139.99999999999997,
+        65.80000000000001,
+        196.2
+      ],
+      "minSafeMarginPixels": 36.8,
+      "touchesRasterEdge": false,
+      "predictedBox": {
+        "minX": 0.1395422086879416,
+        "maxX": 0.8108043323992383,
+        "minY": 0.24487444176212403,
+        "maxY": 0.6168899552774019
+      },
+      "projectionXYError": 2.220446049250313e-16
+    },
+    {
+      "name": "planned-30.png",
+      "mode": "planned",
+      "frame": 30,
+      "pixelBoundsInclusive": [
+        68,
+        226,
+        435,
+        591
+      ],
+      "pixelCount": 88787,
+      "pngBytes": 3923,
+      "sha256": "369bd49d79a2762cbb9c769351226dcfc577d38abd65ff07e9218f331b751320",
+      "safeMarginPixels": [
+        24.799999999999994,
+        130.0,
+        60.79999999999999,
+        195.19999999999993
+      ],
+      "minSafeMarginPixels": 24.799999999999994,
+      "touchesRasterEdge": false,
+      "predictedBox": {
+        "minX": 0.11338883181349169,
+        "maxX": 0.8193593407976875,
+        "minY": 0.235383470732192,
+        "maxY": 0.6179992432329522
+      },
+      "projectionXYError": 3.3306690738754696e-16
+    },
+    {
+      "name": "planned-60.png",
+      "mode": "planned",
+      "frame": 60,
+      "pixelBoundsInclusive": [
+        58,
+        215,
+        449,
+        619
+      ],
+      "pixelCount": 99689,
+      "pngBytes": 4049,
+      "sha256": "6d415a35116cc7e274e002538fb763619b8eb1d53971c5018018d6d192136a40",
+      "safeMarginPixels": [
+        14.8,
+        119.0,
+        46.800000000000004,
+        167.19999999999993
+      ],
+      "minSafeMarginPixels": 14.8,
+      "touchesRasterEdge": false,
+      "predictedBox": {
+        "minX": 0.08787269348106774,
+        "maxX": 0.8497141085550928,
+        "minY": 0.2230216363829598,
+        "maxY": 0.6473434150933383
+      },
+      "projectionXYError": 4.440892098500626e-16
+    },
+    {
+      "name": "fixed-0.png",
+      "mode": "fixed",
+      "frame": 0,
+      "pixelBoundsInclusive": [
+        80,
+        236,
+        430,
+        590
+      ],
+      "pixelCount": 80821,
+      "pngBytes": 3927,
+      "sha256": "5f9d1dad15e7036cd8ba1ee479662ca626bfe58b665eedb94cad445f62172f3f",
+      "safeMarginPixels": [
+        36.8,
+        139.99999999999997,
+        65.80000000000001,
+        196.2
+      ],
+      "minSafeMarginPixels": 36.8,
+      "touchesRasterEdge": false,
+      "predictedBox": {
+        "minX": 0.1395422086879416,
+        "maxX": 0.8108043323992383,
+        "minY": 0.24487444176212403,
+        "maxY": 0.6168899552774019
+      },
+      "projectionXYError": null
+    },
+    {
+      "name": "fixed-30.png",
+      "mode": "fixed",
+      "frame": 30,
+      "pixelBoundsInclusive": [
+        234,
+        231,
+        539,
+        573
+      ],
+      "pixelCount": 71584,
+      "pngBytes": 3856,
+      "sha256": "735b3f866263847253331553df2286df00c1e77d318c7f1df7fcbe25ba58c79c",
+      "safeMarginPixels": [
+        190.8,
+        135.0,
+        -43.19999999999998,
+        213.19999999999996
+      ],
+      "minSafeMarginPixels": -43.19999999999998,
+      "touchesRasterEdge": true,
+      "predictedBox": {
+        "minX": 0.42998960689277244,
+        "maxX": 1.0881857337823766,
+        "minY": 0.23961485690407774,
+        "maxY": 0.5992284368024481
+      },
+      "projectionXYError": null
+    },
+    {
+      "name": "fixed-60.png",
+      "mode": "fixed",
+      "frame": 60,
+      "pixelBoundsInclusive": [
+        377,
+        226,
+        539,
+        557
+      ],
+      "pixelCount": 41318,
+      "pngBytes": 3786,
+      "sha256": "cdea09f6ea02403a660c231a104005cbb0f313a084ceecb2a98b4bd0159b414f",
+      "safeMarginPixels": [
+        333.80000000000007,
+        130.0,
+        -43.19999999999998,
+        229.1999999999999
+      ],
+      "minSafeMarginPixels": -43.19999999999998,
+      "touchesRasterEdge": true,
+      "predictedBox": {
+        "minX": 0.695825317545858,
+        "maxX": 1.3480679609893058,
+        "minY": 0.23471070826512458,
+        "maxY": 0.5827220505502267
+      },
+      "projectionXYError": null
+    }
+  ],
+  "minimumPlannedPixelMargin": 14.8,
+  "scope": "six stills of controlled ID-mask fixture; no full video or cinema/art quality proof"
+}

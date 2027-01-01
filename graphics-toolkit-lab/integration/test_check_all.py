@@ -1,5 +1,6 @@
 """Failure-path tests; never invoke arbitrary subprocesses."""
 import subprocess
+import hashlib
 import tempfile
 import unittest
 from pathlib import Path
@@ -51,6 +52,19 @@ class TestRunner(unittest.TestCase):
             self.assertEqual(row["status"],"PASS")
             self.assertEqual(prior.read_text(),'{"previous":true}')
             self.assertEqual((temp/"work"/"benchmark.json").read_text(),'{"new":true}')
+
+    def test_pinned_digest_no_process_and_mismatch_fails(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d).resolve()
+            (root/"work").mkdir()
+            (root/"work"/"evidence.bin").write_bytes(b"verified fixture")
+            good=hashlib.sha256(b"verified fixture").hexdigest()
+            def never(*args,**kwargs):
+                self.fail("digest-only check must not execute subprocess")
+            check=Check("digest","work","digest",(good,),("evidence.bin",))
+            self.assertEqual(run_check(check,root,run=never)["status"],"PASS")
+            bad=Check("digest","work","digest",("0"*64,),("evidence.bin",))
+            self.assertEqual(run_check(bad,root,run=never)["status"],"FAIL")
 
     def test_linked_source_rejected(self):
         with tempfile.TemporaryDirectory() as d:
