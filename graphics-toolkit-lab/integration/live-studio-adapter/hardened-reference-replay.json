@@ -1,0 +1,86 @@
+{
+  "scope": "REFERENCE_ONLY_NOT_A_REEL",
+  "status": "PASS_COLD_AND_VERIFIED_HIT",
+  "production_ready": false,
+  "publish": false,
+  "reference": "oven",
+  "expected_sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b",
+  "whole_source_manifest_sha256": "a5096b43c8e6beb596414d3768bbd68f8e7cd9a0e903aa4203d7eb6eed3e3901",
+  "source_commit": "5e78f51a8851f723c7ca23572a35cebc38cbac23",
+  "actual_sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b",
+  "metadata": {
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "frames": 60,
+    "fps": "30"
+  },
+  "bytes": 2243522,
+  "actual_studio_render_calls": 1,
+  "studio_lock_check_seconds": 0.2651227859969367,
+  "cold_render_seconds": 14.829098317997705,
+  "cold_total_seconds": 25.05222305499774,
+  "warm_verified_seconds": 4.472936596997897,
+  "cold_recipe": "reference oven native 0-60 high CRF14, medium, 2 workers",
+  "identity": "exact MP4 bytes; therefore packets/decoded pixels identical to pinned reference",
+  "existing_engine_visual_gate": {
+    "cold": {
+      "exit_code": 1,
+      "pass": false,
+      "required_cadence_pass": true,
+      "metric_pass": {
+        "pulse": false,
+        "motion": true,
+        "freeze": true,
+        "blank": true
+      },
+      "pulse_defects": [
+        "too short to judge pulse: 2.0s"
+      ]
+    },
+    "warm": {
+      "exit_code": 1,
+      "pass": false,
+      "required_cadence_pass": true,
+      "metric_pass": {
+        "pulse": false,
+        "motion": true,
+        "freeze": true,
+        "blank": true
+      },
+      "pulse_defects": [
+        "too short to judge pulse: 2.0s"
+      ]
+    }
+  },
+  "full_reel_gate": "HOLD_REFERENCE_DURATION",
+  "native_packet_order_exact": true,
+  "native_decoded_frame_order_exact": true,
+  "decoded_frame_sequence_sha256": "2723b3c5eb9cebe25e565e4aafefe5a554726f56a495ac293f2aaeabcb869832",
+  "packet_sequence_sha256": "6e99b9d602379786e4a47561d3bfa98cc9c6efb2d9b9ecd281bb9e687fa087c2",
+  "content_key": "d0a2e7615b64c2f2c3119db7fafa14a1f29745ecd1b2a3650f5e0fe4eaf0085b",
+  "pilot_sha256": "3928518d639f0ee0f15c4b5d66d404896bf7a78c77907137ff66c82154867bad",
+  "guard_sha256": "1aceee1f6ebf204942fc38308c59fd01cc602ad1dbbac56169ff9101d4194a58",
+  "release_snapshot": "f5b43d26322d0ad1e3af06a20907d2d1b44316df",
+  "post_execution_exact_source_runtime_host_reverified": true,
+  "independent_preexecution_check_seconds": {
+    "manifest_seconds": 0.0031462210026802495,
+    "source_verify_seconds": 0.21845693700015545,
+    "runtime_verify_seconds": 0.25974374899669783,
+    "host_verify_seconds": 0.1320703230012441,
+    "verified_source_files": 264,
+    "actual_renderer_calls": 0
+  },
+  "total_pilot_wall_seconds": 36.521293126003,
+  "unallocated_wall_seconds_copy_guards_qa_other": 6.731010688010429,
+  "cache_reuse_ratio_current_native_reference": 5.601,
+  "historical_prior_adapter_comparison": {
+    "cold_render_seconds": 12.21807426900341,
+    "cold_total_seconds": 17.80685361599899,
+    "warm_verified_seconds": 2.3587159259986947,
+    "cache_reuse_ratio": 7.549,
+    "scope": "Same exact output but separate wall-clock observations with different guard and shared CPU load; cannot attribute all timing difference to hardening."
+  },
+  "qualification": "Exact reference replay only, future other inputs/complete reels require original QA; no publication, no blanket runtime/security certification."
+}

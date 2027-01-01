@@ -129,6 +129,53 @@ CHECKS = (
            "2bdde001f6a979eef40c2e7964eaa46e6f5d9c6af72f7fbaf8da2d35e466d284"),
           ("scene-state.mjs","scene-state.test.mjs","fixture-evidence.json","narration-plan.json",
            "storyboard-structure.json","structure-proof.json","test-results.txt"), integrity=True),
+    Check("historical-v10-clean-proof-digest", "integration/release-clean-proof", "digest",
+          ("7d7d92192f92880963605965af33fbf66c4451983138727f90c24b9dd0cc6314",),
+          ("f5b43d2-proof.json",), integrity=True),
+    Check("live-studio-hardened-reference-replay-digest", "integration/live-studio-adapter", "digest",
+          ("c30535804368be484804437dd1600116b8bffe069d8151d2242c8596cdb5054e",),
+          ("hardened-reference-replay.json",), integrity=True),
+    Check("road-environment-source-evidence-digest", "core/road-environment-lab", "digest",
+          ("ca4a275eed6f56c2e00830cf16c8b3c8c74426de452cb434d50e417b21c3c06b",
+           "9025f0fb5e6633f964c969f55d443feed2b597b4e6b5741af4e40de696b5f495",
+           "257336163202a51967bdf1138e6d96196565048eba370fa621559fcc5c5875fd",
+           "ee38f1734cb96b8b25b0080acefa9d0ee204f771b34dd8ee756ead379173206f",
+           "adcd209a1d27831bbe012a11c5523f5a0020cb2211ab47b71b968d471cf33647",
+           "c12344d27ebea6b0e24f6f3642562911f58322cf6b5c34b89166997da2f5d649",
+           "986a5d3312979c61d0131c4fc0de762ca88fc70019cca61f6c91a3275e079018",
+           "336a7149cfc02981f5bbd217f07010acece5a44ff01d9328c40e397bd25d8621",
+           "979571da19f2884b784b8eb031765d7b6a5713136e85461ba82d95d2465f95f5",
+           "34114c6337c5e0869db6882cb0c09177f0ba3d5e68297203d2b48f4dbae091d6",),
+          ("road.mjs", "road.test.mjs", "neutral-road.mjs", "neutral-road.test.mjs", "evidence/measurements.json", "evidence/neutral-measurements.json", "evidence/neutral-pins.json", "evidence/neutral-review.jpg", "evidence/review-45.jpg", "evidence/source-pins.json",), integrity=True),
+    Check("vehicle-asset-source-evidence-digest", "integration/vehicle-asset-lab", "digest",
+          ("42b9d1f58647372ed8dffd8e000ae56726f4e9573cd115f2140f11bc39deb9fc",
+           "0988d11ef15a4f5ee2b456e25ba5273ea3c623fe80c9e53dd582c939cd4f09af",
+           "239e2284ebd4fb7221950eca76c6c7ebf7f3f93246460510e48a7ba8e6e48ced",
+           "0202054714a4451d9bf4b18b2de3c428a729ea74759b45357bc81979e8bb084f",
+           "8eddb15c27efdbf6ca3428aee771c876eb546dbf878e2f69cd57ddf8ed9c3c0b",
+           "b605aed6733bede108fecfd045daf1e36d72fab9ed334cb6eaa1bd1345483b90",
+           "d27ad3fe5265693458222f1e1f9602bd4ff1e20e47afc43ce0e20ca851a5d496",
+           "f8a4d65dc92d170609870bc8c8d0c10f150b1e914a816efade422e94f46c5cec",
+           "599e180ddd830d55d0cf4755b1a6de85ee5471f98dbe3c1083365e6c23d93410",
+           "3d79565eabff66c44b338aaec391d51d04bd6aaff72b079e9bcbb0479ed1d31e",
+           "f62f2afeb2693724059a63ba07401a34d761401a01253c656e4c26b90503154d",
+           "83f27c7437aa809f196171a04d50672a71e3d8ce358767d7b89d263c9d497654",),
+          ("inspect_data.py", "inspect_tevy_metadata.py", "test_vehicle_data.py", "clean_jujuba.py", "clean_spectral.py", "repair_winding.py", "data-evidence.json", "derivative-evidence.json", "jujuba-clean-evidence.json", "tevy-metadata-evidence.json", "winding-evidence.json", "test-results.txt",), integrity=True),
+    Check("handoff-source-evidence-digest", "integration/agent-handoff-lab", "digest",
+          ("b6bfc8ab402bd7a014b99a853605a04c286e66ddc91c92e2be8742bde44b17b1",
+           "9bc0a763b0a138b9d5cff68eea04bed4362509baec9c57265f11bdf9289eddb6",
+           "61307d772dc60b4a1e77211732b7a848eea29c3c4b5f487c7ef494756aa07a25",),
+          ("handoff.py", "test_handoff.py", "test-results.txt",), integrity=True),
+    Check("foil-source-evidence-digest", "core/foil-hero-lab", "digest",
+          ("dec32d2ed5ef51aee6f2f5299297621476e645b2927fdfcc01a74da18b5754c9",
+           "b668d74ede48d77084949496a184a3493cd02fcbebab5d026a83a0618b21fbc1",
+           "a85286c41a0460795e5d2deafb44410466799ddb13f27ecede6b48b2424693e8",
+           "f25a90b9795463445ed0436c3ac015d33a7c0846e0444b69efe317ef9fda968c",
+           "55f562567fd67fad8fc7c94fe5691e3c3e6c03a3f9acf1c5b57754e381e25e10",
+           "8cca80bbb3704c6524422c7a9f9f3ee83e2d72923f410a5050b796616aed2f3c",
+           "4d36b20bcbdba67e0770121c7d361eb1938df93c70754f15efea88d86e4eb7ac",
+           "1bb13a498c7895ef74323c67bf7e2c34b7f58d21ed83f60dd95a79bb943ae1ca",),
+          ("foil.mjs", "foil.test.mjs", "corrected.mjs", "corrected.test.mjs", "evidence/measurements.json", "evidence/review-45.jpg", "evidence/corrected-measurements.json", "evidence/corrected-review.jpg",), integrity=True),
     Check("vendor-negative", "vendor", "python", ("-m","unittest","-v","test_verify_vendor"),
           ("verify_vendor.py","test_verify_vendor.py","tools_manifest.json")),
     Check("upstream-negative", "upstream-audit", "python", ("-m","unittest","-v","test_verify_upstream"),
@@ -201,6 +248,18 @@ CHECKS = (
           ("-m","unittest","-v","test_title_contrast"), ("title_contrast.py","test_title_contrast.py"), isolated=True),
     Check("traffic-plan", "integration/traffic-candidate", "node",
           ("--test","scene-state.test.mjs"), ("scene-state.test.mjs","scene-state.mjs"), isolated=True),
+    Check("road-environment", "core/road-environment-lab", "node",
+          ("--test","road.test.mjs"), ("road.test.mjs","road.mjs")),
+    Check("road-neutral", "core/road-environment-lab", "node",
+          ("--test","neutral-road.test.mjs"), ("neutral-road.test.mjs","neutral-road.mjs","road.mjs")),
+    Check("vehicle-data-synthetic", "integration/vehicle-asset-lab", "python",
+          ("-m","unittest","-v","test_vehicle_data"),
+          ("inspect_data.py","inspect_tevy_metadata.py","test_vehicle_data.py"), isolated=True),
+    Check("handoff-synthetic", "integration/agent-handoff-lab", "python",
+          ("-m","unittest","-v","test_handoff"), ("handoff.py","test_handoff.py"), isolated=True),
+    Check("foil-math", "core/foil-hero-lab", "node", ("--test","foil.test.mjs"), ("foil.mjs","foil.test.mjs")),
+    Check("foil-corrected-projection", "core/foil-hero-lab", "node", ("--test","corrected.test.mjs"),
+          ("foil.mjs","corrected.mjs","corrected.test.mjs")),
     Check("release-preflight", "integration/release-preflight", "python",
           ("-m","unittest","-v","test_release_preflight"),
           ("release_preflight.py","audit_clean.py","test_release_preflight.py")),
@@ -215,7 +274,10 @@ FIXED_INPUTS = ("integration/scene-contract.json",
                 "core/realism-lab-v2/evidence/measurements.json",
                 "core/camera-visual-lab/adapter.mjs",
                 "pbr-studio-demo.html","vendor/sources/three/build/three.module.js",
-                "vendor/sources/three/build/three.core.js")
+                "vendor/sources/three/build/three.core.js",
+                "foil-hero-A.html","foil-hero-B.html","foil-hero-C.html")
+# Fixed root-level demo identity; never opened by browser or subprocess.
+FOIL_DEMO_PINS = {'foil-hero-A.html': 'ea4c96c96ba1a847a05eea3914305aff88a121c99870bde66239c3030108807d', 'foil-hero-B.html': 'd643cb071d8c283ba8fd1a0607847ac6a3b5fdf993b6b9340ae28e0de671fda6', 'foil-hero-C.html': '47818efba996e54a230b98c8da2ddf6b59f71fed657e5f2f7282183ebffc623a'}
 NATIVE_INPUTS = ("core/realism-lab/evidence/dot-realism-baseline.mp4",
                  "core/realism-lab/evidence/dot-realism-enhanced.mp4")
 GENERATED_EVIDENCE = ("performance/benchmark.json","performance/mesh-preflight/benchmark.json",
@@ -252,7 +314,11 @@ PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
     "integration/release-clean-proof/b7c31a2-proof.json",
     "integration/live-studio-adapter/historical-pilot-identity.json",
     "integration/live-studio-adapter/preexecution-verification.json",
-    "integration/live-studio-adapter/trust-tests.txt")
+    "integration/live-studio-adapter/trust-tests.txt",
+    "integration/check-all-v10-result.json","integration/check-all-v10-native-result.json",
+    "integration/release-clean-proof/f5b43d2-proof.json",
+    "integration/check-all-v11-result.json","integration/check-all-v11-native-result.json",
+    "integration/check-all-v12-result.json","integration/check-all-v12-native-result.json")
 
 
 def digest(path):
@@ -356,6 +422,10 @@ def execute(native=False):
     start = time.monotonic()
     try:
         report["input_sha256_before"] = inventory(root,chosen,native)
+        demo_hashes = {name:report["input_sha256_before"][name] for name in FOIL_DEMO_PINS}
+        if demo_hashes != FOIL_DEMO_PINS:
+            raise ValueError("fixed foil demo digest mismatch")
+        report["foil_demo_sha256"] = demo_hashes
         contract = json.loads(regular_local(root,"integration/scene-contract.json").read_text())
         if contract["fps"] != 30 or contract["output"]["crf"] != 18 or contract["quality"]["music"] is not False:
             raise ValueError("unexpected baseline quality contract")

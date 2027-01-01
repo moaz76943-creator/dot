@@ -1,0 +1,7 @@
+{
+  "source_b_scene_sha256": "f5d26d5c8cf612eedcb49a820908c88b80a37c223d87334203ec13217f8e1fc9",
+  "source_state_sha256": "bfa8d219e25acc14f880c4e4ce664239eb7e80519df77ea1a9f37d32c7e0a1c4",
+  "scene_neutral_sha256": "a552bb7130aa32b2fa3d89599683ef606704e91816ce451b3879322eed715916",
+  "neutral_module_sha256": "257336163202a51967bdf1138e6d96196565048eba370fa621559fcc5c5875fd",
+  "scope": "material/light only changes from pinned B; geometry/camera/traffic state untouched"
+}

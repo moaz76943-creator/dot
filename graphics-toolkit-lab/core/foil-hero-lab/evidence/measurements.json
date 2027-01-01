@@ -1,0 +1,83 @@
+{
+  "status": "PASS_TWO_STILLS_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "timing": "host monotonic, cold captures, not throughput",
+  "results": [
+    {
+      "mode": "A",
+      "stats": {
+        "mode": "A",
+        "geometry": {
+          "width": 2.65,
+          "thickness": 0.006,
+          "rollerRadius": 0.58,
+          "rollerZ": -0.62,
+          "rollerY": 0.592,
+          "length": 3.05,
+          "steps": 72,
+          "across": 24
+        },
+        "roughness": [
+          0.34,
+          0.34,
+          0.34
+        ],
+        "metalness": [
+          1,
+          1,
+          1
+        ],
+        "sameCamera": true,
+        "notManufacturingSimulation": true
+      },
+      "frame": 45,
+      "seconds": 1.5,
+      "initMs": 750.366,
+      "seekMs": 37.283,
+      "captureMs": 1850.537,
+      "combinedMs": 1887.82,
+      "bytes": 92863,
+      "pageErrors": []
+    },
+    {
+      "mode": "B",
+      "stats": {
+        "mode": "B",
+        "geometry": {
+          "width": 2.65,
+          "thickness": 0.006,
+          "rollerRadius": 0.58,
+          "rollerZ": -0.62,
+          "rollerY": 0.592,
+          "length": 3.05,
+          "steps": 72,
+          "across": 24
+        },
+        "roughness": [
+          0.145,
+          0.53,
+          0.145
+        ],
+        "metalness": [
+          1,
+          1,
+          1
+        ],
+        "sameCamera": true,
+        "notManufacturingSimulation": true
+      },
+      "frame": 45,
+      "seconds": 1.5,
+      "initMs": 500.652,
+      "seekMs": 49.825,
+      "captureMs": 1406.27,
+      "combinedMs": 1456.095,
+      "bytes": 77952,
+      "pageErrors": []
+    }
+  ]
+}

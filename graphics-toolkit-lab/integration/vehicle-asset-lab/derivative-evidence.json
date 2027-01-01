@@ -1,0 +1,169 @@
+{
+  "source": {
+    "bytes": 4688844,
+    "sha256": "e7b7f0d9de0c3bc3897c8134b1ceae5631b1da2690d336df18c3ea82e7238c73",
+    "git_blob": "f5b814848453a6c75a48f5047fdadaa7bdc78969"
+  },
+  "source_revision": "34499c501908818a2b08e589a7aecf963343cee7",
+  "source_license": {
+    "bytes": 754,
+    "sha256": "d373280bb219514e038674a055bea38a5c3e3b5f2511318e4d262ebb391250d2",
+    "git_blob": "8f40c549094ff25ff1e2a8cdc597f29f78195b9a"
+  },
+  "derivative": {
+    "bytes": 4687056,
+    "sha256": "93bad95889f87edab33339400648a7704bc4e04cdb1ef529badf398886ca2a38",
+    "git_blob": "ff3ab45c52dccf4ece4c1755a6bc33141e881582"
+  },
+  "unchanged_bin_sha256": "5c8029dd56755a66f5071b5565a65bd683e58ce0b63b10d925dbf7611d1fe552",
+  "removed_source_nodes": {
+    "61": "Badge_Side_Left",
+    "62": "Badge_Side_Right",
+    "63": "Badge_Rear",
+    "64": "Rear_Plate",
+    "65": "Plate_Text"
+  },
+  "removed_mesh_indices": [
+    60,
+    61,
+    62,
+    63,
+    64
+  ],
+  "material_binding_edits": [
+    {
+      "source_index": 172,
+      "name": "Tail_Light_Bar_-1",
+      "from": 18,
+      "to": 23
+    },
+    {
+      "source_index": 180,
+      "name": "Tail_Light_Bar_1",
+      "from": 18,
+      "to": 23
+    },
+    {
+      "source_index": 79,
+      "name": "Rear_Left_Hub_Cap",
+      "from": 7,
+      "to": 4
+    },
+    {
+      "source_index": 97,
+      "name": "Rear_Right_Hub_Cap",
+      "from": 7,
+      "to": 4
+    },
+    {
+      "source_index": 115,
+      "name": "Front_Left_Hub_Cap",
+      "from": 7,
+      "to": 4
+    },
+    {
+      "source_index": 133,
+      "name": "Front_Right_Hub_Cap",
+      "from": 7,
+      "to": 4
+    },
+    {
+      "source_index": 258,
+      "name": "Wheel_Hub",
+      "from": 7,
+      "to": 4
+    },
+    {
+      "source_index": 195,
+      "name": "Rear_Left_Brake_Line",
+      "from": 18,
+      "to": 19
+    },
+    {
+      "source_index": 206,
+      "name": "Rear_Right_Brake_Line",
+      "from": 18,
+      "to": 19
+    },
+    {
+      "source_index": 217,
+      "name": "Front_Left_Brake_Line",
+      "from": 18,
+      "to": 19
+    },
+    {
+      "source_index": 228,
+      "name": "Front_Right_Brake_Line",
+      "from": 18,
+      "to": 19
+    }
+  ],
+  "glass_material_indices": [
+    1,
+    2
+  ],
+  "glass_transmission_removed": true,
+  "glass_alpha_mode": "OPAQUE",
+  "glass_rgb": [
+    0.009,
+    0.015,
+    0.022
+  ],
+  "glass_roughness": 0.32,
+  "original_emission_edits": [
+    {
+      "index": 8,
+      "from": 18,
+      "to": 0
+    },
+    {
+      "index": 14,
+      "from": 6,
+      "to": 0
+    },
+    {
+      "index": 16,
+      "from": 12,
+      "to": 0
+    },
+    {
+      "index": 17,
+      "from": 25,
+      "to": 0
+    },
+    {
+      "index": 18,
+      "from": 12,
+      "to": 0
+    }
+  ],
+  "new_tail_material_index": 23,
+  "new_tail_nodes": [
+    "Tail_Light_Bar_-1",
+    "Tail_Light_Bar_1"
+  ],
+  "removed_clips": [
+    "Doors_PingPong",
+    "Doors_PingPong.001",
+    "Hood_Service_PingPong",
+    "Steering_Input_PingPong"
+  ],
+  "geometry": {
+    "nodes": 258,
+    "meshes": 253,
+    "accessors": 800,
+    "triangle_count_unique": 107090,
+    "triangle_count_node_instances": 107090,
+    "image_metadata_crc_only": [],
+    "animation_count": 0
+  },
+  "visual_review": "HOLD: actual geometry identity, marks including hub geometry, opaque glazing, wheel contact, no characters and brakes require visual test",
+  "render_ready": false,
+  "public_ready": false,
+  "limitations": [
+    "same limited data-only checker",
+    "source BIN retained including unreachable removed mesh bytes",
+    "no visual inspection",
+    "no CPU benchmark"
+  ]
+}

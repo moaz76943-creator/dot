@@ -1,0 +1,435 @@
+{
+  "source_v1": {
+    "bytes": 4687056,
+    "sha256": "93bad95889f87edab33339400648a7704bc4e04cdb1ef529badf398886ca2a38",
+    "git_blob": "ff3ab45c52dccf4ece4c1755a6bc33141e881582"
+  },
+  "derivative_v2": {
+    "bytes": 4678728,
+    "sha256": "ac1a44bcb7c98d1fbd4bd26f78367e3e6c3d72c4dfa462a20e3aa909a68b360d",
+    "git_blob": "a72e41bbbd0fa25b5fc39a8ff18abd79c9cd8977"
+  },
+  "shells": [
+    {
+      "name": "BODY_Shell_Hero",
+      "before": {
+        "signed_volume": -3.5258635884748983,
+        "triangles": 1316,
+        "closed_edge_count": 1974,
+        "winding_agrees_with_normals": 1316,
+        "rays": [
+          {
+            "xz": [
+              -0.86,
+              0.43
+            ],
+            "top_y": 0.9202042457188654,
+            "bottom_y": 0.4370769937706203,
+            "top_normal_y": [
+              -0.20502191626752264
+            ],
+            "bottom_normal_y": [
+              0.2009214828565753
+            ]
+          },
+          {
+            "xz": [
+              -0.86,
+              -0.43
+            ],
+            "top_y": 0.9201889222579812,
+            "bottom_y": 0.43707270341517845,
+            "top_normal_y": [
+              -0.2009214828565753
+            ],
+            "bottom_normal_y": [
+              0.20502191626752264
+            ]
+          },
+          {
+            "xz": [
+              -0.5,
+              0
+            ],
+            "top_y": 0.9568181769783832,
+            "bottom_y": 0.432272732270158,
+            "top_normal_y": [
+              -0.24232529866519137,
+              -0.24477302448439042
+            ],
+            "bottom_normal_y": [
+              0.2447730244843903,
+              0.24232529866519148
+            ]
+          },
+          {
+            "xz": [
+              0,
+              0.4
+            ],
+            "top_y": 0.9469825101782109,
+            "bottom_y": 0.4434289206263529,
+            "top_normal_y": [
+              -0.2301740842506339
+            ],
+            "bottom_normal_y": [
+              0.23249907218597654
+            ]
+          },
+          {
+            "xz": [
+              0,
+              0
+            ],
+            "top_y": 0.9704545547770076,
+            "bottom_y": 0.43681818250535925,
+            "top_normal_y": [
+              -0.24232529866519137,
+              -0.24477302448439042
+            ],
+            "bottom_normal_y": [
+              0.2447730244843903,
+              0.24232529866519148
+            ]
+          }
+        ]
+      },
+      "after": {
+        "signed_volume": 3.5258635884748983,
+        "triangles": 1316,
+        "closed_edge_count": 1974,
+        "winding_agrees_with_normals": 1316,
+        "rays": [
+          {
+            "xz": [
+              -0.86,
+              0.43
+            ],
+            "top_y": 0.9202042457188654,
+            "bottom_y": 0.4370769937706203,
+            "top_normal_y": [
+              0.20502191626752264
+            ],
+            "bottom_normal_y": [
+              -0.2009214828565753
+            ]
+          },
+          {
+            "xz": [
+              -0.86,
+              -0.43
+            ],
+            "top_y": 0.9201889222579812,
+            "bottom_y": 0.43707270341517845,
+            "top_normal_y": [
+              0.2009214828565753
+            ],
+            "bottom_normal_y": [
+              -0.20502191626752264
+            ]
+          },
+          {
+            "xz": [
+              -0.5,
+              0
+            ],
+            "top_y": 0.9568181769783832,
+            "bottom_y": 0.432272732270158,
+            "top_normal_y": [
+              0.24232529866519137,
+              0.24477302448439042
+            ],
+            "bottom_normal_y": [
+              -0.2447730244843903,
+              -0.24232529866519148
+            ]
+          },
+          {
+            "xz": [
+              0,
+              0.4
+            ],
+            "top_y": 0.9469825101782109,
+            "bottom_y": 0.4434289206263529,
+            "top_normal_y": [
+              0.2301740842506339
+            ],
+            "bottom_normal_y": [
+              -0.23249907218597654
+            ]
+          },
+          {
+            "xz": [
+              0,
+              0
+            ],
+            "top_y": 0.9704545547770076,
+            "bottom_y": 0.43681818250535925,
+            "top_normal_y": [
+              0.24232529866519137,
+              0.24477302448439042
+            ],
+            "bottom_normal_y": [
+              -0.2447730244843903,
+              -0.24232529866519148
+            ]
+          }
+        ]
+      },
+      "position_sha256": "70054f2eef66035dce431b61027c98b4f62589d172432ac02d6907507cc5cb67",
+      "normal_range": [
+        7920,
+        15840
+      ],
+      "index_range": [
+        15840,
+        23736
+      ]
+    },
+    {
+      "name": "CABIN_Roof_Shell",
+      "before": {
+        "signed_volume": -1.6036340959739424,
+        "triangles": 966,
+        "closed_edge_count": 1449,
+        "winding_agrees_with_normals": 966,
+        "rays": [
+          {
+            "xz": [
+              -0.86,
+              0.43
+            ],
+            "top_y": 1.3291476290811397,
+            "bottom_y": 0.8622369881200801,
+            "top_normal_y": [
+              -0.0745584581821177
+            ],
+            "bottom_normal_y": [
+              0.06987853939703115
+            ]
+          },
+          {
+            "xz": [
+              -0.86,
+              -0.43
+            ],
+            "top_y": 1.3280108446867804,
+            "bottom_y": 0.8619186784545656,
+            "top_normal_y": [
+              -0.07642240589034799
+            ],
+            "bottom_normal_y": [
+              0.06800938820276059
+            ]
+          },
+          {
+            "xz": [
+              -0.5,
+              0
+            ],
+            "top_y": 1.4299999475479126,
+            "bottom_y": 0.8614018819526624,
+            "top_normal_y": [
+              -0.2270878267834422,
+              -0.2270878267834422
+            ],
+            "bottom_normal_y": [
+              0.22708782678344208,
+              0.2270878267834423
+            ]
+          },
+          {
+            "xz": [
+              0,
+              0.4
+            ],
+            "top_y": 1.393638581354231,
+            "bottom_y": 0.8762488920643593,
+            "top_normal_y": [
+              -0.21161215423843904
+            ],
+            "bottom_normal_y": [
+              0.21161215423843904
+            ]
+          },
+          {
+            "xz": [
+              0,
+              0
+            ],
+            "top_y": 1.4299999475479126,
+            "bottom_y": 0.8660747748538911,
+            "top_normal_y": [
+              -0.2270878267834422,
+              -0.2270878267834422
+            ],
+            "bottom_normal_y": [
+              0.22708782678344208,
+              0.2270878267834423
+            ]
+          }
+        ]
+      },
+      "after": {
+        "signed_volume": 1.6036340959739424,
+        "triangles": 966,
+        "closed_edge_count": 1449,
+        "winding_agrees_with_normals": 966,
+        "rays": [
+          {
+            "xz": [
+              -0.86,
+              0.43
+            ],
+            "top_y": 1.3291476290811397,
+            "bottom_y": 0.8622369881200801,
+            "top_normal_y": [
+              0.0745584581821177
+            ],
+            "bottom_normal_y": [
+              -0.06987853939703115
+            ]
+          },
+          {
+            "xz": [
+              -0.86,
+              -0.43
+            ],
+            "top_y": 1.3280108446867804,
+            "bottom_y": 0.8619186784545656,
+            "top_normal_y": [
+              0.07642240589034799
+            ],
+            "bottom_normal_y": [
+              -0.06800938820276059
+            ]
+          },
+          {
+            "xz": [
+              -0.5,
+              0
+            ],
+            "top_y": 1.4299999475479126,
+            "bottom_y": 0.8614018819526624,
+            "top_normal_y": [
+              0.2270878267834422,
+              0.2270878267834422
+            ],
+            "bottom_normal_y": [
+              -0.22708782678344208,
+              -0.2270878267834423
+            ]
+          },
+          {
+            "xz": [
+              0,
+              0.4
+            ],
+            "top_y": 1.393638581354231,
+            "bottom_y": 0.8762488920643593,
+            "top_normal_y": [
+              0.21161215423843904
+            ],
+            "bottom_normal_y": [
+              -0.21161215423843904
+            ]
+          },
+          {
+            "xz": [
+              0,
+              0
+            ],
+            "top_y": 1.4299999475479126,
+            "bottom_y": 0.8660747748538911,
+            "top_normal_y": [
+              0.2270878267834422,
+              0.2270878267834422
+            ],
+            "bottom_normal_y": [
+              -0.22708782678344208,
+              -0.2270878267834423
+            ]
+          }
+        ]
+      },
+      "position_sha256": "08ebdd7a25bda833675864da58194fee576c11500fe3796fa76fffbf48b26a5d",
+      "normal_range": [
+        29556,
+        35376
+      ],
+      "index_range": [
+        35376,
+        41172
+      ]
+    }
+  ],
+  "dropped_interior_nodes": [
+    "Cockpit_Floor",
+    "Center_Tunnel",
+    "Dashboard_Core",
+    "Dashboard_Accent",
+    "Center_Display",
+    "Dash_Vent_-0.42",
+    "Dash_Vent_-0.14",
+    "Dash_Vent_0.14",
+    "Dash_Vent_0.42",
+    "Driver_Seat_Base",
+    "Driver_Seat_Back",
+    "Driver_Seat_Bolster_Outer",
+    "Driver_Seat_Bolster_Inner",
+    "Driver_Headrest",
+    "Driver_Shoulder_Belt",
+    "Passenger_Seat_Base",
+    "Passenger_Seat_Back",
+    "Passenger_Seat_Bolster_Outer",
+    "Passenger_Seat_Bolster_Inner",
+    "Passenger_Headrest",
+    "Passenger_Shoulder_Belt",
+    "Digital_Gauge_Cluster",
+    "Shift_Selector",
+    "Door_Panel_-0.72",
+    "Door_Accent_-0.72",
+    "Door_Panel_0.72",
+    "Door_Accent_0.72",
+    "Rear_View_Mirror",
+    "Steering_Wheel",
+    "Wheel_Hub",
+    "Wheel_Spoke_0",
+    "Wheel_Spoke_2.0943951023931953",
+    "Wheel_Spoke_4.1887902047863905",
+    "STEERING_INPUT_CTRL"
+  ],
+  "dropped_meshes_count": 33,
+  "only_Bin_patch_ranges": [
+    [
+      7920,
+      15840
+    ],
+    [
+      15840,
+      23736
+    ],
+    [
+      29556,
+      35376
+    ],
+    [
+      35376,
+      41172
+    ]
+  ],
+  "geometry": {
+    "nodes": 224,
+    "meshes": 220,
+    "accessors": 800,
+    "triangle_count_unique": 96194,
+    "triangle_count_node_instances": 96194,
+    "image_metadata_crc_only": [],
+    "animation_count": 0
+  },
+  "unchanged_exterior_positions_and_other_bytes": true,
+  "no_named_marks": true,
+  "no_transmission": true,
+  "visual_hold": true,
+  "limitations": "Mathematical geometry repair only; actual exterior framing, body styling, no visible marks, lamp state, wheel protrusion, CPU and video quality still need visual review."
+}

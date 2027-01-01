@@ -1,0 +1,43 @@
+{
+  "status": "PASS_ONE_STILL_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "frame": 45,
+  "seconds": 1.5,
+  "stats": {
+    "mode": "C",
+    "geometry": {
+      "width": 2.65,
+      "thickness": 0.006,
+      "rollerRadius": 0.58,
+      "rollerZ": -0.62,
+      "rollerY": 0.592,
+      "length": 3.05,
+      "steps": 72,
+      "across": 24
+    },
+    "roughness": [
+      0.145,
+      0.53,
+      0.145
+    ],
+    "metalness": [
+      1,
+      1,
+      1
+    ],
+    "sameCamera": false,
+    "notManufacturingSimulation": true,
+    "correction": "fixed axis and safer upper camera; unchanged foil geometry, materials, lighting and cap/roller geometry"
+  },
+  "initMs": 665.829,
+  "seekMs": 109.159,
+  "captureMs": 1902.662,
+  "combinedMs": 2011.821,
+  "bytes": 78441,
+  "pageErrors": [],
+  "timing": "one cold sample, not throughput"
+}

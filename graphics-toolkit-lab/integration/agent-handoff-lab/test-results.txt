@@ -1,0 +1,18 @@
+test_bad_digest (test_handoff.HandoffTests.test_bad_digest) ... ok
+test_completed_without_history_holds (test_handoff.HandoffTests.test_completed_without_history_holds) ... ok
+test_duplicate_topic_holds_only_affected_job (test_handoff.HandoffTests.test_duplicate_topic_holds_only_affected_job) ... ok
+test_fake_receipt_and_missing_qa (test_handoff.HandoffTests.test_fake_receipt_and_missing_qa) ... ok
+test_invalid_input (test_handoff.HandoffTests.test_invalid_input) ... ok
+test_no_path_or_publish_payload (test_handoff.HandoffTests.test_no_path_or_publish_payload) ... ok
+test_qa_failed (test_handoff.HandoffTests.test_qa_failed) ... ok
+test_resume_same_job_not_new_launch (test_handoff.HandoffTests.test_resume_same_job_not_new_launch) ... ok
+test_scope_mismatch (test_handoff.HandoffTests.test_scope_mismatch) ... ok
+test_sequence_and_never_publish (test_handoff.HandoffTests.test_sequence_and_never_publish) ... ok
+test_stale_attempt_or_lease (test_handoff.HandoffTests.test_stale_attempt_or_lease) ... ok
+test_unmeasured (test_handoff.HandoffTests.test_unmeasured) ... ok
+test_wrong_role (test_handoff.HandoffTests.test_wrong_role) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.003s
+
+OK

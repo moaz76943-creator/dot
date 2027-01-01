@@ -1,0 +1,17 @@
+{
+  "status": "PASS_ONE_STILL_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "frame": 45,
+  "seconds": 1.5,
+  "initMs": 757.605,
+  "seekMs": 488.001,
+  "captureMs": 1239.22,
+  "combinedMs": 1727.221,
+  "bytes": 290711,
+  "pageErrors": [],
+  "note": "one cold host monotonic sample, no warm/full render claim"
+}

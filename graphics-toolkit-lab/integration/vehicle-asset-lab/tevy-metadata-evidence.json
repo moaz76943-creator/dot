@@ -1,0 +1,66 @@
+{
+  "asset": {
+    "bytes": 1006584,
+    "sha256": "888340c9d14c2076639f40a339c4fe10913bd6afa5897538cdb6f6d58c314681",
+    "git_blob": "90f30e51c7ed7535167c1d332cbcdc74db1b8532"
+  },
+  "official_metadata": {
+    "bytes": 2627,
+    "sha256": "06ca9e19884fa462e328ef417aa4a0a5e9a6224774df6080c2462b4aaf1bf1ba",
+    "git_blob": "bba279361cfb063714e7ff2c4523c2a9f53d2ba3"
+  },
+  "license": "CC0-1.0",
+  "url": "https://tevy.dev/models/family-sedan/v1/lod1.glb",
+  "required_extensions": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization",
+    "KHR_texture_basisu"
+  ],
+  "physical_bin_bytes": 878952,
+  "virtual_fallback_bytes": 880504,
+  "compressed_view_count": 250,
+  "declared_decoded_bytes": 880502,
+  "declared_drawn_triangles": 60300,
+  "textures_metadata_only": [
+    {
+      "name": "body_ao",
+      "width": 1024,
+      "height": 1024,
+      "levels": 11,
+      "supercompression": 2
+    },
+    {
+      "name": "body_paint",
+      "width": 1024,
+      "height": 1024,
+      "levels": 11,
+      "supercompression": 2
+    },
+    {
+      "name": "tire_normal",
+      "width": 256,
+      "height": 1024,
+      "levels": 11,
+      "supercompression": 2
+    }
+  ],
+  "nodes": 73,
+  "meshes": 56,
+  "glass_material_transmission": {
+    "transmissionFactor": 1
+  },
+  "named_mark_nodes": [
+    "plates"
+  ],
+  "lamp_names": [
+    "taillamp_internals",
+    "taillamp_lens_L",
+    "taillamp_lens_R"
+  ],
+  "result": "HOLD_UNSUPPORTED_COMPRESSED_REQUIRED_EXTENSIONS_NOT_DECODED",
+  "render_ready": false,
+  "public_ready": false,
+  "limitations": [
+    "declared geometry metadata only; no decoded index/position/normal validation, KTX2 no decode, no runtime or visual review; source glass/plates fail policy"
+  ]
+}

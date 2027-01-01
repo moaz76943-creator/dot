@@ -1,0 +1,15 @@
+{
+  "source_pins": {
+    "scene.js": "d1818b6132efcc5a4dc62f1f6b007db497e90cee87d60626cd28169d20aad8cf",
+    "scene-state.mjs": "bfa8d219e25acc14f880c4e4ce664239eb7e80519df77ea1a9f37d32c7e0a1c4",
+    "reveal.html": "509ef945c6298178fe7abe4131cfabc2e5d04d637cedf99d29445487e365aaf4",
+    "geometry/three.module.js": "61134198639a10885daf893fb29669ca26386e2a4cde76e8399f51e329f741f2",
+    "geometry/three.core.js": "368dc78835287709a48939e8eb9a7a61d0732098bdf916e56840d458aae9ccf3",
+    "geometry/RoundedBoxGeometry.js": "c1b7c9bd2cddff2e3f3a0723f618a3d364a47450e3d25771d21faed88410bec8"
+  },
+  "refined_scene_sha256": "f5d26d5c8cf612eedcb49a820908c88b80a37c223d87334203ec13217f8e1fc9",
+  "refined_html_sha256": "9f36433fbde27c68dda75f241541997b66d8bc8790dbcd49a81c8601bb15f522",
+  "road_module_sha256": "ca4a275eed6f56c2e00830cf16c8b3c8c74426de452cb434d50e417b21c3c06b",
+  "temporary_adapter_sha256": "7d39e67355191b754063bcf4c1541cb7728990e3b891cfc153fbf0a8b1a35e35",
+  "scope": "environment-only replacements (including scaled W-profile rail and terrain ground); unchanged original traffic state, car geometry/materials, point lights and camera logic"
+}

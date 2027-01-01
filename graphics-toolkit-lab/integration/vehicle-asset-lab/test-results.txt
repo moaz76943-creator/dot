@@ -1,0 +1,10 @@
+test_bad_magic_or_length (test_vehicle_data.DataGate.test_bad_magic_or_length) ... ok
+test_bad_png_crc (test_vehicle_data.DataGate.test_bad_png_crc) ... ok
+test_compressed_extension_not_old_parser (test_vehicle_data.DataGate.test_compressed_extension_not_old_parser) ... ok
+test_good_header (test_vehicle_data.DataGate.test_good_header) ... ok
+test_uri_rejected (test_vehicle_data.DataGate.test_uri_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

@@ -1,0 +1,632 @@
+{
+  "source": {
+    "bytes": 165240,
+    "sha256": "83db039c7226fd7f499b5d60e5fda85f453914dee57b8538971aac8a9370025f",
+    "git_blob": "532e412da34e896e2a9a3453430006dfeae18d28"
+  },
+  "source_revision": "8cfbbb49c0f230852fe197ba0ae6ce880e5bd277",
+  "source_license": {
+    "bytes": 7049,
+    "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309",
+    "git_blob": "6ca207ef004cb69d03041e7e5c288a2be4968045"
+  },
+  "derivative": {
+    "bytes": 164388,
+    "sha256": "6a8807a89707b84307a1d71001c808be04497d66030d299464d0082d1ef45c3d",
+    "git_blob": "b7a33de609353c58cd6582333ce2f9adf5097de8"
+  },
+  "BIN_unchanged": true,
+  "BIN_sha256": "fd14f131e8258e18b9884e6004052ff3b2c44e12a6624e140bb0abcbdfac2594",
+  "material_edits": {
+    "0": [
+      "DOT_BODY",
+      [
+        0.085,
+        0.16,
+        0.23,
+        1
+      ],
+      0.55,
+      0.32
+    ],
+    "1": [
+      "Glass",
+      [
+        0.009,
+        0.015,
+        0.022,
+        1
+      ],
+      0,
+      0.32
+    ],
+    "5": [
+      "DOT_PLAIN_PANEL",
+      [
+        0.085,
+        0.16,
+        0.23,
+        1
+      ],
+      0.55,
+      0.32
+    ],
+    "6": [
+      "Headlights",
+      [
+        0.72,
+        0.77,
+        0.8,
+        1
+      ],
+      0.0,
+      0.27
+    ],
+    "7": [
+      "DOT_TAIL_RED_OFF",
+      [
+        0.6,
+        0.012,
+        0.009,
+        1
+      ],
+      0,
+      0.3
+    ]
+  },
+  "remaining_image": "wheel only visually inspected extracted PNG (stylized rim/rubber no text observed)",
+  "removed_shadow_node_and_mesh": true,
+  "geometry": {
+    "nodes": 16,
+    "meshes": 10,
+    "accessors": 109,
+    "triangle_count_unique": 2922,
+    "triangle_count_node_instances": 3114,
+    "image_metadata_crc_only": [
+      {
+        "name": "street_hatchback_jujuba_wheel",
+        "dimensions": [
+          128,
+          64
+        ]
+      }
+    ],
+    "animation_count": 0
+  },
+  "orientation": [
+    {
+      "mesh": 0,
+      "material": 0,
+      "triangles": 1212,
+      "normals_agree": 1212,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 1650,
+        "1": 336
+      }
+    },
+    {
+      "mesh": 0,
+      "material": 1,
+      "triangles": 40,
+      "normals_agree": 40,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 40,
+        "2": 40
+      }
+    },
+    {
+      "mesh": 0,
+      "material": 2,
+      "triangles": 170,
+      "normals_agree": 170,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 198,
+        "1": 114
+      }
+    },
+    {
+      "mesh": 0,
+      "material": 3,
+      "triangles": 10,
+      "normals_agree": 10,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 4,
+        "2": 13
+      }
+    },
+    {
+      "mesh": 0,
+      "material": 4,
+      "triangles": 28,
+      "normals_agree": 28,
+      "closed": true,
+      "signed_volume": 0.0009164105601934382,
+      "edge_incidence_counts": {
+        "2": 42
+      }
+    },
+    {
+      "mesh": 0,
+      "material": 5,
+      "triangles": 2,
+      "normals_agree": 2,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 4,
+        "2": 1
+      }
+    },
+    {
+      "mesh": 1,
+      "material": 6,
+      "triangles": 84,
+      "normals_agree": 84,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 112,
+        "1": 28
+      }
+    },
+    {
+      "mesh": 2,
+      "material": 7,
+      "triangles": 18,
+      "normals_agree": 18,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 22,
+        "1": 10
+      }
+    },
+    {
+      "mesh": 3,
+      "material": 0,
+      "triangles": 118,
+      "normals_agree": 118,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 155,
+        "1": 44
+      }
+    },
+    {
+      "mesh": 3,
+      "material": 2,
+      "triangles": 118,
+      "normals_agree": 118,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 155,
+        "1": 44
+      }
+    },
+    {
+      "mesh": 4,
+      "material": 0,
+      "triangles": 72,
+      "normals_agree": 72,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 46,
+        "2": 85
+      }
+    },
+    {
+      "mesh": 4,
+      "material": 1,
+      "triangles": 16,
+      "normals_agree": 16,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 12,
+        "2": 18
+      }
+    },
+    {
+      "mesh": 4,
+      "material": 2,
+      "triangles": 100,
+      "normals_agree": 100,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 42,
+        "2": 129
+      }
+    },
+    {
+      "mesh": 4,
+      "material": 3,
+      "triangles": 10,
+      "normals_agree": 10,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 13,
+        "1": 4
+      }
+    },
+    {
+      "mesh": 4,
+      "material": 5,
+      "triangles": 2,
+      "normals_agree": 2,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 4,
+        "2": 1
+      }
+    },
+    {
+      "mesh": 5,
+      "material": 0,
+      "triangles": 56,
+      "normals_agree": 56,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 36,
+        "2": 66
+      }
+    },
+    {
+      "mesh": 5,
+      "material": 1,
+      "triangles": 8,
+      "normals_agree": 8,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 8,
+        "2": 8
+      }
+    },
+    {
+      "mesh": 5,
+      "material": 2,
+      "triangles": 88,
+      "normals_agree": 88,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 116,
+        "1": 32
+      }
+    },
+    {
+      "mesh": 5,
+      "material": 3,
+      "triangles": 24,
+      "normals_agree": 24,
+      "closed": true,
+      "signed_volume": 0.0006389990956786675,
+      "edge_incidence_counts": {
+        "2": 36
+      }
+    },
+    {
+      "mesh": 6,
+      "material": 0,
+      "triangles": 56,
+      "normals_agree": 56,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 36,
+        "2": 66
+      }
+    },
+    {
+      "mesh": 6,
+      "material": 1,
+      "triangles": 8,
+      "normals_agree": 8,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "1": 8,
+        "2": 8
+      }
+    },
+    {
+      "mesh": 6,
+      "material": 2,
+      "triangles": 88,
+      "normals_agree": 88,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 116,
+        "1": 32
+      }
+    },
+    {
+      "mesh": 6,
+      "material": 3,
+      "triangles": 24,
+      "normals_agree": 24,
+      "closed": true,
+      "signed_volume": 0.000638999095678667,
+      "edge_incidence_counts": {
+        "2": 36
+      }
+    },
+    {
+      "mesh": 7,
+      "material": 8,
+      "triangles": 306,
+      "normals_agree": 306,
+      "closed": false,
+      "signed_volume": null,
+      "edge_incidence_counts": {
+        "2": 404,
+        "1": 110
+      }
+    },
+    {
+      "mesh": 7,
+      "material": 9,
+      "triangles": 72,
+      "normals_agree": 72,
+      "closed": true,
+      "signed_volume": 0.4562514438072289,
+      "edge_incidence_counts": {
+        "2": 108
+      }
+    },
+    {
+      "mesh": 8,
+      "material": 10,
+      "triangles": 96,
+      "normals_agree": 96,
+      "closed": true,
+      "signed_volume": 0.03445115701676821,
+      "edge_incidence_counts": {
+        "2": 144
+      }
+    },
+    {
+      "mesh": 9,
+      "material": 10,
+      "triangles": 96,
+      "normals_agree": 96,
+      "closed": true,
+      "signed_volume": 0.03445115701676821,
+      "edge_incidence_counts": {
+        "2": 144
+      }
+    }
+  ],
+  "bounds": {
+    "min": [
+      -0.8849999904632568,
+      0.0,
+      -1.8550000190734863
+    ],
+    "max": [
+      0.8849999904632568,
+      1.4113750457763672,
+      1.88100004196167
+    ],
+    "node_bounds": {
+      "Body": {
+        "min": [
+          -0.8059055209159851,
+          0.1899999976158142,
+          -1.8550000190734863
+        ],
+        "max": [
+          0.8059055209159851,
+          1.4113750457763672,
+          1.88100004196167
+        ]
+      },
+      "Headlights": {
+        "min": [
+          -0.6461895108222961,
+          0.5080341696739197,
+          1.7103888988494873
+        ],
+        "max": [
+          0.6461895108222961,
+          0.6439658403396606,
+          1.8396012783050537
+        ]
+      },
+      "Taillights": {
+        "min": [
+          -0.6420000195503235,
+          0.7639999985694885,
+          -1.7027244567871094
+        ],
+        "max": [
+          0.6420000195503235,
+          0.9679999947547913,
+          -1.6294769048690796
+        ]
+      },
+      "Hood_mesh": {
+        "min": [
+          -0.6800297498703003,
+          0.6031886339187622,
+          0.9038486480712891
+        ],
+        "max": [
+          0.6800297498703003,
+          0.8707374334335327,
+          1.7649999856948853
+        ]
+      },
+      "Tailgate_mesh": {
+        "min": [
+          -0.5996471643447876,
+          0.36000001430511475,
+          -1.7710000276565552
+        ],
+        "max": [
+          0.5996471643447876,
+          1.3355218172073364,
+          -1.2147033214569092
+        ]
+      },
+      "Door_L_mesh": {
+        "min": [
+          0.4579555094242096,
+          0.25999999046325684,
+          -0.2973238527774811
+        ],
+        "max": [
+          0.8849999904632568,
+          1.392126441001892,
+          0.7863583564758301
+        ]
+      },
+      "Door_R_mesh": {
+        "min": [
+          -0.8849999904632568,
+          0.25999999046325684,
+          -0.2973238527774811
+        ],
+        "max": [
+          -0.4579555094242096,
+          1.392126441001892,
+          0.7863583564758301
+        ]
+      },
+      "Interior": {
+        "min": [
+          -0.7180249691009521,
+          0.2800000011920929,
+          -1.6549999713897705
+        ],
+        "max": [
+          0.7180249691009521,
+          1.3371186256408691,
+          1.5149999856948853
+        ]
+      },
+      "Wheel_FL": {
+        "min": [
+          0.6500000134110451,
+          0.0,
+          0.945000022649765
+        ],
+        "max": [
+          0.815000019967556,
+          0.5600000023841858,
+          1.5050000250339508
+        ]
+      },
+      "Wheel_FR": {
+        "min": [
+          -0.815000019967556,
+          0.0,
+          0.945000022649765
+        ],
+        "max": [
+          -0.6500000134110451,
+          0.5600000023841858,
+          1.5050000250339508
+        ]
+      },
+      "Wheel_RL": {
+        "min": [
+          0.6400000229477882,
+          0.0,
+          -1.5050000250339508
+        ],
+        "max": [
+          0.8050000295042992,
+          0.5600000023841858,
+          -0.945000022649765
+        ]
+      },
+      "Wheel_RR": {
+        "min": [
+          -0.8050000295042992,
+          0.0,
+          -1.5050000250339508
+        ],
+        "max": [
+          -0.6400000229477882,
+          0.5600000023841858,
+          -0.945000022649765
+        ]
+      }
+    },
+    "upper_rays": [
+      {
+        "xz": [
+          0,
+          0
+        ],
+        "top_y": 1.3808494211229225,
+        "top_normal_y": [
+          0.03837934714245428,
+          0.03647669980289603
+        ]
+      },
+      {
+        "xz": [
+          0.2,
+          0
+        ],
+        "top_y": 1.3738784895812313,
+        "top_normal_y": [
+          0.03647669980289603
+        ]
+      },
+      {
+        "xz": [
+          -0.2,
+          0
+        ],
+        "top_y": 1.3740845672674793,
+        "top_normal_y": [
+          0.036098776990013626
+        ]
+      },
+      {
+        "xz": [
+          0,
+          0.4
+        ],
+        "top_y": 1.1445639404551786,
+        "top_normal_y": [
+          0.10526864676162617,
+          0.09418843787003084
+        ]
+      },
+      {
+        "xz": [
+          0,
+          -0.4
+        ],
+        "top_y": 1.4113750457763672,
+        "top_normal_y": [
+          0.07720017025918935,
+          0.08959376015618936
+        ]
+      }
+    ]
+  },
+  "visual_review": "HOLD; source is retro low-poly, body texture now intentionally plain; actual exterior marks, proportions and empty cabin need real local review",
+  "render_ready": false,
+  "public_ready": false
+}

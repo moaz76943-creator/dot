@@ -1,0 +1,33 @@
+{
+  "status": "PASS_STILLS_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "timing": "one cold host monotonic still per mode, no warm/full throughput claim",
+  "results": [
+    {
+      "mode": "baseline",
+      "initMs": 764.456,
+      "frame": 45,
+      "seconds": 1.5,
+      "seekMs": 157.056,
+      "captureMs": 528.607,
+      "combinedMs": 685.663,
+      "bytes": 386713,
+      "pageErrors": []
+    },
+    {
+      "mode": "refined",
+      "initMs": 350.419,
+      "frame": 45,
+      "seconds": 1.5,
+      "seekMs": 262.556,
+      "captureMs": 716.193,
+      "combinedMs": 978.75,
+      "bytes": 267764,
+      "pageErrors": []
+    }
+  ]
+}

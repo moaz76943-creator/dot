@@ -1,0 +1,228 @@
+{
+  "spectral": {
+    "revision": "34499c501908818a2b08e589a7aecf963343cee7",
+    "path": "spectral_gt_rs_game_ready.glb",
+    "asset": {
+      "bytes": 4688844,
+      "sha256": "e7b7f0d9de0c3bc3897c8134b1ceae5631b1da2690d336df18c3ea82e7238c73",
+      "git_blob": "f5b814848453a6c75a48f5047fdadaa7bdc78969"
+    },
+    "license": {
+      "bytes": 754,
+      "sha256": "d373280bb219514e038674a055bea38a5c3e3b5f2511318e4d262ebb391250d2",
+      "git_blob": "8f40c549094ff25ff1e2a8cdc597f29f78195b9a"
+    },
+    "geometry": {
+      "nodes": 263,
+      "meshes": 258,
+      "accessors": 800,
+      "triangle_count_unique": 151722,
+      "triangle_count_node_instances": 151722,
+      "image_metadata_crc_only": [],
+      "animation_count": 4
+    },
+    "extensions_used": [
+      "KHR_materials_clearcoat",
+      "KHR_materials_transmission",
+      "KHR_materials_emissive_strength"
+    ],
+    "external_uri_fields": false,
+    "glass": [
+      {
+        "material_index": 1,
+        "name": "Smoked Smart Glass",
+        "alpha_mode": "OPAQUE",
+        "alpha": 1,
+        "transmission": 0.6200000047683716,
+        "nodes": [
+          "L_Glass_Rear",
+          "L_Glass_Main",
+          "R_Glass_Rear",
+          "R_Glass_Main",
+          "Front_Windshield",
+          "Rear_Windshield"
+        ]
+      },
+      {
+        "material_index": 2,
+        "name": "Black Glass Display",
+        "alpha_mode": "OPAQUE",
+        "alpha": 1,
+        "transmission": 0.15000000596046448,
+        "nodes": [
+          "Panoramic_Roof_Glass",
+          "Rear_View_Mirror"
+        ]
+      }
+    ],
+    "taillights": [
+      {
+        "material_index": 18,
+        "name": "Tail Lamp Red",
+        "nodes": [
+          "Tail_Light_Bar_-1",
+          "Tail_Light_Bar_1",
+          "Rear_Left_Brake_Line",
+          "Rear_Right_Brake_Line",
+          "Front_Left_Brake_Line",
+          "Front_Right_Brake_Line"
+        ],
+        "emissive_factor": [
+          1,
+          0.009999999776482582,
+          0.004999999888241291
+        ],
+        "emissive_strength": 12
+      }
+    ],
+    "mark_nodes": [
+      {
+        "index": 61,
+        "name": "Badge_Side_Left"
+      },
+      {
+        "index": 62,
+        "name": "Badge_Side_Right"
+      },
+      {
+        "index": 63,
+        "name": "Badge_Rear"
+      },
+      {
+        "index": 64,
+        "name": "Rear_Plate"
+      },
+      {
+        "index": 65,
+        "name": "Plate_Text"
+      }
+    ],
+    "mark_materials": [
+      {
+        "index": 7,
+        "name": "Badge Gold",
+        "nodes": [
+          "Badge_Side_Left",
+          "Badge_Side_Right",
+          "Badge_Rear",
+          "Rear_Left_Hub_Cap",
+          "Rear_Right_Hub_Cap",
+          "Front_Left_Hub_Cap",
+          "Front_Right_Hub_Cap",
+          "Wheel_Hub"
+        ]
+      }
+    ],
+    "data_structure": "PASS_LIMITED_CHECKS_NOT_FULL_VALIDATOR",
+    "visual_policy": "HOLD_NONOPAQUE_GLASS_AND_MARKS",
+    "render_ready": false,
+    "public_ready": false,
+    "limitations": [
+      "not full specification validator",
+      "no image decoding",
+      "no visual review nor guarantee no character geometry based on names",
+      "no loader/runtime test"
+    ]
+  },
+  "jujuba": {
+    "revision": "8cfbbb49c0f230852fe197ba0ae6ce880e5bd277",
+    "path": "models/street_hatchback_jujuba.glb",
+    "asset": {
+      "bytes": 165240,
+      "sha256": "83db039c7226fd7f499b5d60e5fda85f453914dee57b8538971aac8a9370025f",
+      "git_blob": "532e412da34e896e2a9a3453430006dfeae18d28"
+    },
+    "license": {
+      "bytes": 7049,
+      "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309",
+      "git_blob": "6ca207ef004cb69d03041e7e5c288a2be4968045"
+    },
+    "geometry": {
+      "nodes": 17,
+      "meshes": 11,
+      "accessors": 109,
+      "triangle_count_unique": 2924,
+      "triangle_count_node_instances": 3116,
+      "image_metadata_crc_only": [
+        {
+          "name": "street_hatchback_jujuba_body",
+          "dimensions": [
+            256,
+            256
+          ]
+        },
+        {
+          "name": "street_hatchback_jujuba_plate",
+          "dimensions": [
+            128,
+            40
+          ]
+        },
+        {
+          "name": "street_hatchback_jujuba_wheel",
+          "dimensions": [
+            128,
+            64
+          ]
+        },
+        {
+          "name": "street_hatchback_jujuba_shadow",
+          "dimensions": [
+            64,
+            64
+          ]
+        }
+      ],
+      "animation_count": 0
+    },
+    "extensions_used": [],
+    "external_uri_fields": false,
+    "glass": [
+      {
+        "material_index": 1,
+        "name": "Glass",
+        "alpha_mode": "BLEND",
+        "alpha": 0.800000011920929,
+        "transmission": 0,
+        "nodes": [
+          "Body",
+          "Tailgate_mesh",
+          "Door_L_mesh",
+          "Door_R_mesh"
+        ]
+      }
+    ],
+    "taillights": [
+      {
+        "material_index": 7,
+        "name": "Taillights",
+        "nodes": [
+          "Taillights"
+        ],
+        "emissive_factor": null,
+        "emissive_strength": 1
+      }
+    ],
+    "mark_nodes": [],
+    "mark_materials": [
+      {
+        "index": 5,
+        "name": "Plate",
+        "nodes": [
+          "Body",
+          "Tailgate_mesh"
+        ]
+      }
+    ],
+    "data_structure": "PASS_LIMITED_CHECKS_NOT_FULL_VALIDATOR",
+    "visual_policy": "HOLD_NONOPAQUE_GLASS_AND_MARKS",
+    "render_ready": false,
+    "public_ready": false,
+    "limitations": [
+      "not full specification validator",
+      "no image decoding",
+      "no visual review nor guarantee no character geometry based on names",
+      "no loader/runtime test"
+    ]
+  }
+}
