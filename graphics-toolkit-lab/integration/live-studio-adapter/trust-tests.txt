@@ -1,0 +1,18 @@
+test_bad_lock_no_command (test_pilot.PilotBoundary.test_bad_lock_no_command) ... ok
+test_existing_output_refused (test_pilot.PilotBoundary.test_existing_output_refused) ... ok
+test_linked_root_rejected (test_pilot.PilotBoundary.test_linked_root_rejected) ... ok
+test_manifest_pinned_origin_and_mutation_refused (test_pilot.PilotBoundary.test_manifest_pinned_origin_and_mutation_refused) ... ok
+test_whole_source_guard_precedes_copy_host_and_command (test_pilot.PilotBoundary.test_whole_source_guard_precedes_copy_host_and_command) ... ok
+test_exact_runtime_and_optional_empty_inert_entries (test_pilot.RuntimeFixtures.test_exact_runtime_and_optional_empty_inert_entries) ... ok
+test_changed_non_lock_same_size_rejected (test_pilot.SourceFixtures.test_changed_non_lock_same_size_rejected) ... ok
+test_exact_copy_ignores_only_safe_root_jobs (test_pilot.SourceFixtures.test_exact_copy_ignores_only_safe_root_jobs) ... ok
+test_extra_injected_module_rejected_before_any_copy (test_pilot.SourceFixtures.test_extra_injected_module_rejected_before_any_copy) ... ok
+test_ignored_jobs_nonregular_rejected (test_pilot.SourceFixtures.test_ignored_jobs_nonregular_rejected) ... ok
+test_injected_ignored_job_module_or_unknown_data_rejected (test_pilot.SourceFixtures.test_injected_ignored_job_module_or_unknown_data_rejected) ... ok
+test_missing_or_extra_empty_directory_rejected (test_pilot.SourceFixtures.test_missing_or_extra_empty_directory_rejected) ... ok
+test_mode_symlink_fifo_rejected (test_pilot.SourceFixtures.test_mode_symlink_fifo_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.016s
+
+OK

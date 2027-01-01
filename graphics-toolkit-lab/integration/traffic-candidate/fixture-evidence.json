@@ -1,0 +1,94 @@
+{
+  "status": "PASS_ILLUSTRATIVE_MATH_ONLY",
+  "parameter_units": "arbitrary scene units, NOT real traffic measurements",
+  "spec": {
+    "fps": 30,
+    "totalFrames": 900,
+    "simulationSeconds": 9,
+    "count": 9,
+    "frontStartX": 4,
+    "spacing": 2.5,
+    "bodyLength": 1.65,
+    "bodyWidth": 0.75,
+    "bodyHeight": 0.58,
+    "wheelRadius": 0.17,
+    "baseSpeed": 1.55,
+    "firstBrake": 1.2,
+    "delay": 0.55,
+    "pulseSeconds": 3.2,
+    "firstAmplitude": 0.45,
+    "amplitudeStep": 0.12,
+    "roadMinX": -22,
+    "roadMaxX": 25
+  },
+  "simulationSamples": 1081,
+  "minNumericalCarGap": 0.2167306531544484,
+  "minNumericalForwardVelocity": 0.14000000000000012,
+  "brakePeakPositions": [
+    {
+      "index": 0,
+      "time": 2,
+      "x": 7.034591559026164,
+      "velocity": 1.3250000000000002,
+      "deceleration": 0.44178646691106466
+    },
+    {
+      "index": 1,
+      "time": 2.55,
+      "x": 5.369649308099809,
+      "velocity": 1.2650000000000001,
+      "deceleration": 0.559596191420682
+    },
+    {
+      "index": 2,
+      "time": 3.0999999999999996,
+      "x": 3.704707057173452,
+      "velocity": 1.2050000000000003,
+      "deceleration": 0.6774059159302991
+    },
+    {
+      "index": 3,
+      "time": 3.6500000000000004,
+      "x": 2.039764806247097,
+      "velocity": 1.145,
+      "deceleration": 0.7952156404399164
+    },
+    {
+      "index": 4,
+      "time": 4.2,
+      "x": 0.37482255532074105,
+      "velocity": 1.0850000000000004,
+      "deceleration": 0.9130253649495336
+    },
+    {
+      "index": 5,
+      "time": 4.75,
+      "x": -1.290119695605616,
+      "velocity": 1.0250000000000004,
+      "deceleration": 1.030835089459151
+    },
+    {
+      "index": 6,
+      "time": 5.3,
+      "x": -2.9550619465319716,
+      "velocity": 0.9650000000000007,
+      "deceleration": 1.148644813968768
+    },
+    {
+      "index": 7,
+      "time": 5.8500000000000005,
+      "x": -4.620004197458327,
+      "velocity": 0.9050000000000004,
+      "deceleration": 1.2664545384783854
+    },
+    {
+      "index": 8,
+      "time": 6.4,
+      "x": -6.284946448384682,
+      "velocity": 0.8450000000000004,
+      "deceleration": 1.3842642629880024
+    }
+  ],
+  "absoluteFrames": 900,
+  "lastFrame": 899
+}

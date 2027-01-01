@@ -1,0 +1,12 @@
+test_bad_or_ambiguous_trusted_row_rejected (test_tool_selector.SelectorTests.test_bad_or_ambiguous_trusted_row_rejected) ... ok
+test_budget_quality_and_throughput (test_tool_selector.SelectorTests.test_budget_quality_and_throughput) ... ok
+test_existing_baseline_and_candidate_not_automatic (test_tool_selector.SelectorTests.test_existing_baseline_and_candidate_not_automatic) ... ok
+test_qualified_synthetic_comparison_still_not_permission (test_tool_selector.SelectorTests.test_qualified_synthetic_comparison_still_not_permission) ... ok
+test_receipt_fixture_and_compare_gates (test_tool_selector.SelectorTests.test_receipt_fixture_and_compare_gates) ... ok
+test_request_cannot_inject_provider_or_receipts (test_tool_selector.SelectorTests.test_request_cannot_inject_provider_or_receipts) ... ok
+test_source_only_or_no_verified_provider_holds (test_tool_selector.SelectorTests.test_source_only_or_no_verified_provider_holds) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

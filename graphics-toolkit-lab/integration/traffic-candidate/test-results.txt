@@ -1,0 +1,14 @@
+✔ continuous illustrative time: vehicles always moving forward, in road, no overlap (19.421092ms)
+✔ deceleration maxima occur later but at successively more rearward road positions (0.288739ms)
+✔ brake lights tied to deceleration only, one pulse per car, no oscillating flashes (15.763051ms)
+✔ exact 900-frame half-open cut coverage, all retimed samples bounded (2.547304ms)
+✔ absolute seek deterministic, shuffled and reverse frame order (34.936796ms)
+✔ analytic position derivative corresponds to positive velocity at smooth sample times (0.847721ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 224.707933

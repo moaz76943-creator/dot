@@ -1,0 +1,26 @@
+{
+  "status": "PASS_STRUCTURE_ONLY",
+  "render_ready": false,
+  "publication_ready": false,
+  "human_review_required": [
+    "Confirm actual first-two-second visual hook; declaration is not proof.",
+    "Watch causal before/action/after shots; verify semantic tokens match visible action and result.",
+    "Inspect actual framing, shot variety, motion, captions/audio, safety, source rights and factual accuracy.",
+    "Confirm payoff arrives before active CTA and that passive overlay does not obscure subject."
+  ],
+  "shots": 6,
+  "fps": 30,
+  "frames": 900,
+  "hook_frame": 0,
+  "causal_chain": [
+    "clear-road",
+    "delayed-reaction",
+    "wave-reveal"
+  ],
+  "payoff_complete_frame": 495,
+  "first_active_cta_frame": null,
+  "passive_overlay_shots": 0,
+  "cta_timing_policy_checked": false,
+  "scene_clock": "half-open frame intervals",
+  "input_sha256": "c8ec09a624eafbbbe3a64f404fa4846a37f112c48cbec960094cca4f0505ab7d"
+}

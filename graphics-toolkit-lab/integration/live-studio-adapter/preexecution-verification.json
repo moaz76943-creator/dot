@@ -1,0 +1,22 @@
+{
+  "status": "PASS_ACTUAL_PREEXECUTION_SOURCE_RUNTIME_IDENTITY_NO_RENDER",
+  "source_commit": "5e78f51a8851f723c7ca23572a35cebc38cbac23",
+  "source_manifest_sha256": "a5096b43c8e6beb596414d3768bbd68f8e7cd9a0e903aa4203d7eb6eed3e3901",
+  "verified_source_files": 264,
+  "verified_source_bytes": 47235646,
+  "verified_legacy_lock_entries": 156,
+  "runtime_files": 6,
+  "optional_runtime_archive_copied": false,
+  "empty_locales_copied": false,
+  "host_tool_hashes": {
+    "node": "564f3d4289b0ce68b048c6ec3555e7b37154ff4419409c7f1319ab211609d9cd",
+    "ffmpeg": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+    "ffprobe": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1",
+    "fc-match": "44177d6f896e58485f9b361363b4c5e3d6031afe55d26d4091d3489b9fe5aedb",
+    "python": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+  },
+  "elapsed_seconds": 1.059394126998086,
+  "actual_studio_commands": 0,
+  "renderer_executed": false,
+  "scope": "read-only verified existing local source and runtime; hardened pilot not rendered"
+}

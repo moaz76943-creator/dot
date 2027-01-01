@@ -1,0 +1,525 @@
+{
+  "actual_clean_receipt_sha256": "748bcecbabbb7c1de6a140677609438c76265cfd8ae1634304d4d29e3e050671",
+  "all_481_files_unchanged_after": true,
+  "audit_wall_seconds": 61.47191118099727,
+  "default": {
+    "all_pass": true,
+    "check_groups": 47,
+    "checks": [
+      {
+        "exit_code": 0,
+        "name": "vendor-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "filament-quarantine-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-evidence-pair-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "material-evidence-pair-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "material-bc-d-evidence-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "pbr-source-evidence-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-motion-evidence-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-detail-evidence-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "live-studio-frozen-benchmark-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "studio-camera-compact-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "studio-camera-source-lock",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "historical-v8-clean-proof-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "vendor-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "filament-quarantine-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "core-timing",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "liquid-state",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-visual",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-review",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "glass-material",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "glass-refined",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "material-surface",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "material-framing",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "composition-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "pbr-presets",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-motion",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-detail",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-refined-detail",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "performance-fixture",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "mesh-preflight",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "scene-plan",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "work-budget",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "receipt-planning",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "storyboard-structure",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "hybrid-budget-dry-run-only",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "live-studio-boundary",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "tool-selection",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "studio-camera-unit",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "release-preflight",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "runner-negative",
+        "status": "PASS"
+      }
+    ],
+    "elapsed_seconds": 27.887782,
+    "generated_binary_evidence": {},
+    "production_ready": false,
+    "quarantine_execution": "NOT_ATTEMPTED",
+    "raw_report_sha256": "2ed8f68abffaea1215e7daf461813cbb884eb982396bb92fd2f049521872fae9",
+    "tracked_input_hashes_stable": true
+  },
+  "delta_allowlist_files": 25,
+  "delta_allowlist_sha256": "2100fac950f155f942e030fd95cc88fca75da7efbe3e615f6066f3b2556a6941",
+  "exact_mode_blob_size_sha256_verified": true,
+  "excluded": [
+    "CHECKPOINT.json"
+  ],
+  "extra_source_files_after": 0,
+  "native": {
+    "all_pass": true,
+    "check_groups": 48,
+    "checks": [
+      {
+        "exit_code": 0,
+        "name": "vendor-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-integrity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "filament-quarantine-identity",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-evidence-pair-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "material-evidence-pair-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "material-bc-d-evidence-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "pbr-source-evidence-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-motion-evidence-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-detail-evidence-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "live-studio-frozen-benchmark-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "studio-camera-compact-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "studio-camera-source-lock",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "historical-v8-clean-proof-digest",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "vendor-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "upstream-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "quarantine-next-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "lottie-quarantine-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "filament-quarantine-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "core-timing",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "liquid-state",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "path-visual",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "camera-review",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "glass-material",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "glass-refined",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "material-surface",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "material-framing",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "composition-math",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "pbr-presets",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-motion",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-detail",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "rig-refined-detail",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "performance-fixture",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "mesh-preflight",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "scene-plan",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "work-budget",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "receipt-planning",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "storyboard-structure",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "hybrid-budget-dry-run-only",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "live-studio-boundary",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "tool-selection",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "studio-camera-unit",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "release-preflight",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "runner-negative",
+        "status": "PASS"
+      },
+      {
+        "exit_code": 0,
+        "name": "native-segment-reuse",
+        "status": "PASS"
+      }
+    ],
+    "elapsed_seconds": 32.312381,
+    "generated_binary_evidence": {
+      "performance/segment-reuse/native-A-then-B.mp4": {
+        "bytes": 2439047,
+        "sha256": "ef1b870dafc356b2564aac6dbd536c0e31e951741ba8aa4f0ccfa2fecd8b2428"
+      }
+    },
+    "production_ready": false,
+    "quarantine_execution": "NOT_ATTEMPTED",
+    "raw_report_sha256": "8320d306904ff60d312d2b2f3abbfa8d2246a0f0249dad7f69cbda0b3c46e369",
+    "tracked_input_hashes_stable": true
+  },
+  "public_manifest_sha256": "07a6cf603d84e21a7dea31a0f45d3d1c5d29362a3c201490dcb7b77bf36e69cb",
+  "rollout": "HOLD: whole-tree allowlist and exact source identity must precede general live-studio execution. Current pilot previously measured on known local source; V9 runner invokes only boundary tests, not live browser renderer. Publication authorization false; snapshot mechanical checks not general runtime or creative approval.",
+  "runner_sha256": "16fc571b156747092f7c42818241cb84851e14c455dc5fa34e02b99d9c18f30a",
+  "schema": "dot.graphics.clean-release-proof.v1",
+  "scope": "Exact independently trusted local committed snapshot audit historical. No external install, network, new browser render, or quarantined runtime execution.",
+  "snapshot_sha256": "adb95d5dca9ce84011c9d7ce3720cf104eb1c30709b9c7a72d5e1f2dc8d298d9",
+  "source_bytes": 17947900,
+  "source_commit": "b7c31a288388508f3927f91938134cd1d07db5c2",
+  "source_files": 481
+}

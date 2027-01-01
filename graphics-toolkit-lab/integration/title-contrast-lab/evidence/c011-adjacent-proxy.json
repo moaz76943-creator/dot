@@ -1,0 +1,137 @@
+{
+  "source": "C011 approved task preview, encoded title already present",
+  "source_sha256": "5de190d8797ec64167180dadeb6728d497017849f093d5401b2e1547b1afae16",
+  "resolution": [
+    540,
+    960
+  ],
+  "foreground": [
+    255,
+    255,
+    255
+  ],
+  "status": "HOLD_PRETEXT_REQUIRED",
+  "note": "adjacent bands approximate gaps outside planned 1-line title; text height/line wrap not pixel-verified, proxy cannot distinguish title/shadow from background and never passes",
+  "samples": [
+    {
+      "time_requested_s": 3.5,
+      "bands": [
+        {
+          "x0": 40,
+          "y0": 44,
+          "x1": 500,
+          "y1": 50
+        },
+        {
+          "x0": 40,
+          "y0": 88,
+          "x1": 500,
+          "y1": 94
+        }
+      ],
+      "raw_rgb_sha256": "b25379d7c226a56d80ef3a88a9a6f1024403dc07aa4a1a02d230e6cf75a5b5a1",
+      "status": "HOLD_PRETEXT_REQUIRED",
+      "risk": "NO_ADJACENT_LOW_CONTRAST_SEEN",
+      "adjacent_samples": 5520,
+      "low_fraction": 0.0,
+      "severe_fraction": 0.0,
+      "contrast_p10": 16.520390234068834
+    },
+    {
+      "time_requested_s": 6.4,
+      "bands": [
+        {
+          "x0": 40,
+          "y0": 44,
+          "x1": 500,
+          "y1": 50
+        },
+        {
+          "x0": 40,
+          "y0": 88,
+          "x1": 500,
+          "y1": 94
+        }
+      ],
+      "raw_rgb_sha256": "e756d148c41bf810f5a7f4ed3a602175b108fd5f3b82b153741494722fb9fd9a",
+      "status": "HOLD_PRETEXT_REQUIRED",
+      "risk": "ADJACENT_LOW_CONTRAST",
+      "adjacent_samples": 5520,
+      "low_fraction": 1.0,
+      "severe_fraction": 1.0,
+      "contrast_p10": 1.4411921073022513
+    },
+    {
+      "time_requested_s": 23.6,
+      "bands": [
+        {
+          "x0": 40,
+          "y0": 44,
+          "x1": 500,
+          "y1": 50
+        },
+        {
+          "x0": 40,
+          "y0": 88,
+          "x1": 500,
+          "y1": 94
+        }
+      ],
+      "raw_rgb_sha256": "7c76c7ab90de3063823d44a063f2c0b751e76c9ce124ae8eb8c81c2bafe17826",
+      "status": "HOLD_PRETEXT_REQUIRED",
+      "risk": "ADJACENT_LOW_CONTRAST",
+      "adjacent_samples": 5520,
+      "low_fraction": 0.5,
+      "severe_fraction": 0.5,
+      "contrast_p10": 1.4411921073022513
+    },
+    {
+      "time_requested_s": 25.2,
+      "bands": [
+        {
+          "x0": 40,
+          "y0": 44,
+          "x1": 500,
+          "y1": 50
+        },
+        {
+          "x0": 40,
+          "y0": 88,
+          "x1": 500,
+          "y1": 94
+        }
+      ],
+      "raw_rgb_sha256": "adeb45fd82de00644e38a083daf3ef37af7236a1b82dfca7c33e328839278535",
+      "status": "HOLD_PRETEXT_REQUIRED",
+      "risk": "ADJACENT_LOW_CONTRAST",
+      "adjacent_samples": 5520,
+      "low_fraction": 0.5,
+      "severe_fraction": 0.5,
+      "contrast_p10": 1.3882484051512052
+    },
+    {
+      "time_requested_s": 28.0,
+      "bands": [
+        {
+          "x0": 40,
+          "y0": 44,
+          "x1": 500,
+          "y1": 50
+        },
+        {
+          "x0": 40,
+          "y0": 88,
+          "x1": 500,
+          "y1": 94
+        }
+      ],
+      "raw_rgb_sha256": "8ce4627de0ab1a33ed4953c03bbddbb36b0c6ec5b7ae768ebb2e61257a9eca43",
+      "status": "HOLD_PRETEXT_REQUIRED",
+      "risk": "NO_ADJACENT_LOW_CONTRAST_SEEN",
+      "adjacent_samples": 5520,
+      "low_fraction": 0.0,
+      "severe_fraction": 0.0,
+      "contrast_p10": 16.520390234068834
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "scene_plan": {
+    "contract_version": "0.1",
+    "fps": 30,
+    "total_frames": 900,
+    "output": {
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 18
+    },
+    "shots": [
+      {
+        "id": "traffic-hook",
+        "profile": "comparison_3d",
+        "start_frame": 0,
+        "end_frame": 60,
+        "asset_ids": [
+          "car-procedural-proposed",
+          "road-procedural-proposed"
+        ],
+        "visual_action": "Fast rear three-quarter view of one road with actual rear lamps; wave passes toward the back as vehicles advance.",
+        "visible_result": "The fixed road markers show the wave moves opposite the car motion.",
+        "camera_track": "locked",
+        "renderer": "primary",
+        "purpose": "native_review"
+      },
+      {
+        "id": "clear-road",
+        "profile": "comparison_3d",
+        "start_frame": 60,
+        "end_frame": 210,
+        "asset_ids": [
+          "car-procedural-proposed",
+          "road-procedural-proposed"
+        ],
+        "visual_action": "Cut earlier to wide road with no obstacle; leader gradually reduces speed.",
+        "visible_result": "Uniform initial gaps begin to compress behind the slowing leader.",
+        "camera_track": "locked",
+        "renderer": "primary",
+        "purpose": "native_review"
+      },
+      {
+        "id": "delayed-reaction",
+        "profile": "mechanism_reveal",
+        "start_frame": 210,
+        "end_frame": 330,
+        "asset_ids": [
+          "car-procedural-proposed",
+          "road-procedural-proposed"
+        ],
+        "visual_action": "Rear lamps on the leader glow smoothly before the following cars slow in sequence.",
+        "visible_result": "Three consecutive cars visibly close their gaps while remaining separate.",
+        "camera_track": "macro_push",
+        "renderer": "primary",
+        "purpose": "native_review"
+      },
+      {
+        "id": "wave-reveal",
+        "profile": "comparison_3d",
+        "start_frame": 330,
+        "end_frame": 495,
+        "asset_ids": [
+          "car-procedural-proposed",
+          "road-procedural-proposed"
+        ],
+        "visual_action": "Fixed elevated view holds road marks stable as dense car spacing and braking pass toward trailing vehicles.",
+        "visible_result": "The slow pocket shifts backward along an unchanged road while cars move forward.",
+        "camera_track": "locked",
+        "renderer": "primary",
+        "purpose": "native_review"
+      },
+      {
+        "id": "moving-car",
+        "profile": "mechanism_reveal",
+        "start_frame": 495,
+        "end_frame": 675,
+        "asset_ids": [
+          "car-procedural-proposed",
+          "road-procedural-proposed"
+        ],
+        "visual_action": "Track one distinct car; fixed road markings move naturally past it while successive lamps activate behind.",
+        "visible_result": "The selected vehicle retains positive forward travel.",
+        "camera_track": "tracked",
+        "renderer": "primary",
+        "purpose": "native_review"
+      },
+      {
+        "id": "clear-ahead",
+        "profile": "comparison_3d",
+        "start_frame": 675,
+        "end_frame": 900,
+        "asset_ids": [
+          "car-procedural-proposed",
+          "road-procedural-proposed"
+        ],
+        "visual_action": "Show front cars recovering movement beyond the dense pocket with rear cars moving slowly; clear unobstructed road.",
+        "visible_result": "Near-stopped rear cars and freely moving front coexist; no visible obstruction.",
+        "camera_track": "locked",
+        "renderer": "primary",
+        "purpose": "native_review"
+      }
+    ]
+  },
+  "storyboard": {
+    "version": "0.1",
+    "kind": "cultural",
+    "cta_policy": null,
+    "beats": [
+      {
+        "shot_id": "traffic-hook",
+        "roles": [
+          "hook"
+        ],
+        "scale": "wide",
+        "thread": "traffic-wave",
+        "input_token": "open-road",
+        "action_token": "contrast-motion",
+        "result_token": "opposite-wave",
+        "hook_frame": 0,
+        "cta_overlay": false
+      },
+      {
+        "shot_id": "clear-road",
+        "roles": [
+          "problem"
+        ],
+        "scale": "wide",
+        "thread": "traffic-wave",
+        "input_token": "opposite-wave",
+        "action_token": "establish-clear-lane",
+        "result_token": "first-slowdown",
+        "hook_frame": null,
+        "cta_overlay": false
+      },
+      {
+        "shot_id": "delayed-reaction",
+        "roles": [
+          "action"
+        ],
+        "scale": "close",
+        "thread": "traffic-wave",
+        "input_token": "first-slowdown",
+        "action_token": "follow-delay",
+        "result_token": "brake-cascade",
+        "hook_frame": null,
+        "cta_overlay": false
+      },
+      {
+        "shot_id": "wave-reveal",
+        "roles": [
+          "result"
+        ],
+        "scale": "wide",
+        "thread": "traffic-wave",
+        "input_token": "brake-cascade",
+        "action_token": "hold-road-reference",
+        "result_token": "moving-slowdown",
+        "hook_frame": null,
+        "cta_overlay": false
+      },
+      {
+        "shot_id": "moving-car",
+        "roles": [
+          "context"
+        ],
+        "scale": "close",
+        "thread": "traffic-wave",
+        "input_token": "moving-slowdown",
+        "action_token": "track-one-product",
+        "result_token": "car-forward",
+        "hook_frame": null,
+        "cta_overlay": false
+      },
+      {
+        "shot_id": "clear-ahead",
+        "roles": [
+          "context"
+        ],
+        "scale": "wide",
+        "thread": "traffic-wave",
+        "input_token": "car-forward",
+        "action_token": "reveal-front-clearing",
+        "result_token": "phantom-meaning",
+        "hook_frame": null,
+        "cta_overlay": false
+      }
+    ]
+  }
+}

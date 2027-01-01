@@ -1,0 +1,15 @@
+test_actual_glyph_mask_ignores_whitespace (test_title_contrast.TitleContrast.test_actual_glyph_mask_ignores_whitespace) ... ok
+test_bounds_only_hold_and_baked_frame_never_pass (test_title_contrast.TitleContrast.test_bounds_only_hold_and_baked_frame_never_pass) ... ok
+test_hard_occlusion_and_critical_content (test_title_contrast.TitleContrast.test_hard_occlusion_and_critical_content) ... ok
+test_known_wcag_pairs (test_title_contrast.TitleContrast.test_known_wcag_pairs) ... ok
+test_proxy_risk_not_pass (test_title_contrast.TitleContrast.test_proxy_risk_not_pass) ... ok
+test_safe_zone_and_mask_validation (test_title_contrast.TitleContrast.test_safe_zone_and_mask_validation) ... ok
+test_sample_sequence_fails_one_bad_and_rejects_missing (test_title_contrast.TitleContrast.test_sample_sequence_fails_one_bad_and_rejects_missing) ... ok
+test_transparent_backplate_not_misleading (test_title_contrast.TitleContrast.test_transparent_backplate_not_misleading) ... ok
+test_white_title_dark_backplate_passes (test_title_contrast.TitleContrast.test_white_title_dark_backplate_passes) ... ok
+test_white_title_white_background_fails (test_title_contrast.TitleContrast.test_white_title_white_background_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.067s
+
+OK

@@ -1,0 +1,68 @@
+{
+  "scope": "REFERENCE_ONLY_NOT_A_REEL",
+  "status": "PASS_COLD_AND_VERIFIED_HIT",
+  "production_ready": false,
+  "publish": false,
+  "reference": "oven",
+  "expected_sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b",
+  "actual_sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b",
+  "metadata": {
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "frames": 60,
+    "fps": "30"
+  },
+  "bytes": 2243522,
+  "actual_studio_render_calls": 1,
+  "studio_lock_check_seconds": 0.6663936249969993,
+  "cold_render_seconds": 12.21807426900341,
+  "cold_total_seconds": 17.80685361599899,
+  "warm_verified_seconds": 2.3587159259986947,
+  "cold_recipe": "reference oven native 0-60 high CRF14, medium, 2 workers",
+  "identity": "exact MP4 bytes; therefore packets/decoded pixels identical to pinned reference",
+  "existing_engine_visual_gate": {
+    "cold": {
+      "exit_code": 1,
+      "pass": false,
+      "required_cadence_pass": true,
+      "metric_pass": {
+        "pulse": false,
+        "motion": true,
+        "freeze": true,
+        "blank": true
+      },
+      "pulse_defects": [
+        "too short to judge pulse: 2.0s"
+      ]
+    },
+    "warm": {
+      "exit_code": 1,
+      "pass": false,
+      "required_cadence_pass": true,
+      "metric_pass": {
+        "pulse": false,
+        "motion": true,
+        "freeze": true,
+        "blank": true
+      },
+      "pulse_defects": [
+        "too short to judge pulse: 2.0s"
+      ]
+    }
+  },
+  "full_reel_gate": "HOLD_REFERENCE_DURATION",
+  "native_packet_order_exact": true,
+  "native_decoded_frame_order_exact": true,
+  "decoded_frame_sequence_sha256": "2723b3c5eb9cebe25e565e4aafefe5a554726f56a495ac293f2aaeabcb869832",
+  "packet_sequence_sha256": "6e99b9d602379786e4a47561d3bfa98cc9c6efb2d9b9ecd281bb9e687fa087c2",
+  "content_key": "7c4d781896b57c1ea43d6def9d039ca2ce28cedc3bf4a0afa5e5c3420434e41f",
+  "studio_lock_sha256": "619f09be22fe6121bc3599a595b0ff709170d7d9800ffcb3eebf9b881ae7d78b",
+  "studio_entrypoint_sha256": "6e70b4054c08f8c7df46bcdf34422bcdfe45a2f87be7706c37c6dcc3f29c5668",
+  "pilot_sha256": "ee650c027448960bd96909598bb1df6115d9a1c71a0a91dc8215be8abd1fe5b2",
+  "runtime_lock_sha256": "4d9d35d0f41a01d4799ce7a8f9d0614827bb1c806c395d5cd1f4124a7ba196ea",
+  "boundary_tests": 3,
+  "boundary_tests_pass": 3,
+  "cache_reuse_ratio": 7.549
+}

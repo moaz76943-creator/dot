@@ -1,0 +1,50 @@
+{
+  "status": "REVIEW_CANDIDATE_HOLD",
+  "duration_seconds": 30,
+  "fps": 30,
+  "voice": "Kokoro-82M am_michael proposed, not generated",
+  "narration": [
+    {
+      "id": "traffic-hook",
+      "start_frame": 0,
+      "end_frame": 60,
+      "spoken_words": "Cars forward. Jam backward."
+    },
+    {
+      "id": "clear-road",
+      "start_frame": 60,
+      "end_frame": 210,
+      "spoken_words": "Here, no crash or blocked lane. In dense traffic, one car slows a little."
+    },
+    {
+      "id": "delayed-reaction",
+      "start_frame": 210,
+      "end_frame": 330,
+      "spoken_words": "The next reacts slightly later, then the next."
+    },
+    {
+      "id": "wave-reveal",
+      "start_frame": 330,
+      "end_frame": 495,
+      "spoken_words": "Repeated braking can build a moving pocket of slow traffic."
+    },
+    {
+      "id": "moving-car",
+      "start_frame": 495,
+      "end_frame": 675,
+      "spoken_words": "Watch the same car: it keeps moving forward, while the slowdown travels back through the line."
+    },
+    {
+      "id": "clear-ahead",
+      "start_frame": 675,
+      "end_frame": 900,
+      "spoken_words": "Cars farther behind may almost stop, even when the road ahead is clear. That's a phantom traffic jam."
+    }
+  ],
+  "word_count": 70,
+  "source_claims": [
+    "https://math.mit.edu/traffic/",
+    "https://ops.fhwa.dot.gov/publications/fhwahop18013/appd.htm"
+  ],
+  "no_cta": true
+}

@@ -1,0 +1,22 @@
+{
+  "commit": "b7c31a288388508f3927f91938134cd1d07db5c2",
+  "scope": "historical original live reference benchmark and old adapter identity; not evidence of hardened code execution",
+  "files": {
+    "pilot.py": {
+      "git_blob": "bdb9287c032c6ce8c14b8e6b27288e1296c50c29",
+      "sha256": "ee650c027448960bd96909598bb1df6115d9a1c71a0a91dc8215be8abd1fe5b2",
+      "bytes": 9454
+    },
+    "test_pilot.py": {
+      "git_blob": "22049dbcd8bf18a433b29cfad63d02a58fd2fc41",
+      "sha256": "db45715b992d2e9239e1964d0a2da75d6dd3c48a1e9826a905e6057497dea298",
+      "bytes": 1251
+    },
+    "benchmark.json": {
+      "git_blob": "b78ed160149d017bf5202805e6ad1534222c584b",
+      "sha256": "a942006e5bbebf06e418a3c37d8bfd3ad4a6d6ca5208426e2dfebaf78841452c",
+      "bytes": 2391
+    }
+  },
+  "hardened_adapter_rendered": false
+}

@@ -1,0 +1,77 @@
+{
+  "scope": "synthetic representative pixel frames, rectangular core glyph pattern, not C011 rerender",
+  "results": {
+    "white_headline_over_light_hero": {
+      "status": "FAIL",
+      "issues": [
+        "LOW_TITLE_CONTRAST",
+        "SEVERE_TITLE_CONTRAST",
+        "CRITICAL_CONTENT_OVERLAP"
+      ],
+      "coverage_mode": "GLYPH_CORE_MASK",
+      "samples": 960,
+      "contrast_min": 1.3076906134240802,
+      "contrast_p10": 1.3076906134240802,
+      "low_fraction": 1.0,
+      "severe_fraction": 1.0,
+      "hard_occlusion_fraction": 0.0,
+      "critical_content_opacity_fractions": [
+        0.06315789473684211
+      ],
+      "limits": {
+        "min_ratio": 4.5,
+        "low_fraction": 0.05,
+        "severe_ratio": 3.0,
+        "severe_fraction": 0.01,
+        "hard_occlusion_fraction": 0.005,
+        "critical_content_opacity_fraction": 0.05
+      }
+    },
+    "dark_plate_over_hero": {
+      "status": "FAIL",
+      "issues": [
+        "CRITICAL_CONTENT_OVERLAP"
+      ],
+      "coverage_mode": "GLYPH_CORE_MASK",
+      "samples": 960,
+      "contrast_min": 14.131544705112507,
+      "contrast_p10": 14.131544705112507,
+      "low_fraction": 0.0,
+      "severe_fraction": 0.0,
+      "hard_occlusion_fraction": 0.0,
+      "critical_content_opacity_fractions": [
+        0.1720000000000043
+      ],
+      "limits": {
+        "min_ratio": 4.5,
+        "low_fraction": 0.05,
+        "severe_ratio": 3.0,
+        "severe_fraction": 0.01,
+        "hard_occlusion_fraction": 0.005,
+        "critical_content_opacity_fraction": 0.05
+      }
+    },
+    "relocated_title_clear_of_hero": {
+      "status": "PASS_SAMPLED_GLYPH_CONTRAST",
+      "issues": [],
+      "coverage_mode": "GLYPH_CORE_MASK",
+      "samples": 960,
+      "contrast_min": 16.41217602529552,
+      "contrast_p10": 16.41217602529552,
+      "low_fraction": 0.0,
+      "severe_fraction": 0.0,
+      "hard_occlusion_fraction": 0.0,
+      "critical_content_opacity_fractions": [
+        0.0
+      ],
+      "limits": {
+        "min_ratio": 4.5,
+        "low_fraction": 0.05,
+        "severe_ratio": 3.0,
+        "severe_fraction": 0.01,
+        "hard_occlusion_fraction": 0.005,
+        "critical_content_opacity_fraction": 0.05
+      }
+    }
+  }
+}

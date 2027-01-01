@@ -1,0 +1,21 @@
+# E product camera/scene pilot — controlled still comparison, production HOLD
+
+Same existing E product scene (pbr-studio-demo.html) with original SHA f9151fae87fbccb3674493f97ae3ed512bd7d7aba8df26c425f454b6d048a1eb. run-pilot.mjs stages the actual E entrypoint and its fixed local dependency closure into /tmp, replaces only the camera callback and adds a stable reference to the existing product meshes. Geometry, product transforms, steel/ceramic materials, textures, PMREM/light/ground, FOV, yaw/pitch/dolly factors and original smoother clock remain identical. Pilot rejects changed E entrypoint rather than silently patching arbitrary HTML. Source and stage hashes, settings and actual PNG SHA in evidence.json; no stable file edits or production registration.
+
+Baseline E uses camera-lab but camera target [-.2,.63,0] lies between the two product box regions and base distance is 6.93430. Candidate composition wrapper targets [-.22,.25,.4] (bearing shell position), chooses fixed focal anchor [.5,.47], base distance 6.05884, 6px minimum framing margin at nominal 1080x1920 and min projected union-box occupancy .12. Same lens/orbit/dolly, no hidden crop or camera zoom changes mid-shot. All 61 analytical frame times guard safe.
+
+Six actual beauty still captures and corresponding red/green object-ID passes at frames 5,30,59, existing trusted local Givemotion/Three/Chromium, nominal 1080x1920 capture scale .5 => **540x960**. One browser, alternating pair order, sequential, nice15; no video encoding, external API, images or new render infrastructure. ID pass temporarily hides floor/shadows/background, replaces only product materials with flat masks at identical pose and restores scene. It supports product-geometry visible pixel measurement, not a claim that every masked pixel has matching beauty color or arbitrary scene occlusion. analyze.py reads exact capture bytes without editing; reports mask bboxes and masked beauty grayscale statistics. The actual beauty frame59 pair was opened and inspected.
+
+| frame | baseline ID area / full frame | candidate | relative gain | candidate minimum actual safe-zone margin |
+|---|---:|---:|---:|---:|
+| 5 | 8.789% | 10.247% | +16.58% | 21px |
+| 30 | 9.223% | 10.736% | +16.41% | 19px |
+| 59 | 9.700% | 11.269% | +16.18% | 17px |
+
+Candidate visibly enlarges both models but also shifts the product up and right, and **still leaves excessive empty space**, especially below. Glaze looks simple and steel reflection remains illustrative; no camera-only change can fix material detail. Candidate actual union mask area remains only 10–11.3%, much less than projected AABB union prediction (0.157 minimum). This is why camera geometry and actual silhouettes must both be measured. The bigger framing alone does not establish a strong hook. Next actual useful improvement is a separate deliberate bearing lip macro or ceramic texture macro with its own declared bounds and action, then cut to the pair for context. Do not squeeze both into a large macro by silently cropping. No captions in this controlled test; not a caption or advertisement proof.
+
+Timing readings are preserved but **not comparable throughput**: baseline first capture cold was 5.646s; other regular stills 0.347–0.525s. Another worker's native render overlapped the still pilot, so times are additionally confounded. No performance superiority or native/full-video extrapolation. No further capture run.
+
+Compact evidence: original candidate-59 beauty PNG and both same-frame object masks in evidence/ (checksums). Baseline actual beauty and all other matched original captures/masks stay /tmp/dot-studio-camera-pilot, hashes in evidence.json. No altered images or screenshots of invented output. The two unit tests validate source SHA, plan constraints and actual stored evidence digests.
+
+Reproduction from lab root: use local existing trusted render.js and Chromium, run integration/studio-camera-pilot/run-pilot.mjs with /tmp output, then python integration/studio-camera-pilot/analyze.py /tmp/output. No automatic render invocation, no new external scripts/install. Review source and runtime safety before repeating elsewhere. PASS limited controlled still proof; production HOLD.
