@@ -1,0 +1,32 @@
+{
+  "all_418_files_unchanged_after": true,
+  "default": {
+    "cause": "Missing required tracked evidence file",
+    "checks_executed": 0,
+    "declared_input_paths_checked": 118,
+    "declared_input_paths_missing": 1,
+    "exit_code": 1,
+    "missing": [
+      "core/composition-lab/test-evidence.log"
+    ],
+    "status": "FAIL"
+  },
+  "delta_allowlist_files": 26,
+  "delta_allowlist_sha256": "49ff01284e406a26d7d7325af4ea473707026ecdcabec00343db2ec6736fb0f0",
+  "exact_blob_size_mode_sha256_verified": true,
+  "excluded": [
+    "CHECKPOINT.json"
+  ],
+  "extra_source_files_after": 0,
+  "extraction_manifest_sha256": "65db22ac049dacd9c1ac5f0aac7e4296642ada9d7da912120750aad830358ca7",
+  "limits": "No successful clean proof for this snapshot. Re-publish exact original missing evidence, then verify a fresh extraction. Local execution results from fuller source tree do not certify published snapshot.",
+  "native": {
+    "reason": "Default fail-closed precondition",
+    "status": "NOT_RUN"
+  },
+  "schema": "dot.graphics.clean-release-proof.v1",
+  "scope": "Independent exact local public-equivalent source extraction; no remote, network, package installation or shader execution.",
+  "source_bytes": 16929361,
+  "source_commit": "1149086989e336b6df556a98a0865090d7e99ef5",
+  "source_files": 418
+}

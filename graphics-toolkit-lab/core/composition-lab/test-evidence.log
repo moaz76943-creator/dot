@@ -1,0 +1,16 @@
+✔ wide product improves or equals reserved camera fit while keeping required margin (35.728251ms)
+✔ tall thin product gets honest area occupancy, not merely large vertical span (22.731355ms)
+✔ caption exclusion + requested pixel margin enforced for whole shot (22.277173ms)
+✔ compound product occupancy excludes gap and overlapping box area counted only once (91.125444ms)
+✔ moving focal subject and bounds maintain one continuous absolute-time shot (14.91379ms)
+✔ impossible occupancy or constrained focal anchor is rejected explicitly (0.726219ms)
+✔ invalid and sparse nested data fail early (0.490388ms)
+✔ random frame seek replay deterministic, non-sample pose independently guarded (30.367739ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 829.276728
