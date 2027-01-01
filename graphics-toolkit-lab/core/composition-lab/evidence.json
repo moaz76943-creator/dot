@@ -1,0 +1,118 @@
+{
+  "status": "PASS_MATHEMATICAL_FIXTURES_ONLY",
+  "node": "v24.24.0",
+  "viewport": [
+    1080,
+    1920
+  ],
+  "rows": [
+    {
+      "name": "wide",
+      "status": "PLANNED",
+      "planMs": 30.162330999999995,
+      "requested": 0.15,
+      "declaredSamples": 121,
+      "checkedCandidates": 6,
+      "anchorsTested": 3,
+      "selectedAnchor": [
+        0.5,
+        0.45
+      ],
+      "minimumProjectedBoxUnionOccupancy": 0.15132435272973746,
+      "averageProjectedBoxUnionOccupancy": 0.1725780083129597,
+      "reserveBaseOccupancy": 0.1451933684851956,
+      "marginPixels": 12.000000045465923,
+      "extraSeekSamples": 841,
+      "extraUnsafe": 0,
+      "replayDifferences": 0
+    },
+    {
+      "name": "tall",
+      "status": "PLANNED",
+      "planMs": 17.131081999999992,
+      "requested": 0.05,
+      "declaredSamples": 121,
+      "checkedCandidates": 6,
+      "anchorsTested": 3,
+      "selectedAnchor": [
+        0.5,
+        0.45
+      ],
+      "minimumProjectedBoxUnionOccupancy": 0.08965083700004317,
+      "averageProjectedBoxUnionOccupancy": 0.10974151786389759,
+      "reserveBaseOccupancy": 0.08601462215822178,
+      "marginPixels": 12.000000071081285,
+      "extraSeekSamples": 841,
+      "extraUnsafe": 0,
+      "replayDifferences": 0
+    },
+    {
+      "name": "caption",
+      "status": "PLANNED",
+      "planMs": 26.57865400000003,
+      "requested": 0.1,
+      "declaredSamples": 121,
+      "checkedCandidates": 8,
+      "anchorsTested": 4,
+      "selectedAnchor": [
+        0.5,
+        0.45
+      ],
+      "minimumProjectedBoxUnionOccupancy": 0.13907293921179284,
+      "averageProjectedBoxUnionOccupancy": 0.15883690142563717,
+      "reserveBaseOccupancy": 0.13344894120968648,
+      "marginPixels": 30.00000004356148,
+      "extraSeekSamples": 841,
+      "extraUnsafe": 0,
+      "replayDifferences": 0
+    },
+    {
+      "name": "moving",
+      "status": "PLANNED",
+      "planMs": 20.87535300000002,
+      "requested": 0.15,
+      "declaredSamples": 121,
+      "checkedCandidates": 6,
+      "anchorsTested": 3,
+      "selectedAnchor": [
+        0.5,
+        0.45
+      ],
+      "minimumProjectedBoxUnionOccupancy": 0.15132435272973746,
+      "averageProjectedBoxUnionOccupancy": 0.1725780083129597,
+      "reserveBaseOccupancy": 0.1451933684851956,
+      "marginPixels": 12.000000045465923,
+      "extraSeekSamples": 841,
+      "extraUnsafe": 0,
+      "replayDifferences": 0
+    },
+    {
+      "name": "compound",
+      "status": "PLANNED",
+      "planMs": 26.662087999999983,
+      "requested": 0.06,
+      "declaredSamples": 121,
+      "checkedCandidates": 6,
+      "anchorsTested": 3,
+      "selectedAnchor": [
+        0.39999999999999997,
+        0.35
+      ],
+      "minimumProjectedBoxUnionOccupancy": 0.07940457516990033,
+      "averageProjectedBoxUnionOccupancy": 0.08965336614301601,
+      "reserveBaseOccupancy": 0.07625617245732462,
+      "marginPixels": 12.000000059249963,
+      "extraSeekSamples": 841,
+      "extraUnsafe": 0,
+      "replayDifferences": 0
+    },
+    {
+      "name": "rejected",
+      "status": "REJECTED",
+      "reason": "requested occupancy exceeds available crop area upper bound",
+      "requested": 0.95,
+      "upperBound": 0.5622222222222223,
+      "planMs": 0.1264810000000125
+    }
+  ]
+}

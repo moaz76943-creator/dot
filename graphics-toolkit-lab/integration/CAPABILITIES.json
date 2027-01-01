@@ -206,14 +206,14 @@
   },
   "unified_lab_check": {
     "status": "PASS_LOCAL_NOT_PRODUCTION",
-    "default_groups": 29,
-    "native_groups": 30,
-    "default_s": 25.506,
-    "native_s": 31.109,
+    "default_groups": 33,
+    "native_groups": 34,
+    "default_s": 27.229,
+    "native_s": 30.669,
     "source": "integration/CHECK_ALL.md",
     "prior_evidence_unchanged": true,
     "quarantined_code_execution": false,
-    "latest_evidence": "integration/check-all-v6-native-result.json",
+    "latest_evidence": "integration/check-all-v7-native-result.json",
     "old_reports_unchanged": true
   },
   "path_visual_integration": {
@@ -295,5 +295,30 @@
     "receipt_tests": 9,
     "source": "integration/check-all-v6-focused.json",
     "not_sandbox_replacement": true
+  },
+  "composition_lab": {
+    "status": "PASS_NUMERIC_ONLY",
+    "tests": 8,
+    "source": "core/composition-lab/README.md",
+    "limitations": "declared box union not actual silhouette, bounded search/continuous visibility not proven"
+  },
+  "storyboard_lab": {
+    "status": "PASS_STRUCTURE_ONLY",
+    "tests": 10,
+    "source": "integration/storyboard-lab/README.md",
+    "render_ready": false,
+    "publication_ready": false,
+    "requires_asset_provenance_and_human_review": true
+  },
+  "pbr_studio_lab": {
+    "status": "HOLD_PRODUCTION",
+    "source": "core/pbr-studio-lab/README.md",
+    "tests": 3,
+    "same_camera_stills": 2,
+    "cold_seek_capture_ms": [
+      2034.455,
+      2463.87
+    ],
+    "not_photorealism": true
   }
 }

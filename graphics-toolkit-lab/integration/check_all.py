@@ -62,6 +62,12 @@ CHECKS = (
            "997bf12ce1594fb77fe7bb4c79ead1cf542229bd8e28e4130b59ef4ed03b833e"),
           ("evidence/corrected-B-C-45.png","evidence/corrected-measurements.json",
            "evidence/refined-59.png","evidence/refined-measurements.json"), integrity=True),
+    Check("pbr-source-evidence-digest", "core/pbr-studio-lab", "digest",
+          ("79172702cb44dbe2a8bd1500a605112a639b2c366fa8f990f3a8f264df3cec38",
+           "717a6e1c676a81e1b44274501e4e49f83985cc9dce672fb30d056c03cba12763",
+           "8cc15fa00ab7677759771fd8b24a7eb8bdbc99205a40b205608e09d156c165dd",
+           "570b6d4a1c704b2636bcde2fc43cbea051780ea1f767e18f1db7c2b7975f640b"),
+          ("presets.mjs","presets.test.mjs","evidence/compare-59.png","evidence/measurements.json"), integrity=True),
     Check("vendor-negative", "vendor", "python", ("-m","unittest","-v","test_verify_vendor"),
           ("verify_vendor.py","test_verify_vendor.py","tools_manifest.json")),
     Check("upstream-negative", "upstream-audit", "python", ("-m","unittest","-v","test_verify_upstream"),
@@ -95,6 +101,10 @@ CHECKS = (
     Check("material-framing", "core/material-surface-lab", "node",
           ("--test","framing.test.mjs"),
           ("framing.test.mjs","framing.mjs","products.mjs","refined-surface.mjs")),
+    Check("composition-math", "core/composition-lab", "node", ("--test","composition.test.mjs"),
+          ("composition.test.mjs","composition.mjs")),
+    Check("pbr-presets", "core/pbr-studio-lab", "node", ("--test","presets.test.mjs"),
+          ("presets.test.mjs","presets.mjs")),
     Check("performance-fixture", "performance", "python", ("-m","unittest","-v","test_performance"),
           ("test_performance.py","shot_cache.py","raw_pipe.py"), isolated=True),
     Check("mesh-preflight", "performance/mesh-preflight", "python",
@@ -109,6 +119,8 @@ CHECKS = (
     Check("receipt-planning", "integration/receipt-planning-lab", "python",
           ("-m","unittest","-v","test_receipt_adapter"),
           ("receipt_adapter.py","test_receipt_adapter.py"), isolated=True),
+    Check("storyboard-structure", "integration/storyboard-lab", "python",
+          ("-m","unittest","-v","test_storyboard"), ("storyboard.py","test_storyboard.py"), isolated=True),
     Check("runner-negative", "integration", "python", ("-m","unittest","-v","test_check_all"),
           ("check_all.py","test_check_all.py")),
     Check("native-segment-reuse", "performance/segment-reuse", "python",
@@ -134,7 +146,12 @@ PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
     "integration/check-all-isolated-result.json","integration/check-all-isolated-native-result.json",
     "integration/check-all-v3-result.json","integration/check-all-v3-native-result.json",
     "integration/check-all-v4-result.json","integration/check-all-v4-native-result.json",
-    "integration/check-all-v5-result.json","integration/check-all-v5-native-result.json")
+    "integration/check-all-v5-result.json","integration/check-all-v5-native-result.json",
+    "integration/check-all-v6-focused.json","integration/check-all-v6-result.json",
+    "integration/check-all-v6-native-result.json",
+    "core/composition-lab/evidence.json","core/composition-lab/test-evidence.log",
+    "integration/storyboard-lab/fixture.json","integration/storyboard-lab/fixture-result.json",
+    "integration/storyboard-lab/test-results.txt")
 
 
 def digest(path):

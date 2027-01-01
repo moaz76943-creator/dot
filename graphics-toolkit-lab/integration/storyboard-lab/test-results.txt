@@ -1,0 +1,15 @@
+test_app_timing_contract_persistent_overlay_and_late_active_cta (test_storyboard.GateTests.test_app_timing_contract_persistent_overlay_and_late_active_cta) ... ok
+test_causal_states_and_same_thread_required (test_storyboard.GateTests.test_causal_states_and_same_thread_required) ... ok
+test_direct_payload_aggregate_limits_and_record_shapes (test_storyboard.GateTests.test_direct_payload_aggregate_limits_and_record_shapes) ... ok
+test_duplicate_shots_or_identical_camera_modes_rejection (test_storyboard.GateTests.test_duplicate_shots_or_identical_camera_modes_rejection) ... ok
+test_establishment_and_detail_progression_required (test_storyboard.GateTests.test_establishment_and_detail_progression_required) ... ok
+test_malformed_roles_tokens_json_and_nonfinite (test_storyboard.GateTests.test_malformed_roles_tokens_json_and_nonfinite) ... ok
+test_optional_app_cta_policy_requires_human_review (test_storyboard.GateTests.test_optional_app_cta_policy_requires_human_review) ... ok
+test_raw_character_byte_and_label_bounds_before_normalization (test_storyboard.GateTests.test_raw_character_byte_and_label_bounds_before_normalization) ... ok
+test_timeline_hook_and_exact_id_rejection (test_storyboard.GateTests.test_timeline_hook_and_exact_id_rejection) ... ok
+test_valid_cultural_structure_no_production_claim (test_storyboard.GateTests.test_valid_cultural_structure_no_production_claim) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.023s
+
+OK

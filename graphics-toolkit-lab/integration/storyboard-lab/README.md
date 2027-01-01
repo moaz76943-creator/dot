@@ -1,0 +1,29 @@
+# Storyboard structure preflight — metadata only, not a creative score
+
+Original lightweight validator for explicit story beats from the user's existing scene-contract 0.1, 30fps, half-open frame intervals, existing shot IDs/camera_track/asset_ids/action/result labels. It does not render, inspect images, generate scripts/reels, publish, infer semantics, or replace scene provenance, safety and quality gates. No source reference content or characters copied.
+
+Input JSON has two keys: scene_plan (existing contract, required fields used: contract_version, fps, total_frames, shots; each shot's id/start_frame/end_frame/asset_ids/camera_track/visual_action/visible_result) and storyboard (version "0.1", kind cultural or app_ad, beats array and cta_policy null or explicit contract). One beat per scene shot, in matching exact ID order:
+
+- shot_id, roles from hook/problem/action/result/context/transition/cta; problem/action/result/CTA must occupy distinct beats, but hook and problem can share the opening.
+- scale (wide, medium, close, macro or app-only ui_detail), and thread (semantic chain ID).
+- input_token, action_token and result_token are deliberate semantic declaration IDs; they must describe demonstrable visual inputs/action/results, not unexplained labels. For one causal chain, problem.result_token = action.input_token and action.result_token = payoff.input_token on the same thread; actual truth requires visual review.
+- hook_frame is absolute frame number only in first shot's hook; must be <60 frames (first 2 seconds); other beats have null. A declared early hook is not proof it works.
+- cta_overlay boolean is a declared passive app/download overlay, not an active call to action. App ads may preserve a passive download affordance throughout without violating payoff-before-CTA ordering. Active CTA role must follow a linked payoff beat, never precede it. If the app ad has an explicit policy, active CTA shot start must lie inside active_earliest_frame..active_latest_frame inclusive, and require_persistent_overlay can mandate cta_overlay=true on all beats. This is shot-level metadata, not an on-screen overlay-duration measurement. With optional policy absent, output asks for human CTA direction before production.
+
+Gate requires establishing wide/medium context on the same thread before or at action, and later a close/macro/detail action/payoff, allowing a macro hook before the wide context. Camera_track modes cannot all be identical. Exact duplicate signatures using asset IDs/camera/scale/action-result tokens *or* normalized text labels are rejected despite changing shot IDs. This catches repeated identical declarations only; changing labels may hide visually duplicated shots, and different camera labels may still be visually boring. No fabricated viral score or "semantic AI" used. 
+A candidate chain's payoff (result shot completed at its end_frame) must precede the first active CTA. All prior role/clock continuity is a structural preflight, not an actual narrative, factual, style, religious, visual policy or audience-retention check.
+
+Output PASS_STRUCTURE_ONLY, render_ready=false and publication_ready=false always, plus exact input SHA, declared hook frame, selected linked chain, payoff/CTA frames and mandatory human review items. On rejection, actionable reason and nonzero exit. Human/visual reviewers must play the actual render, examine hook and payoff, watch for identical shots, ensure real assets/rights, caption and audio rules and compare visual quality before additional routing. No new publication permissions created.
+
+Run with standard library only:
+    python -B storyboard.py < fixture.json
+    python -B -m unittest -v test_storyboard.py
+
+fixture.json is synthetic abstract metadata (generic "Fixture action number" placeholders and placeholder asset IDs), not a real advertisement or reel script. fixture-result.json is an actual structural pass output; it never claims render readiness. Ten tests exercise causal linkage, hook/frame timing, ID match, identical shot metadata, varied framing/camera, CTA timing and persistent overlay, optional app CTA hold, malformed input/duplicate JSON/nonfinite payload, pre-encoding raw limits, padded/multibyte labels, direct aggregate byte budget, oversized/malformed records and cycles. Tests run on temporary in-memory metadata, never access a service or actual assets.
+
+
+### Defensive input bounds and provenance boundary
+
+Both entry points are bounded. CLI/parse_payload rejects strings whose raw character length exceeds 1 MiB before UTF-8 encoding, then rejects encoded payloads over 1 MiB. Direct Python preflight recursively checks exact JSON builtins, rejects cycles and nonfinite/non-JSON values, caps depth at 32, containers at 256, nodes at 100,000, scalar strings at 4,096 characters, integer size at 64 bits and the entire canonical UTF-8 JSON budget at 1 MiB incrementally before whole-payload hashing. The direct API therefore cannot evade the raw JSON limit by adding large nested/padded values. Scene and shot records require documented fields; only existing scene-contract optional fields are accepted. Dependency/runtime-ID and output record optional shapes are checked if supplied. Action/result labels are checked against raw 180 characters / 512 UTF-8 bytes before strip/casefold; huge whitespace padding is not free.
+
+ID and SHA-shaped strings only establish syntax. They do **not** prove actual asset identity, source, rights, current-app screenshots or trusted runtime. Chain a passing storyboard report with the separate scene-planner and caller-supplied trusted provenance registry (matching recorded hashes/asset permissions/current UI origin), followed by actual visual/audio/factual/security review. Neither this metadata gate nor its SHA is a replacement for the registry.

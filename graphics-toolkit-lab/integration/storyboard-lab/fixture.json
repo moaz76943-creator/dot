@@ -1,0 +1,117 @@
+{
+  "scene_plan": {
+    "contract_version": "0.1",
+    "fps": 30,
+    "total_frames": 270,
+    "shots": [
+      {
+        "id": "shot-a",
+        "start_frame": 0,
+        "end_frame": 45,
+        "camera_track": "locked",
+        "asset_ids": [
+          "fixture-prop"
+        ],
+        "visual_action": "Fixture action number 0",
+        "visible_result": "Fixture result number 0"
+      },
+      {
+        "id": "shot-b",
+        "start_frame": 45,
+        "end_frame": 120,
+        "camera_track": "macro_push",
+        "asset_ids": [
+          "fixture-prop"
+        ],
+        "visual_action": "Fixture action number 1",
+        "visible_result": "Fixture result number 1"
+      },
+      {
+        "id": "shot-c",
+        "start_frame": 120,
+        "end_frame": 210,
+        "camera_track": "orbit",
+        "asset_ids": [
+          "fixture-prop"
+        ],
+        "visual_action": "Fixture action number 2",
+        "visible_result": "Fixture result number 2"
+      },
+      {
+        "id": "shot-d",
+        "start_frame": 210,
+        "end_frame": 270,
+        "camera_track": "locked",
+        "asset_ids": [
+          "fixture-prop"
+        ],
+        "visual_action": "Fixture action number 3",
+        "visible_result": "Fixture result number 3"
+      }
+    ]
+  },
+  "storyboard": {
+    "version": "0.1",
+    "kind": "app_ad",
+    "beats": [
+      {
+        "shot_id": "shot-a",
+        "roles": [
+          "hook",
+          "problem"
+        ],
+        "scale": "wide",
+        "thread": "fixture-thread",
+        "input_token": "initial",
+        "action_token": "notice",
+        "result_token": "problem-state",
+        "hook_frame": 12,
+        "cta_overlay": true
+      },
+      {
+        "shot_id": "shot-b",
+        "roles": [
+          "action"
+        ],
+        "scale": "macro",
+        "thread": "fixture-thread",
+        "input_token": "problem-state",
+        "action_token": "adjust",
+        "result_token": "changed-state",
+        "hook_frame": null,
+        "cta_overlay": true
+      },
+      {
+        "shot_id": "shot-c",
+        "roles": [
+          "result"
+        ],
+        "scale": "close",
+        "thread": "fixture-thread",
+        "input_token": "changed-state",
+        "action_token": "reveal",
+        "result_token": "observed-state",
+        "hook_frame": null,
+        "cta_overlay": true
+      },
+      {
+        "shot_id": "shot-d",
+        "roles": [
+          "cta"
+        ],
+        "scale": "medium",
+        "thread": "fixture-thread",
+        "input_token": "observed-state",
+        "action_token": "offer",
+        "result_token": "offer-visible",
+        "hook_frame": null,
+        "cta_overlay": true
+      }
+    ],
+    "cta_policy": {
+      "active_earliest_frame": 210,
+      "active_latest_frame": 240,
+      "require_persistent_overlay": true
+    }
+  }
+}
