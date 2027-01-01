@@ -1,0 +1,4 @@
+<!doctype html><html data-width="1080" data-height="1920" data-fps="30" data-duration="2"><head><meta charset="utf-8"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#e4e9ee}canvas{width:100%;height:100%;display:block}</style></head><body><canvas></canvas><script type="module">
+import {mountFeed} from './core/foil-feed-lab/feed.mjs';
+const x=mountFeed(document.querySelector('canvas'));window.__renderFrame=(i,fps=30)=>x.render(i/fps);if(window.gm?.onFrame)window.gm.onFrame(x.render);else x.render(0);window.DOT_FEED_STATS=x.stats;window.SCENE_READY=true;
+</script></body></html>

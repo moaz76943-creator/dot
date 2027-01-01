@@ -1,0 +1,50 @@
+{
+  "status": "MOTION_PROOF_ONLY_HOLD_FOR_PRODUCTION",
+  "render": {
+    "format": "mp4",
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "frames": 60,
+    "duration": 2,
+    "seconds": 8.27,
+    "renderFps": 7.3,
+    "reusedFrames": 0,
+    "workers": 1,
+    "capture": "beginframe",
+    "encoder": "libx264",
+    "motionBlur": {
+      "mode": "off",
+      "samples": 1
+    },
+    "parts": null,
+    "bytes": 138302,
+    "warnings": [],
+    "pageErrors": []
+  },
+  "wall_seconds_shell": 10.362,
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "60"
+      }
+    ],
+    "format": {
+      "duration": "2.000000",
+      "size": "138302"
+    }
+  },
+  "preview_sha256": "ca3c0dda00aec3b2b8b8e2e5492161d5e18cfbd330e242093704b147f8a5966e",
+  "preview_filename": "feed-preview.mp4",
+  "notes": [
+    "No freeze event at n=-60dB d=.5 in ffmpeg decoding; no audio (intentional technical preview).",
+    "One successful render only; initial launcher was not run because /usr/bin/time unavailable. No performance extrapolation.",
+    "Five decoded frames reviewed: leading edges move forward while rolls/caps maintain axis; matte lower vs specular upper visible; isolated background and small subject remain."
+  ]
+}

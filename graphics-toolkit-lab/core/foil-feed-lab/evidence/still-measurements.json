@@ -1,0 +1,48 @@
+{
+  "status": "PASS_TWO_STILLS_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "stats": {
+    "mode": "feed-D",
+    "speed": 0.78,
+    "leadingStart": 2.92,
+    "leadingEnd": 4.48,
+    "input": 2.2,
+    "arcLengths": [
+      5.177553770736396,
+      5.177553770736396
+    ],
+    "rotationRadians": 2.6896551724137936,
+    "reflectionDirection": [
+      -0.34435382263250963,
+      0.08521211362603388,
+      -0.9349648873245253
+    ],
+    "geometry": "continuous feed with advancing leading edge, separate peel paths and material-coherent surface creases",
+    "notManufacturingSimulation": true
+  },
+  "initMs": 945.941,
+  "results": [
+    {
+      "frame": 6,
+      "seconds": 0.2,
+      "seekMs": 47.997,
+      "captureMs": 3812.584,
+      "combinedMs": 3860.581,
+      "bytes": 54202
+    },
+    {
+      "frame": 54,
+      "seconds": 1.8,
+      "seekMs": 24.27,
+      "captureMs": 213.972,
+      "combinedMs": 238.242,
+      "bytes": 75406
+    }
+  ],
+  "pageErrors": [],
+  "timing": "one renderer context, cold first plus later seek, not full throughput"
+}

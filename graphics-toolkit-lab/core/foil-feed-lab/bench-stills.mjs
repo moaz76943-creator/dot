@@ -1,0 +1,8 @@
+import {mkdir,writeFile} from 'node:fs/promises';import {performance} from 'node:perf_hooks';import {resolve,join} from 'node:path';import {pathToFileURL} from 'node:url';
+const [renderer,chrome,input,out]=process.argv.slice(2);if(!renderer||!chrome||!input||!out)throw new Error('usage: trusted render.js chrome D.html tmp-out');
+const {openComposition}=await import(pathToFileURL(resolve(renderer)).href);await mkdir(resolve(out),{recursive:true});const a=performance.now(),ctx=await openComposition(resolve(input),{mode:'render',chrome:resolve(chrome),capture:'beginframe',scale:.5,width:1080,height:1920,fps:30}),init=performance.now()-a;const results=[];
+try{
+ const stats=await ctx.page.evaluate('window.DOT_FEED_STATS');if(stats.mode!=='feed-D')throw new Error('wrong preset');
+ for(const frame of [6,54]){const start=performance.now();await ctx.page.seek(frame/30);const seek=performance.now();const p=await ctx.page.capture('png'),end=performance.now();if(ctx.page.errors.length)throw new Error(JSON.stringify(ctx.page.errors));await writeFile(join(resolve(out),`D-${frame}.png`),p);results.push({frame,seconds:frame/30,seekMs:+(seek-start).toFixed(3),captureMs:+(end-seek).toFixed(3),combinedMs:+(end-start).toFixed(3),bytes:p.length})}
+ const m={status:'PASS_TWO_STILLS_ONLY',resolution:[540,960],fps:30,stats,initMs:+init.toFixed(3),results,pageErrors:ctx.page.errors,timing:'one renderer context, cold first plus later seek, not full throughput'};await writeFile(join(resolve(out),'measurements.json'),JSON.stringify(m,null,2)+'\n');console.log(JSON.stringify(m,null,2));
+}finally{await ctx.page.close();await ctx.server.close()}

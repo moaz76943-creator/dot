@@ -176,6 +176,32 @@ CHECKS = (
            "4d36b20bcbdba67e0770121c7d361eb1938df93c70754f15efea88d86e4eb7ac",
            "1bb13a498c7895ef74323c67bf7e2c34b7f58d21ed83f60dd95a79bb943ae1ca",),
           ("foil.mjs", "foil.test.mjs", "corrected.mjs", "corrected.test.mjs", "evidence/measurements.json", "evidence/review-45.jpg", "evidence/corrected-measurements.json", "evidence/corrected-review.jpg",), integrity=True),
+    Check("historical-v13-clean-proof-digest", "integration/release-clean-proof", "digest",
+          ("7343edc89c856d2b648cf7f37dfef45b21e58c3099fdbb51daf79c79f3e7b6d6",),
+          ("0e752cf-proof.json",), integrity=True),
+    Check("manager-replay-historical-source-evidence-digest", "integration/manager-replay-lab", "digest",
+          ("c87f143ce103a554e27625021bb0dec96e1c7f91d51d3bc0a50bf5bb4598e644",
+           "7f0b6c1bec6e8bfa195cc0ace9767ec3ba579ef667aaf525a9e398ee7d4f8678",
+           "2e2e350e044a13d694e090837845281beebecf15b028aeb9f1c876a1cd3c801e",
+           "2db35292f206923c3897d1c472c8dde2acebc3c0e4557a447738f1c46b2af707",
+           "9799fd4307bd0ce85e7a18f89cb7d5436a33cd53e6c9b5dab704131ada408be4",),
+          ("replay.py", "test_replay.py", "test_replay_boundary.py", "replay-evidence.json", "test-results.txt",), integrity=True),
+    Check("foil-feed-source-evidence-digest", "core/foil-feed-lab", "digest",
+          ("c33395e2b507791d0b9e50840daa65dbe4d245e522bd3774f0f21223e20c3d3a",
+           "29245afee54fe77fb10028f03cd3bc8b67c10386a50a71e5790e82efcb7fdf1c",
+           "9ac3d2a2a6fb32bc5b907ef2cafe45b9535a6edfd97dec925e41e7354c288677",
+           "92bc0b863412467344b9b61065bff125308e606d6544e350ba9c2c6bc9b61cfd",
+           "e516cf3b16ce1ff63a5db19b175fd931ddafc9a0d9146d4841c80856d04e1b5f",
+           "d7dd14f0d04554c92bf64841682faa046df274eb94f93a03c9365b5c2cb4a7a6",
+           "957a4b0e30a213f1e8c645e39f0f4e2f4e81d4ddd3cfdc3588997f53aafe64f9",),
+          ("feed.mjs", "feed.test.mjs", "bench-stills.mjs", "evidence/decoded-five-frames.jpg", "evidence/end-stills.jpg", "evidence/preview-receipt.json", "evidence/still-measurements.json",), integrity=True),
+    Check("foil-stage-source-evidence-digest", "core/foil-feed-stage-lab", "digest",
+          ("6d4c7db5d1e120483591709f6afc5128174fe186300cea6de155c814c98cf95d",
+           "27c049eb649c5d7f0f18a38ce35a53f0a7f16106c03c46d601ab0bf5008897d0",
+           "a566a809032abf318465010361e4963223217dd4e40c8683a050093654f6cb39",
+           "d1f16b06016f8497e4d124d6fc329569148707e2f2d054918b972aac788db125",
+           "ca466c7e20af2d042b76388585ab1a4cae42f2bc17acd17c2bb03d304080e255",),
+          ("stage.mjs", "stage.test.mjs", "bench-stage.mjs", "evidence/D-E-frame54.jpg", "evidence/still-measurements.json",), integrity=True),
     Check("vendor-negative", "vendor", "python", ("-m","unittest","-v","test_verify_vendor"),
           ("verify_vendor.py","test_verify_vendor.py","tools_manifest.json")),
     Check("upstream-negative", "upstream-audit", "python", ("-m","unittest","-v","test_verify_upstream"),
@@ -260,6 +286,10 @@ CHECKS = (
     Check("foil-math", "core/foil-hero-lab", "node", ("--test","foil.test.mjs"), ("foil.mjs","foil.test.mjs")),
     Check("foil-corrected-projection", "core/foil-hero-lab", "node", ("--test","corrected.test.mjs"),
           ("foil.mjs","corrected.mjs","corrected.test.mjs")),
+    Check("manager-replay-portable-boundary", "integration/manager-replay-lab", "python",
+          ("-m","unittest","-v","test_replay_boundary"), ("replay.py","test_replay_boundary.py"), isolated=True),
+    Check("foil-feed-motion-math", "core/foil-feed-lab", "node", ("--test","feed.test.mjs"), ("feed.mjs","feed.test.mjs")),
+    Check("foil-stage-projection", "core/foil-feed-stage-lab", "node", ("--test","stage.test.mjs"), ("stage.mjs","stage.test.mjs")),
     Check("release-preflight", "integration/release-preflight", "python",
           ("-m","unittest","-v","test_release_preflight"),
           ("release_preflight.py","audit_clean.py","test_release_preflight.py")),
@@ -275,9 +305,10 @@ FIXED_INPUTS = ("integration/scene-contract.json",
                 "core/camera-visual-lab/adapter.mjs",
                 "pbr-studio-demo.html","vendor/sources/three/build/three.module.js",
                 "vendor/sources/three/build/three.core.js",
-                "foil-hero-A.html","foil-hero-B.html","foil-hero-C.html")
+                "foil-hero-A.html","foil-hero-B.html","foil-hero-C.html",
+                "foil-feed-D.html","foil-feed-E.html")
 # Fixed root-level demo identity; never opened by browser or subprocess.
-FOIL_DEMO_PINS = {'foil-hero-A.html': 'ea4c96c96ba1a847a05eea3914305aff88a121c99870bde66239c3030108807d', 'foil-hero-B.html': 'd643cb071d8c283ba8fd1a0607847ac6a3b5fdf993b6b9340ae28e0de671fda6', 'foil-hero-C.html': '47818efba996e54a230b98c8da2ddf6b59f71fed657e5f2f7282183ebffc623a'}
+FOIL_DEMO_PINS = {'foil-hero-A.html': 'ea4c96c96ba1a847a05eea3914305aff88a121c99870bde66239c3030108807d', 'foil-hero-B.html': 'd643cb071d8c283ba8fd1a0607847ac6a3b5fdf993b6b9340ae28e0de671fda6', 'foil-hero-C.html': '47818efba996e54a230b98c8da2ddf6b59f71fed657e5f2f7282183ebffc623a', 'foil-feed-D.html': '2acf4180bb7405efb78c608dd3e03a86f8b33fa2257b571473859877119b0cd2', 'foil-feed-E.html': '040a435ef7b79806677518c5c2b0405128f01846817e21840ff75f3636d46715'}
 NATIVE_INPUTS = ("core/realism-lab/evidence/dot-realism-baseline.mp4",
                  "core/realism-lab/evidence/dot-realism-enhanced.mp4")
 GENERATED_EVIDENCE = ("performance/benchmark.json","performance/mesh-preflight/benchmark.json",
@@ -318,7 +349,10 @@ PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
     "integration/check-all-v10-result.json","integration/check-all-v10-native-result.json",
     "integration/release-clean-proof/f5b43d2-proof.json",
     "integration/check-all-v11-result.json","integration/check-all-v11-native-result.json",
-    "integration/check-all-v12-result.json","integration/check-all-v12-native-result.json")
+    "integration/check-all-v12-result.json","integration/check-all-v12-native-result.json",
+    "integration/check-all-v13-result.json","integration/check-all-v13-native-result.json",
+    "integration/release-clean-proof/0e752cf-proof.json",
+    "integration/check-all-v14-result.json","integration/check-all-v14-native-result.json")
 
 
 def digest(path):
@@ -357,6 +391,13 @@ def stage_fixture(root, isolated_root, check):
     if check.name == "live-studio-boundary":
         names.extend(("integration/receipt-planning-lab/receipt_adapter.py",
                       "performance/shot_cache.py","integration/work-budget-lab/work_budget.py"))
+    if check.name == "manager-replay-portable-boundary":
+        names.extend(("integration/agent-handoff-lab/handoff.py",
+                      "integration/live-studio-adapter/trusted-source-manifest.json",
+                      "integration/live-studio-adapter/hardened-reference-replay.json",
+                      "integration/live-studio-adapter/benchmark.json",
+                      "integration/release-clean-proof/f5b43d2-proof.json",
+                      "integration/title-contrast-lab/evidence/c011-adjacent-proxy.json"))
     if check.native:
         names.extend(NATIVE_INPUTS)
     for name in names:

@@ -1,0 +1,12 @@
+test_absent_actual_bytes_fail_closed (test_replay.ActualReplay.test_absent_actual_bytes_fail_closed) ... ok
+test_actual_c011_report_not_private_media (test_replay.ActualReplay.test_actual_c011_report_not_private_media) ... ok
+test_existing_not_new_media (test_replay.ActualReplay.test_existing_not_new_media) ... ok
+test_invalid_request_fails (test_replay.ActualReplay.test_invalid_request_fails) ... ok
+test_public_golden_exact_actual_bytes (test_replay.ActualReplay.test_public_golden_exact_actual_bytes) ... ok
+test_real_old_input_same_gold_bytes_held (test_replay.ActualReplay.test_real_old_input_same_gold_bytes_held) ... ok
+test_reference_not_candidate_qa (test_replay.ActualReplay.test_reference_not_candidate_qa) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.051s
+
+OK

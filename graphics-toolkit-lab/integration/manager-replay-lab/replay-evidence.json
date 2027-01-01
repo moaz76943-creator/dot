@@ -1,0 +1,179 @@
+{
+  "current_reference": {
+    "status": "HOLD",
+    "requested_scope": "reference",
+    "publish": false,
+    "release_approved": false,
+    "launch_authorized": false,
+    "source_commit": "5e78f51a8851f723c7ca23572a35cebc38cbac23",
+    "release_snapshot": "f5b43d26322d0ad1e3af06a20907d2d1b44316df",
+    "fixture": "oven-reference-60",
+    "artifact_manifest": [
+      {
+        "id": "oven-native-60",
+        "bytes": 2243522,
+        "sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b"
+      }
+    ],
+    "manifest_sha256": "e0b73d87b3fca3ed9771ba47d7dbfbe4adb62a77eba585e92e4dc9091408537f",
+    "actual_artifact": {
+      "bytes": 2243522,
+      "sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b",
+      "git_blob": "2edf973a288ce4821359638f0fa741276282b78e"
+    },
+    "actual_bytes_recomputed": true,
+    "actual_artifact_kind": "EXISTING_GOLDEN_ONLY",
+    "new_render_calls": 0,
+    "historical_receipt_scope": "REFERENCE_ONLY_NOT_A_REEL",
+    "historical_packet_and_decoder_evidence": "PINNED_RECEIPT_ONLY_NOT_RERUN",
+    "current_content_key": "d0a2e7615b64c2f2c3119db7fafa14a1f29745ecd1b2a3650f5e0fe4eaf0085b",
+    "expected_input_key": "d0a2e7615b64c2f2c3119db7fafa14a1f29745ecd1b2a3650f5e0fe4eaf0085b",
+    "old_recipe_same_output": true,
+    "old_content_key": "7c4d781896b57c1ea43d6def9d039ca2ce28cedc3bf4a0afa5e5c3420434e41f",
+    "role_authority": {
+      "producer": "NOT_AUTHENTICATED_BY_RECEIPT",
+      "independent_media_verifier": "NOT_AUTHENTICATED_BY_RECEIPT",
+      "manager": "NO_EXTERNAL_LEASE_OR_SIGNED_EVENT_JOURNAL",
+      "v10_clean_auditor": "SOURCE_SNAPSHOT_CHECKS_ONLY_NOT_CREATIVE_MEDIA_QA"
+    },
+    "source_clean_checks": {
+      "default": 53,
+      "native": 54,
+      "all_files_unchanged": true
+    },
+    "C011": {
+      "status": "HOLD_PRETEXT_REQUIRED",
+      "receipt_sha256": "7ec9419b353e9f7a1d6956cb487c28c3f7e20c9122094232187188f07a35b540",
+      "encoded_preview_sha256_in_receipt": "5de190d8797ec64167180dadeb6728d497017849f093d5401b2e1547b1afae16",
+      "media_bytes_recomputed": false,
+      "pretext_proof_missing": true
+    },
+    "missing_gate": [
+      "authenticated role separation",
+      "authoritative reservation/current lease",
+      "full production audio/caption/visual/policy QA"
+    ],
+    "handoff_events_created": 0,
+    "identity_check": "PASS_MECHANICAL_EXISTING_GOLDEN_MATCH",
+    "reason": "MISSING_AUTHENTICATED_ROLE_AND_LEDGER_EVIDENCE",
+    "next": "trusted manager supplies independently verified role/lease/receipts; do not invent events"
+  },
+  "attempted_full_candidate": {
+    "status": "HOLD",
+    "requested_scope": "candidate-review",
+    "publish": false,
+    "release_approved": false,
+    "launch_authorized": false,
+    "source_commit": "5e78f51a8851f723c7ca23572a35cebc38cbac23",
+    "release_snapshot": "f5b43d26322d0ad1e3af06a20907d2d1b44316df",
+    "fixture": "oven-reference-60",
+    "artifact_manifest": [
+      {
+        "id": "oven-native-60",
+        "bytes": 2243522,
+        "sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b"
+      }
+    ],
+    "manifest_sha256": "e0b73d87b3fca3ed9771ba47d7dbfbe4adb62a77eba585e92e4dc9091408537f",
+    "actual_artifact": {
+      "bytes": 2243522,
+      "sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b",
+      "git_blob": "2edf973a288ce4821359638f0fa741276282b78e"
+    },
+    "actual_bytes_recomputed": true,
+    "actual_artifact_kind": "EXISTING_GOLDEN_ONLY",
+    "new_render_calls": 0,
+    "historical_receipt_scope": "REFERENCE_ONLY_NOT_A_REEL",
+    "historical_packet_and_decoder_evidence": "PINNED_RECEIPT_ONLY_NOT_RERUN",
+    "current_content_key": "d0a2e7615b64c2f2c3119db7fafa14a1f29745ecd1b2a3650f5e0fe4eaf0085b",
+    "expected_input_key": "d0a2e7615b64c2f2c3119db7fafa14a1f29745ecd1b2a3650f5e0fe4eaf0085b",
+    "old_recipe_same_output": true,
+    "old_content_key": "7c4d781896b57c1ea43d6def9d039ca2ce28cedc3bf4a0afa5e5c3420434e41f",
+    "role_authority": {
+      "producer": "NOT_AUTHENTICATED_BY_RECEIPT",
+      "independent_media_verifier": "NOT_AUTHENTICATED_BY_RECEIPT",
+      "manager": "NO_EXTERNAL_LEASE_OR_SIGNED_EVENT_JOURNAL",
+      "v10_clean_auditor": "SOURCE_SNAPSHOT_CHECKS_ONLY_NOT_CREATIVE_MEDIA_QA"
+    },
+    "source_clean_checks": {
+      "default": 53,
+      "native": 54,
+      "all_files_unchanged": true
+    },
+    "C011": {
+      "status": "HOLD_PRETEXT_REQUIRED",
+      "receipt_sha256": "7ec9419b353e9f7a1d6956cb487c28c3f7e20c9122094232187188f07a35b540",
+      "encoded_preview_sha256_in_receipt": "5de190d8797ec64167180dadeb6728d497017849f093d5401b2e1547b1afae16",
+      "media_bytes_recomputed": false,
+      "pretext_proof_missing": true
+    },
+    "missing_gate": [
+      "authenticated role separation",
+      "authoritative reservation/current lease",
+      "full production audio/caption/visual/policy QA"
+    ],
+    "handoff_events_created": 0,
+    "identity_check": "PASS_MECHANICAL_EXISTING_GOLDEN_MATCH",
+    "reason": "REFERENCE_IS_NOT_FULL_CANDIDATE_QA",
+    "next": "obtain actual full-duration media and independent QA under current authorized job"
+  },
+  "real_stale_input": {
+    "status": "HOLD",
+    "requested_scope": "candidate-review",
+    "publish": false,
+    "release_approved": false,
+    "launch_authorized": false,
+    "source_commit": "5e78f51a8851f723c7ca23572a35cebc38cbac23",
+    "release_snapshot": "f5b43d26322d0ad1e3af06a20907d2d1b44316df",
+    "fixture": "oven-reference-60",
+    "artifact_manifest": [
+      {
+        "id": "oven-native-60",
+        "bytes": 2243522,
+        "sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b"
+      }
+    ],
+    "manifest_sha256": "e0b73d87b3fca3ed9771ba47d7dbfbe4adb62a77eba585e92e4dc9091408537f",
+    "actual_artifact": {
+      "bytes": 2243522,
+      "sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b",
+      "git_blob": "2edf973a288ce4821359638f0fa741276282b78e"
+    },
+    "actual_bytes_recomputed": true,
+    "actual_artifact_kind": "EXISTING_GOLDEN_ONLY",
+    "new_render_calls": 0,
+    "historical_receipt_scope": "REFERENCE_ONLY_NOT_A_REEL",
+    "historical_packet_and_decoder_evidence": "PINNED_RECEIPT_ONLY_NOT_RERUN",
+    "current_content_key": "d0a2e7615b64c2f2c3119db7fafa14a1f29745ecd1b2a3650f5e0fe4eaf0085b",
+    "expected_input_key": "7c4d781896b57c1ea43d6def9d039ca2ce28cedc3bf4a0afa5e5c3420434e41f",
+    "old_recipe_same_output": true,
+    "old_content_key": "7c4d781896b57c1ea43d6def9d039ca2ce28cedc3bf4a0afa5e5c3420434e41f",
+    "role_authority": {
+      "producer": "NOT_AUTHENTICATED_BY_RECEIPT",
+      "independent_media_verifier": "NOT_AUTHENTICATED_BY_RECEIPT",
+      "manager": "NO_EXTERNAL_LEASE_OR_SIGNED_EVENT_JOURNAL",
+      "v10_clean_auditor": "SOURCE_SNAPSHOT_CHECKS_ONLY_NOT_CREATIVE_MEDIA_QA"
+    },
+    "source_clean_checks": {
+      "default": 53,
+      "native": 54,
+      "all_files_unchanged": true
+    },
+    "C011": {
+      "status": "HOLD_PRETEXT_REQUIRED",
+      "receipt_sha256": "7ec9419b353e9f7a1d6956cb487c28c3f7e20c9122094232187188f07a35b540",
+      "encoded_preview_sha256_in_receipt": "5de190d8797ec64167180dadeb6728d497017849f093d5401b2e1547b1afae16",
+      "media_bytes_recomputed": false,
+      "pretext_proof_missing": true
+    },
+    "missing_gate": [
+      "authenticated role separation",
+      "authoritative reservation/current lease",
+      "full production audio/caption/visual/policy QA"
+    ],
+    "handoff_events_created": 0,
+    "identity_check": "PASS_MECHANICAL_EXISTING_GOLDEN_MATCH",
+    "reason": "STALE_INPUT_KEY_DESPITE_IDENTICAL_OUTPUT",
+    "next": "manager obtains current valid key; no reuse"
+  }
+}
