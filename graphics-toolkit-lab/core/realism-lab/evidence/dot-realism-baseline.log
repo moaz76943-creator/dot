@@ -1,0 +1,40 @@
+givemotion: 1080x1920 30fps 2.00s (60 frames) → /tmp/dot-realism-baseline.mp4 [mp4, 1 worker, beginframe]
+    2%  1/60 frames  0.5 fps  eta 122s
+    5%  3/60 frames  0.8 fps  eta 70s
+    8%  5/60 frames  1.0 fps  eta 57s
+   12%  7/60 frames  1.1 fps  eta 49s
+   15%  9/60 frames  1.2 fps  eta 44s
+   18%  11/60 frames  1.2 fps  eta 40s
+   22%  13/60 frames  1.3 fps  eta 37s
+   25%  15/60 frames  1.3 fps  eta 34s
+   28%  17/60 frames  1.4 fps  eta 31s
+   32%  19/60 frames  1.4 fps  eta 29s
+   35%  21/60 frames  1.4 fps  eta 27s
+   38%  23/60 frames  1.5 fps  eta 25s
+   42%  25/60 frames  1.5 fps  eta 24s
+   45%  27/60 frames  1.5 fps  eta 22s
+   48%  29/60 frames  1.5 fps  eta 21s
+   52%  31/60 frames  1.5 fps  eta 19s
+   55%  33/60 frames  1.5 fps  eta 18s
+   60%  36/60 frames  1.5 fps  eta 16s
+   63%  38/60 frames  1.6 fps  eta 14s
+   67%  40/60 frames  1.6 fps  eta 13s
+   70%  42/60 frames  1.6 fps  eta 11s
+   73%  44/60 frames  1.6 fps  eta 10s
+   77%  46/60 frames  1.6 fps  eta 9s
+   80%  48/60 frames  1.6 fps  eta 7s
+   85%  51/60 frames  1.6 fps  eta 6s
+   88%  53/60 frames  1.6 fps  eta 4s
+   92%  55/60 frames  1.6 fps  eta 3s
+   95%  57/60 frames  1.6 fps  eta 2s
+   98%  59/60 frames  1.6 fps  eta 1s
+  100%  60/60 frames  1.6 fps  eta 0s
+done in 39.2s (1.5 fps, 0 static frames reused) → /tmp/dot-realism-baseline.mp4
+tip: the givemotion skill is not installed here. It covers the composition format, motion craft and what check looks for,
+  and videos made with it come out much better. `npx givemotion skill` installs it (`--global` for every project);
+  the copy in this package is at dot-reels/dot-recovery/studio/dot-reproduction/live-engine/dot-studio-source/tools/givemotion/package/skills/givemotion/SKILL.md.
+  Docs: https://givemotion.org  ·  Source: https://github.com/givemotion/givemotion  ·  hide this tip: GIVEMOTION_NO_SKILL_NOTE=1
+
+real	0m41.225s
+user	0m6.536s
+sys	0m2.223s

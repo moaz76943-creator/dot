@@ -1,0 +1,72 @@
+{
+  "scope": "Synthetic 108x192, 30 frames, same CRF18 and ffmpeg threads; observed times differ with concurrent load. No controlled native/browser/full reel claim. Original worker result is from independent agent report.",
+  "tests": [
+    {
+      "run": "worker original",
+      "direct_seconds": 0.1842669699981343,
+      "png_seconds": 0.4058672329992987,
+      "cache_miss_seconds": 1.6436569729994517,
+      "cache_hit_seconds": 0.34809475599467987,
+      "decoded_equal": true,
+      "container_equal": true,
+      "raw_ratio": 2.203,
+      "cache_ratio": 4.722
+    },
+    {
+      "run": "root verification 1",
+      "fixture": {
+        "width": 108,
+        "height": 192,
+        "fps": 30,
+        "frames": 30,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "crf": 18,
+        "preset": "medium",
+        "stage": "fixture"
+      },
+      "direct_seconds": 0.13848419299756642,
+      "png_seconds": 0.27768306500365725,
+      "png_intermediate_bytes": 1761707,
+      "direct_bytes": 17415,
+      "png_video_bytes": 17415,
+      "decoded_sha256": "10f390f68915d52548f5aa17cae64f58c3cd4b649f8fb92561b1ffcea507416d",
+      "decoded_equal": true,
+      "container_equal": true,
+      "cache_miss_seconds": 0.7233775330023491,
+      "cache_hit_seconds": 0.323148987001332,
+      "cache_render_calls": 1,
+      "scope": "single tiny synthetic fixture, no full-video or browser speed claim",
+      "raw_ratio": 2.005,
+      "cache_ratio": 2.239
+    },
+    {
+      "run": "root verification 2 concurrent",
+      "fixture": {
+        "width": 108,
+        "height": 192,
+        "fps": 30,
+        "frames": 30,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "crf": 18,
+        "preset": "medium",
+        "stage": "fixture"
+      },
+      "direct_seconds": 0.46196561000397196,
+      "png_seconds": 0.8653092320018914,
+      "png_intermediate_bytes": 1761707,
+      "direct_bytes": 17415,
+      "png_video_bytes": 17415,
+      "decoded_sha256": "10f390f68915d52548f5aa17cae64f58c3cd4b649f8fb92561b1ffcea507416d",
+      "decoded_equal": true,
+      "container_equal": true,
+      "cache_miss_seconds": 1.847421040001791,
+      "cache_hit_seconds": 1.0166455350044998,
+      "cache_render_calls": 1,
+      "scope": "single tiny synthetic fixture, no full-video or browser speed claim",
+      "raw_ratio": 1.873,
+      "cache_ratio": 1.817
+    }
+  ]
+}

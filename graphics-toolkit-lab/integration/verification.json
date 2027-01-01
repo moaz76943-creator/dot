@@ -1,0 +1,42 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "vendor-integrity",
+      "exit_code": 0,
+      "elapsed_s": 0.065,
+      "output_tail": "{\n  \"pass\": true,\n  \"scope\": \"local source integrity only\",\n  \"errors\": []\n}\n"
+    },
+    {
+      "name": "vendor-negative-tests",
+      "exit_code": 0,
+      "elapsed_s": 0.132,
+      "output_tail": "test_changed_equal_size (test_verify_vendor.InventoryTest.test_changed_equal_size) ... ok\ntest_clean (test_verify_vendor.InventoryTest.test_clean) ... ok\ntest_duplicate (test_verify_vendor.InventoryTest.test_duplicate) ... ok\ntest_missing (test_verify_vendor.InventoryTest.test_missing) ... ok\ntest_path_traversal (test_verify_vendor.InventoryTest.test_path_traversal) ... ok\ntest_symlink (test_verify_vendor.InventoryTest.test_symlink) ... ok\ntest_unexpected (test_verify_vendor.InventoryTest.test_unexpected) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.004s\n\nOK\n"
+    },
+    {
+      "name": "core-unit-tests",
+      "exit_code": 0,
+      "elapsed_s": 0.466,
+      "output_tail": "\u2714 bounded deterministic easing endpoints (0.780809ms)\n\u2714 key track absolute-time deterministic (0.998455ms)\n\u2714 seeded deterministic and frame clock (0.254537ms)\n\u2714 centered bevel box fits requested dimensions (19.68308ms)\n\u2714 gear geometry and ring finite, deterministic and parametric (58.26976ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 351.172321\n"
+    },
+    {
+      "name": "upstream-integrity",
+      "exit_code": 0,
+      "elapsed_s": 0.092,
+      "output_tail": "{\n  \"pass\": true,\n  \"references\": {\n    \"pass\": true,\n    \"declared_files\": 11,\n    \"bytes\": 108453,\n    \"errors\": []\n  },\n  \"source_code\": {\n    \"pass\": true,\n    \"declared_files\": 47,\n    \"bytes\": 336623,\n    \"errors\": []\n  },\n  \"scope\": \"byte integrity only. No execution, installation, compatibility, quality or performance approval.\"\n}\n"
+    },
+    {
+      "name": "upstream-negative-tests",
+      "exit_code": 0,
+      "elapsed_s": 0.104,
+      "output_tail": "test_changed (test_verify_upstream.UpstreamTests.test_changed) ... ok\ntest_clean (test_verify_upstream.UpstreamTests.test_clean) ... ok\ntest_missing (test_verify_upstream.UpstreamTests.test_missing) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.043s\n\nOK\n"
+    },
+    {
+      "name": "performance-fixtures",
+      "exit_code": 0,
+      "elapsed_s": 13.569,
+      "output_tail": "test_cache_and_tampering (test_performance.TestLayer.test_cache_and_tampering) ... ok\ntest_changed_during_render (test_performance.TestLayer.test_changed_during_render) ... ok\ntest_incomplete_and_wrong_quality_rejected (test_performance.TestLayer.test_incomplete_and_wrong_quality_rejected) ... ok\ntest_parallel_single_flight (test_performance.TestLayer.test_parallel_single_flight) ... ok\ntest_pipe_vs_png (test_performance.TestLayer.test_pipe_vs_png) ... ok\ntest_runtime_asset_invalidation (test_performance.TestLayer.test_runtime_asset_invalidation) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 13.417s\n\nOK\n"
+    }
+  ],
+  "scope": "local source integrity, unit tests and measured performance fixtures only; no production approval"
+}

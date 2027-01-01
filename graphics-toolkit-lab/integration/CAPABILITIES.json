@@ -1,0 +1,112 @@
+{
+  "status": "local lab; not approved production",
+  "engine": "Dot Graphics Toolkit",
+  "source_inventory": {
+    "path": "vendor/tools_manifest.json",
+    "files": 90,
+    "bytes": 4239252,
+    "license": "MIT; OFL included for fonts"
+  },
+  "modules": [
+    {
+      "function": "geometry/parametric models",
+      "provider": "core/src/studio.mjs",
+      "development": true,
+      "fallback": "Sculta/Manifold only after isolated source and geometry verification"
+    },
+    {
+      "function": "camera, easing, absolute timeline",
+      "provider": "core/src/timing.mjs and studio.mjs",
+      "development": true,
+      "fallback": "Anime.js pending isolated benchmark; no duplicate timeline"
+    },
+    {
+      "function": "materials, environment, lights",
+      "provider": "Three.js + core",
+      "development": true,
+      "fallback": "single low-cost contact shadow or baked reflection; test A/B"
+    },
+    {
+      "function": "source capture and editing",
+      "provider": "Givemotion local existing full runtime",
+      "development": true,
+      "fallback": "HyperFrames separate adapter HOLD"
+    },
+    {
+      "function": "raw frame assembly",
+      "provider": "performance/raw_pipe.py + external FFmpeg",
+      "development": true,
+      "evidence": "108x192 synthetic fixture, exact same MP4 and decoded bytes"
+    },
+    {
+      "function": "single-flight immutable content cache",
+      "provider": "performance/shot_cache.py",
+      "development": true,
+      "evidence": "cross-worker fixture caching and before/after digest verification"
+    },
+    {
+      "function": "integrity and licensing",
+      "provider": "vendor/verify_vendor.py, tools_manifest.json, research/TOOL-AUDIT.md",
+      "development": true
+    }
+  ],
+  "optional_holds": [
+    "Sculta full CAD runtime (analytic math copied)",
+    "HyperFrames alternative runtime (contracts copied)",
+    "Anime.js runtime qualification (static source closure copied)",
+    "PixiJS particle effects",
+    "Manifold solid Boolean",
+    "glTF-Transform optimization",
+    "Lottie-web and Rive"
+  ],
+  "note": "HOLD does not mean inferior. It means source/runtime/benefit has not yet been verified in this toolkit, and must not be counted as used.",
+  "upstream_reference_inventory": {
+    "path": "upstream-audit/MANIFEST.json",
+    "pinned": [
+      "Sculta 0.6.0 MIT @ 36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "HyperFrames Apache-2.0 @ bf3e8ec4600997248d1cf3585d307203784efc0b",
+      "Anime.js 5.1.0 MIT @ 271ec6787976305647d63cb4d406a8b3ca4fe447"
+    ],
+    "reference_files": 11,
+    "reference_bytes": 108453,
+    "runtime_installed": false,
+    "source_code_subset": {
+      "path": "upstream-audit/code/CODE-MANIFEST.json",
+      "files": 47,
+      "bytes": 336623,
+      "code_files": 44,
+      "licenses": 3,
+      "scope": "actual source slices pinned and verified; no external execution or installation; full Sculta/HyperFrames runtime not ready"
+    }
+  },
+  "core_shared_import": {
+    "status": "PASS",
+    "revision": "184",
+    "export_count": 441,
+    "source": "vendor/sources/three/build/three.module.js",
+    "real_repeat_byte_identical_sha256": "1fb043aba8ebfafb0b26de99b010510438e5de4ed92f92ef39d283b4d5538e45"
+  },
+  "native_material_experiment": {
+    "status": "PASS_TECHNICAL_HOLD_PRODUCTION_VISUAL",
+    "source": "core/realism-lab/evidence/measurements.json",
+    "baseline_renderer_s": 39.2,
+    "enhanced_renderer_s": 43.6,
+    "fps": 30,
+    "frames": 60,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "stable_engine_changed": false
+  },
+  "upstream_execution": {
+    "anime": {
+      "status": "PASS_TIMING_ONLY_PRODUCTION_HOLD",
+      "samples": 15046,
+      "order_drift": 0,
+      "evidence": "upstream-audit/runtime-proof/anime-seek-proof.json"
+    },
+    "hyperframes": "QUARANTINE_SOURCE_ONLY",
+    "sculta": "QUARANTINE_SOURCE_ONLY"
+  }
+}

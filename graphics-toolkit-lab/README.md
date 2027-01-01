@@ -1,0 +1,37 @@
+# Dot Graphics Toolkit — lab 0.1
+**Development repository.** Not a replacement for the already proven production renderer until controlled tests establish the result. Arabic owner brief: [OWNER-GOAL-AR.md](OWNER-GOAL-AR.md). Source/decision audit: [research/TOOL-AUDIT.md](research/TOOL-AUDIT.md).
+
+## What is implemented
+- Verified original source snapshot (not a speculative install): [vendor](vendor/README.md). One shared Three.js 0.184.0 source, reusable Givemotion 0.1.9 source subset, original MIT/OFL notices. Do not confuse the reduced subset with the full original Givemotion protected 136-file runtime.
+- [Core](core/README.md): reusable original rounded geometry, material presets, lights, procedural reflection environment, camera tracks, deterministic easing and instancing. gear-reveal-core-demo.html is the root entry point; a native CPU preview was reproduced byte-for-byte after switching to the single shared vendor.
+- [Performance](performance/README.md): content-closure cache, single-flight lock and atomic receipts, exact FFprobe verification, direct raw frame assembler. Both source and output are checked before reuse; artistic QA and owner rules are never bypassed.
+- [Upstream reference audit](upstream-audit/README.md): precise public Git commits and original licenses for Sculta CAD, HyperFrames and Anime.js. 11 exact references plus 47 source/license files (44 source files, 336,623 bytes) from the three official pinned commits; [code inventory](upstream-audit/code/CODE-MANIFEST.json). Anime.js static-import closure, HyperFrames contracts, Sculta analytic geometry. Not installed runtimes; real execution still HOLD.
+- [Scene contract](integration/scene-contract.json) separates geometric assets, cameras, action, visible result, timeline and release checks. [Capabilities](integration/CAPABILITIES.json) identifies proved modules and untested optional adapters.
+
+## Measured development evidence
+| Evidence | Result | Limitation |
+|---|---|---|
+| Source inventory | 90 files; 4,239,252 original bytes | Verified local subset only |
+| Source integrity negative cases | 7/7 | Missing/changed/extra/duplicate/symlink/traversal |
+| Core tests | 5/5 | Unit and geometry checks |
+| Upstream integrity negative cases | 3/3 | Exact Git blob + SHA-256, mutation/missing rejection |
+| Real 2.0s core preview | 540×960, 15fps, 30 frames; repeat SHA exact, SSIM 1.000 | Not a full native reel |
+| Preview iteration | 25.3s rejected framing/full-res canvas → 7.5s/7.0s | Observed, not controlled A/B; shared-vendor repeat under concurrent load 14.4s, same output |
+| Performance fixtures | 6/6 | Synthetic fixture, not Chromium |
+| RGB raw vs PNG intermediate | 0.184s vs 0.406s; 2.20×; encoded and decoded output identical | 108×192, 30 frames, one thread; do not extrapolate |
+| Content cache | 0.348s hit vs 1.644s miss; 4.72× fixture | Cache validates mechanical bytes, not creative approval |
+
+## Repeat local checks
+    python3 integration/check_toolkit.py
+
+Optional real rendering: use the existing vetted full renderer from the toolkit root; see core/README.md. No automatic installation.
+
+Next: a controlled A/B at 1080×1920, 30fps, 60 frames on three scenes (metal mechanism, realistic product/material, and app real-UI action). Compare the same source, camera contract, audio/encoder settings, exact frames and visual quality, measured cold/warm wall time and memory. Test actual isolated upstream adapters only after a pinned source/dependency audit. Full-reel ≤90s remains a target, not a result. Do not automatically publish or change existing applications.
+
+Root repeats confirmed exact byte equality. Observed raw/PNG ratio 1.87–2.20×; cache miss/hit 1.82–4.72×, under varying load. See [all fixture runs](integration/REPEAT-MEASUREMENTS.json). These are not full-browser speed claims.
+
+## Isolated source and promotion policy
+Copied source is separated from active code. `upstream-audit/code/` is quarantine: its licenses and identities are recorded, but it must not be auto-loaded, installed, or used by the production entry point. `upstream-audit/runtime-proof/` contains a deliberately limited, explicitly invoked Anime.js timing experiment (15,046 seeks, no replay-order drift). A timing-only pass is not visual or production approval. See its README for the separate source integrity, execution review, functional and promotion gates. Sculta and HyperFrames remain source-only candidates. Only independently reviewed, tested adapters can graduate into the core. Do not weaken any safety enforcement or execute unreviewed commands from upstream documents.
+
+## Native materials experiment
+[Realism lab](core/realism-lab/README.md): actual 60-frame A/B at 1080×1920 and 30fps. Baseline 39.2s, enhanced 43.6s renderer time. More convincing reflections and material separation, but chunky gear geometry still stylized; **HOLD for production quality**. No change to stable core. The test videos are development evidence only, not reels for publication.

@@ -1,0 +1,34 @@
+<!doctype html>
+<html data-width="1080" data-height="1920" data-fps="30" data-duration="2">
+<head><meta charset="utf-8"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#152335}canvas{width:100%;height:100%;display:block}</style></head>
+<body><canvas></canvas>
+<script type="module">
+import {T,studio,material,mesh,roundedBox,ring,gear,applyCamera,instanced} from './core/src/studio.mjs';
+import {progress,mix,easeOutCubic,smoother} from './core/src/timing.mjs';
+const st=studio(document.querySelector('canvas'));
+const {scene,camera}=st;
+const main=new T.Group();scene.add(main);
+const frame=mesh(main,roundedBox(2.75,2.65,.21,.095),material('black'),[0,0,-.22]);
+const plate=mesh(main,roundedBox(2.55,2.45,.1,.04),material('steel'),[0,0,-.035]);
+const gearA=mesh(main,gear({radius:.86,root:.72,bore:.26,thickness:.17,teeth:24}),material('brass'),[-.48,.35,.25]);
+const gearB=mesh(main,gear({radius:.65,root:.55,bore:.20,thickness:.15,teeth:18}),material('steel'),[.58,-.48,.25]);
+const aPin=mesh(main,new T.CylinderGeometry(.19,.19,.6,48),material('rubber'),[-.48,.35,.27]);aPin.rotation.x=Math.PI/2;
+const bPin=mesh(main,new T.CylinderGeometry(.14,.14,.6,48),material('rubber'),[.58,-.48,.27]);bPin.rotation.x=Math.PI/2;
+const aRing=mesh(main,ring(.32,.22,.09),material('steel'),[-.48,.35,.43]);aRing.rotation.x=Math.PI/2;
+const bolts=[[-1.07,-1.03],[-1.07,1.03],[1.07,-1.03],[1.07,1.03]].map(([x,y])=>({position:[x,y,.09],rotation:[Math.PI/2,0,0]}));
+instanced(main,new T.CylinderGeometry(.065,.065,.13,16),material('brass'),bolts);
+const cover=mesh(main,roundedBox(2.54,2.42,.22,.09),material('teal'),[0,0,.91]);
+const grip=mesh(cover,roundedBox(1.1,.22,.17,.07),material('black'),[0,.05,.14]);
+const floor=mesh(scene,new T.CircleGeometry(5,64),material('black',{color:0x243d50,roughness:.53}),[0,-1.48,0]);floor.rotation.x=-Math.PI/2;
+const keys={position:[{at:0,value:[.35,.35,5.6]},{at:.6,value:[1,.45,5.25],ease:smoother},{at:2,value:[.75,.65,5.1],ease:smoother}],target:[{at:0,value:[0,0,0]},{at:2,value:[0,0,0]}],fov:[{at:0,value:55},{at:2,value:56}]};
+function render(t){
+ const q=progress(t,0,.56,easeOutCubic),p=progress(t,0,2,smoother);
+ cover.position.set(0,3.1*q,.91+.4*q);cover.rotation.x=-.19*q;cover.visible=t<.7;
+ main.rotation.set(.08,-.09+.23*p,0);
+ gearA.rotation.z=t*2.4;gearB.rotation.z=-t*3.2+.09;
+ applyCamera(camera,t,keys);st.render();
+}
+window.__renderFrame=(i,fps=30)=>render(i/fps);
+if(window.gm?.onFrame)window.gm.onFrame(render);else render(0);
+window.SCENE_READY=true;
+</script></body></html>

@@ -1,0 +1,672 @@
+{
+  "status": "PASS",
+  "scope": "plain-object absolute-time seek only; no visual rendering or audio",
+  "commit": "271ec6787976305647d63cb4d406a8b3ca4fe447",
+  "sourceFilesVerified": 34,
+  "node": "v24.24.0",
+  "defaultLoop": false,
+  "callbackCalls": 0,
+  "wallMs": 138.565216,
+  "totalSeekSamples": 15046,
+  "loopCases": [
+    {
+      "alternate": false,
+      "totalDurationMs": 3000,
+      "iterations": 3,
+      "samples": 602,
+      "maxError": 0,
+      "maxReplay": 0
+    },
+    {
+      "alternate": true,
+      "totalDurationMs": 3000,
+      "iterations": 3,
+      "samples": 602,
+      "maxError": 1.1102230246251565e-16,
+      "maxReplay": 0
+    }
+  ],
+  "maxValueError": 2.777809982035251e-9,
+  "maxReplayOrderError": 0,
+  "cases": [
+    {
+      "lengthSeconds": 2,
+      "fps": 24,
+      "frameCountInclusive": 49,
+      "samples": 162,
+      "maxAbsoluteValueError": 2.7777957711805357e-9,
+      "maxReplayOrderError": 0,
+      "elapsedMs": 5.197281000000004,
+      "anchors": [
+        {
+          "frame": 0,
+          "time": 0,
+          "values": [
+            0,
+            0
+          ],
+          "reference": [
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 4,
+          "time": 0.16666666666666666,
+          "values": [
+            0,
+            1.6666666675000004
+          ],
+          "reference": [
+            0,
+            1.6666666666666663
+          ]
+        },
+        {
+          "frame": 24,
+          "time": 1,
+          "values": [
+            50,
+            20
+          ],
+          "reference": [
+            49.999999999999986,
+            20
+          ]
+        },
+        {
+          "frame": 43,
+          "time": 1.7916666666666667,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        },
+        {
+          "frame": 48,
+          "time": 2,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "lengthSeconds": 2,
+      "fps": 30,
+      "frameCountInclusive": 61,
+      "samples": 198,
+      "maxAbsoluteValueError": 2.777809982035251e-9,
+      "maxReplayOrderError": 0,
+      "elapsedMs": 1.5955089999999927,
+      "anchors": [
+        {
+          "frame": 0,
+          "time": 0,
+          "values": [
+            0,
+            0
+          ],
+          "reference": [
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 6,
+          "time": 0.2,
+          "values": [
+            0,
+            2.5
+          ],
+          "reference": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "frame": 30,
+          "time": 1,
+          "values": [
+            50,
+            20
+          ],
+          "reference": [
+            49.999999999999986,
+            20
+          ]
+        },
+        {
+          "frame": 54,
+          "time": 1.8,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        },
+        {
+          "frame": 60,
+          "time": 2,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "lengthSeconds": 2,
+      "fps": 60,
+      "frameCountInclusive": 121,
+      "samples": 378,
+      "maxAbsoluteValueError": 2.777809982035251e-9,
+      "maxReplayOrderError": 0,
+      "elapsedMs": 4.413665000000009,
+      "anchors": [
+        {
+          "frame": 0,
+          "time": 0,
+          "values": [
+            0,
+            0
+          ],
+          "reference": [
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 12,
+          "time": 0.2,
+          "values": [
+            0,
+            2.5
+          ],
+          "reference": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "frame": 60,
+          "time": 1,
+          "values": [
+            50,
+            20
+          ],
+          "reference": [
+            49.999999999999986,
+            20
+          ]
+        },
+        {
+          "frame": 108,
+          "time": 1.8,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        },
+        {
+          "frame": 120,
+          "time": 2,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "lengthSeconds": 8,
+      "fps": 24,
+      "frameCountInclusive": 193,
+      "samples": 594,
+      "maxAbsoluteValueError": 6.944702590772067e-10,
+      "maxReplayOrderError": 0,
+      "elapsedMs": 4.932382999999987,
+      "anchors": [
+        {
+          "frame": 0,
+          "time": 0,
+          "values": [
+            0,
+            0
+          ],
+          "reference": [
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 19,
+          "time": 0.7916666666666666,
+          "values": [
+            0,
+            2.447916666875
+          ],
+          "reference": [
+            0,
+            2.447916666666666
+          ]
+        },
+        {
+          "frame": 96,
+          "time": 4,
+          "values": [
+            50,
+            20
+          ],
+          "reference": [
+            49.999999999999986,
+            20
+          ]
+        },
+        {
+          "frame": 172,
+          "time": 7.166666666666667,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        },
+        {
+          "frame": 192,
+          "time": 8,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "lengthSeconds": 8,
+      "fps": 30,
+      "frameCountInclusive": 241,
+      "samples": 738,
+      "maxAbsoluteValueError": 6.944702590772067e-10,
+      "maxReplayOrderError": 0,
+      "elapsedMs": 3.6868730000000483,
+      "anchors": [
+        {
+          "frame": 0,
+          "time": 0,
+          "values": [
+            0,
+            0
+          ],
+          "reference": [
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 24,
+          "time": 0.8,
+          "values": [
+            0,
+            2.5
+          ],
+          "reference": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "frame": 120,
+          "time": 4,
+          "values": [
+            50,
+            20
+          ],
+          "reference": [
+            49.999999999999986,
+            20
+          ]
+        },
+        {
+          "frame": 216,
+          "time": 7.2,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 8,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "lengthSeconds": 8,
+      "fps": 60,
+      "frameCountInclusive": 481,
+      "samples": 1458,
+      "maxAbsoluteValueError": 6.944844699319219e-10,
+      "maxReplayOrderError": 0,
+      "elapsedMs": 5.785256000000004,
+      "anchors": [
+        {
+          "frame": 0,
+          "time": 0,
+          "values": [
+            0,
+            0
+          ],
+          "reference": [
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 48,
+          "time": 0.8,
+          "values": [
+            0,
+            2.5
+          ],
+          "reference": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 4,
+          "values": [
+            50,
+            20
+          ],
+          "reference": [
+            49.999999999999986,
+            20
+          ]
+        },
+        {
+          "frame": 432,
+          "time": 7.2,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        },
+        {
+          "frame": 480,
+          "time": 8,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "lengthSeconds": 30,
+      "fps": 24,
+      "frameCountInclusive": 721,
+      "samples": 2178,
+      "maxAbsoluteValueError": 1.8520296407587011e-10,
+      "maxReplayOrderError": 0,
+      "elapsedMs": 7.822488000000021,
+      "anchors": [
+        {
+          "frame": 0,
+          "time": 0,
+          "values": [
+            0,
+            0
+          ],
+          "reference": [
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 72,
+          "time": 3,
+          "values": [
+            0,
+            2.5
+          ],
+          "reference": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "frame": 360,
+          "time": 15,
+          "values": [
+            50,
+            20
+          ],
+          "reference": [
+            50,
+            20
+          ]
+        },
+        {
+          "frame": 648,
+          "time": 27,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        },
+        {
+          "frame": 720,
+          "time": 30,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "lengthSeconds": 30,
+      "fps": 30,
+      "frameCountInclusive": 901,
+      "samples": 2718,
+      "maxAbsoluteValueError": 1.8520296407587011e-10,
+      "maxReplayOrderError": 0,
+      "elapsedMs": 16.018906000000015,
+      "anchors": [
+        {
+          "frame": 0,
+          "time": 0,
+          "values": [
+            0,
+            0
+          ],
+          "reference": [
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 3,
+          "values": [
+            0,
+            2.5
+          ],
+          "reference": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "frame": 450,
+          "time": 15,
+          "values": [
+            50,
+            20
+          ],
+          "reference": [
+            50,
+            20
+          ]
+        },
+        {
+          "frame": 810,
+          "time": 27,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        },
+        {
+          "frame": 900,
+          "time": 30,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "lengthSeconds": 30,
+      "fps": 60,
+      "frameCountInclusive": 1801,
+      "samples": 5418,
+      "maxAbsoluteValueError": 1.8520296407587011e-10,
+      "maxReplayOrderError": 0,
+      "elapsedMs": 5.049038999999993,
+      "anchors": [
+        {
+          "frame": 0,
+          "time": 0,
+          "values": [
+            0,
+            0
+          ],
+          "reference": [
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 180,
+          "time": 3,
+          "values": [
+            0,
+            2.5
+          ],
+          "reference": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "frame": 900,
+          "time": 15,
+          "values": [
+            50,
+            20
+          ],
+          "reference": [
+            50,
+            20
+          ]
+        },
+        {
+          "frame": 1620,
+          "time": 27,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        },
+        {
+          "frame": 1800,
+          "time": 30,
+          "values": [
+            100,
+            20
+          ],
+          "reference": [
+            100,
+            20
+          ]
+        }
+      ]
+    }
+  ]
+}

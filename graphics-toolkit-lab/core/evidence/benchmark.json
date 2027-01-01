@@ -1,0 +1,57 @@
+{
+  "status": "PASS_DEVELOPMENT_PREVIEW_ONLY",
+  "runtime": {
+    "Node": "24.24.0",
+    "Chromium": "141.0.7390.0",
+    "FFmpeg": "7.1.6-0+deb13u1",
+    "Three.js": "0.184.0",
+    "Givemotion": "0.1.9",
+    "GPU_device_present": false,
+    "workers": 1
+  },
+  "baseline": {
+    "label": "pre-fix camera and full-resolution canvas",
+    "duration_s": 25.3,
+    "frames": 30,
+    "sha256": "9f9ca8cd6cdcf1befe75f6968f30473bfca1046f96903094768f8b3139eee870",
+    "quality": "cropped sides; discarded"
+  },
+  "optimized": {
+    "label": "device-scale-aware WebGL plus camera framing and material correction",
+    "run_B_s": 7.5,
+    "run_C_s": 7.0,
+    "fps": 15,
+    "width": 540,
+    "height": 960,
+    "video_duration_s": 2,
+    "frames": 30,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "video_bytes": 326441,
+    "mp4_sha256": "1fb043aba8ebfafb0b26de99b010510438e5de4ed92f92ef39d283b4d5538e45",
+    "framemd5_stream_sha256": "5e53d68f710c3f3679158819f7f28919353862414f380021a883d64274d7edb1",
+    "repeat_ssim": 1.0,
+    "repeat_mp4_byte_identical": true,
+    "unit_tests_passed": 5
+  },
+  "speedup_observed_approx": 3.37,
+  "limits": [
+    "Not an isolated A/B; framing, material and device scale changed together and shared CPU load may vary.",
+    "Preview only, no narration or captions, no publish approval, no 20-tool claim.",
+    "Full 1080x1920/30fps runtime not measured; 90s full reel target remains unproven.",
+    "Gear is a stylized illustration, not physically validated tooth geometry.",
+    "Manual review shows complete gears with clear material difference, but final product realism and dynamic shadows require further work."
+  ],
+  "shared_vendor": {
+    "status": "PASS_BYTE_IDENTICAL_ROOT_ENTRYPOINT",
+    "source": "../vendor/sources/three/build/three.module.js",
+    "node_tests_passed": 5,
+    "render_seconds": 14.4,
+    "render_frames": 30,
+    "static_frames_reused": 0,
+    "nested_root_attempt": "REJECTED_HTTP_404_STATIC_VIDEO",
+    "sha256": "1fb043aba8ebfafb0b26de99b010510438e5de4ed92f92ef39d283b4d5538e45",
+    "file_bytes": 326441,
+    "note": "Measured time varies with concurrent CPU workload; no controlled performance comparison."
+  }
+}

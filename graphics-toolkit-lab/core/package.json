@@ -1,0 +1,1 @@
+{"name":"dot-studio-graphics-core","version":"0.1.0","type":"module","private":true,"scripts":{"test":"node --test tests/timing.test.mjs"}}

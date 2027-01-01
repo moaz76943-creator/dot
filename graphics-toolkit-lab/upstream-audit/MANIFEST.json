@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2027-01-01T21:22:23.939446+00:00",
+  "purpose": "Source audit and inert reference contracts, not installation, copied runtime, production approval or speed evidence",
+  "source_license_scope": "Pinned top-level license; per-package/transitive/assets audit required before installation or use",
+  "repos": [
+    {
+      "tool": "sculta",
+      "upstream": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "tree": "28f985ccd7a2650229dda58f763960cb967acc5a",
+      "commit_date": "2026-12-29T16:54:19+09:00",
+      "tree_entries": 574,
+      "shallow": true,
+      "fetch_method": "git fetch --depth=1 --filter=blob:none --no-tags; no checkout or install; selected blobs only",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "license_sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675",
+      "package_metadata": {
+        "name": "sculta-3d",
+        "version": "0.6.0",
+        "license": "MIT",
+        "engines": {
+          "node": ">=18.0.0"
+        }
+      },
+      "references": [
+        {
+          "file": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675",
+          "git_blob": "6a5203323e33345d1c7d15c0b32496929019c52d",
+          "bytes": 1093,
+          "url": "https://github.com/wrong-nebula/sculta/blob/36d0cfe89252ebdfd3bd8918f3783af2e897d275/LICENSE",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        },
+        {
+          "file": "docs/reference/apis.md",
+          "sha256": "6d38abaa15aaa4633d623ef1a2716c086d81bd263ad89d17713f34a2db295daf",
+          "git_blob": "31cacfffa2dd15fe9a14eb0afbb4c9088b4a40d8",
+          "bytes": 12754,
+          "url": "https://github.com/wrong-nebula/sculta/blob/36d0cfe89252ebdfd3bd8918f3783af2e897d275/docs/reference/apis.md",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        },
+        {
+          "file": "docs/reference/language-and-formats.md",
+          "sha256": "ba81192b95f9155ae2f8ad1d74c95403fc7a0f31dc9670bada1b92893e18bc21",
+          "git_blob": "54c01f2b703ecc88a7e01ad8c6c0ce5e48b68710",
+          "bytes": 32237,
+          "url": "https://github.com/wrong-nebula/sculta/blob/36d0cfe89252ebdfd3bd8918f3783af2e897d275/docs/reference/language-and-formats.md",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        }
+      ],
+      "reference_bytes": 46084,
+      "runtime_installed": false,
+      "render_tested": false
+    },
+    {
+      "tool": "hyperframes",
+      "upstream": "https://github.com/heygen-com/hyperframes",
+      "commit": "bf3e8ec4600997248d1cf3585d307203784efc0b",
+      "tree": "74f9fd9f560c8199a2f54d514e91572ff38a91dd",
+      "commit_date": "2027-01-01T20:50:26Z",
+      "tree_entries": 12360,
+      "shallow": true,
+      "fetch_method": "git fetch --depth=1 --filter=blob:none --no-tags; no checkout or install; selected blobs only",
+      "license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "license_sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+      "package_metadata": {
+        "name": "hyperframes-monorepo",
+        "version": null,
+        "license": null,
+        "engines": {
+          "bun": "1.4.4"
+        }
+      },
+      "references": [
+        {
+          "file": "LICENSE",
+          "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+          "git_blob": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "bytes": 10763,
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/LICENSE",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        },
+        {
+          "file": "docs/reference/html-schema.mdx",
+          "sha256": "37b7ffa6cad248efd203d3e99d037b659dc386873572160793ab454894c436fe",
+          "git_blob": "8b8b8e2bf3007f34b301a3cd2c1109022ed4ca7c",
+          "bytes": 12814,
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/docs/reference/html-schema.mdx",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        },
+        {
+          "file": "docs/schema/hyperframes.json",
+          "sha256": "33c5b238f55d2792f572b0e316911bdc59dc7e5fa92e83731d8886fe4bac14ea",
+          "git_blob": "d161be0df15165e331837720b352fa1b3f333865",
+          "bytes": 3849,
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/docs/schema/hyperframes.json",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        },
+        {
+          "file": "docs/sdk/reference/composition.mdx",
+          "sha256": "8e19856ade0edb268c49fbeb9d931333bc6ccc7a6b46df8e13a95b029c440ec6",
+          "git_blob": "532be68ffd25c66ac9428b4b9a82ac3389838892",
+          "bytes": 25404,
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/docs/sdk/reference/composition.mdx",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        }
+      ],
+      "reference_bytes": 52830,
+      "runtime_installed": false,
+      "render_tested": false
+    },
+    {
+      "tool": "anime",
+      "upstream": "https://github.com/juliangarnier/anime",
+      "commit": "271ec6787976305647d63cb4d406a8b3ca4fe447",
+      "tree": "7d8cefce86987165277fa6cec66a0b5d36760f09",
+      "commit_date": "2026-12-16T09:51:44+01:00",
+      "tree_entries": 546,
+      "shallow": true,
+      "fetch_method": "git fetch --depth=1 --filter=blob:none --no-tags; no checkout or install; selected blobs only",
+      "license": "MIT",
+      "license_path": "LICENSE.md",
+      "license_sha256": "3f3e835a9952cfc2a6ca836fb95b3257c981f24fa3ef51249055acb09931897b",
+      "package_metadata": {
+        "name": "animejs",
+        "version": "5.1.0",
+        "license": "MIT",
+        "engines": null
+      },
+      "references": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "3f3e835a9952cfc2a6ca836fb95b3257c981f24fa3ef51249055acb09931897b",
+          "git_blob": "f999fa58ebdda6d8d0f3ae581ebdfe821f09603a",
+          "bytes": 1075,
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/LICENSE.md",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        },
+        {
+          "file": "dist/modules/easings/spring/index.d.ts",
+          "sha256": "db66b5d279ab82694f8f3694a06c4612d634e064461674c68f5c4b3fc5ee7b73",
+          "git_blob": "121c3bd0bdff33b7eb3e39a2da46d3cd9a4f15b6",
+          "bytes": 2295,
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/dist/modules/easings/spring/index.d.ts",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        },
+        {
+          "file": "dist/modules/engine/engine.d.ts",
+          "sha256": "c8ac19cc9c8f5b762b20cdd4bb05077fd9dec8721ea69600abd010269660939a",
+          "git_blob": "cbe86c5b2c393c6e7261881c036e9b9813cc2b56",
+          "bytes": 903,
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/dist/modules/engine/engine.d.ts",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        },
+        {
+          "file": "dist/modules/timeline/timeline.d.ts",
+          "sha256": "385770c2227b86e8e334836cda26562206aacda3b1024f8161fe35c1911901cb",
+          "git_blob": "1e1892540bd1f2ec0f245c7449b193f88c7d9af0",
+          "bytes": 5266,
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/dist/modules/timeline/timeline.d.ts",
+          "status": "VERIFIED_EXACT_PINNED_BLOB"
+        }
+      ],
+      "reference_bytes": 9539,
+      "runtime_installed": false,
+      "render_tested": false
+    }
+  ]
+}

@@ -1,0 +1,911 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2027-01-01T21:25:15.995662+00:00",
+  "execution": "none; exact git blobs read and copied, no package scripts, checkout, installation or render",
+  "tools": [
+    {
+      "name": "anime",
+      "commit": "271ec6787976305647d63cb4d406a8b3ca4fe447",
+      "repository": "https://github.com/juliangarnier/anime",
+      "license": "MIT",
+      "license_file": "LICENSE.md",
+      "source_files": 33,
+      "bytes": 235715,
+      "files": [
+        {
+          "path": "LICENSE.md",
+          "bytes": 1075,
+          "git_blob": "f999fa58ebdda6d8d0f3ae581ebdfe821f09603a",
+          "sha256": "3f3e835a9952cfc2a6ca836fb95b3257c981f24fa3ef51249055acb09931897b",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/LICENSE.md"
+        },
+        {
+          "path": "src/adapters/registry.js",
+          "bytes": 4897,
+          "git_blob": "402d3743db4eb800485f6804e194c21bc92e4750",
+          "sha256": "c79ffa6bd9c5bbb9233e7c6139f62d7e12cd5260f06cbc584c48b66f67b148bb",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/adapters/registry.js"
+        },
+        {
+          "path": "src/animation/additive.js",
+          "bytes": 5022,
+          "git_blob": "037b3632f71d80bfd5c1ca3098833101be40ff82",
+          "sha256": "2651fb580e6bb77835de64af69eb10e24217035b1b6dcbf12c87abe8030ffb77",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/animation/additive.js"
+        },
+        {
+          "path": "src/animation/animation.js",
+          "bytes": 37317,
+          "git_blob": "524dbef28509f5d1f133c9b2a92574da0738f8a4",
+          "sha256": "5a1682c8158d7ca9b6abef44efccfa4a9abb857278539eb4104a0caa7d906224",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/animation/animation.js"
+        },
+        {
+          "path": "src/animation/composition.js",
+          "bytes": 9214,
+          "git_blob": "efb5182f69d197cb87711cf1bc5ca2c6def88f57",
+          "sha256": "39ae36b6a9188a6acd859f59d098b39864b6c95e29e62d1f322e443b8edbd57c",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/animation/composition.js"
+        },
+        {
+          "path": "src/core/clock.js",
+          "bytes": 3260,
+          "git_blob": "3d09ba6165a20be760be11f63fe6bd0fb14379bf",
+          "sha256": "bb7fe23117f69d470f2b5306246a8c4f9c91c1e1b4706b5ba4df84f25ddcbdab",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/clock.js"
+        },
+        {
+          "path": "src/core/colors.js",
+          "bytes": 6090,
+          "git_blob": "69e22ba2e2e32e5e6cfc38183995437c2861a5a2",
+          "sha256": "d5a4b05959dfdf6861b483390016087b06fcccde8bf2693749207dfcb888ec34",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/colors.js"
+        },
+        {
+          "path": "src/core/consts.js",
+          "bytes": 4147,
+          "git_blob": "34bbc2d82de4c422c298815840cf435d1851d5a7",
+          "sha256": "55c834eb68743186671fae5ec5d4203ff1fe6b8f6bd9a56e9f08777f07225607",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/consts.js"
+        },
+        {
+          "path": "src/core/globals.js",
+          "bytes": 2795,
+          "git_blob": "6ae8e072b1eaeaf459a3c483043046751cf20052",
+          "sha256": "6b4e9ea0bab95ef84a4b1d165549e9af6544d264fd7d0c368a49042c9ff8b031",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/globals.js"
+        },
+        {
+          "path": "src/core/helpers.js",
+          "bytes": 11199,
+          "git_blob": "ffe9b85748dc68766208045e4156681ed4dfaca4",
+          "sha256": "39578f840816fe7d2fc803425eb486778ec90627c04a9b2b154fa758cc335cf6",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/helpers.js"
+        },
+        {
+          "path": "src/core/render.js",
+          "bytes": 24170,
+          "git_blob": "0e4e4fb01902018b99354cc981584d9aba55a133",
+          "sha256": "496bc179a622ef4b70a952089d8d47c9f67249c5cfa98740b360c8f83170d1eb",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/render.js"
+        },
+        {
+          "path": "src/core/styles.js",
+          "bytes": 5620,
+          "git_blob": "82e9ab3ce66f18df55fa691e3a97a746a980a3e0",
+          "sha256": "6d7d7833186f5372552496fa9273ec3d94fa25c744922fa7940a448e2f306406",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/styles.js"
+        },
+        {
+          "path": "src/core/targets.js",
+          "bytes": 4691,
+          "git_blob": "62f3ecb23e04885c9898533a816d971c88559165",
+          "sha256": "7d47b391c36cd09c4761f396120557007cb2059b0f07cae1488e389404e0b08a",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/targets.js"
+        },
+        {
+          "path": "src/core/transforms.js",
+          "bytes": 5330,
+          "git_blob": "ea14818228d6bd948cb4325a88744eead18bf35b",
+          "sha256": "4bf44a417a672b858792d09d601e90135b5603042c2edcd724f291d461fe3121",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/transforms.js"
+        },
+        {
+          "path": "src/core/units.js",
+          "bytes": 2066,
+          "git_blob": "30efdccbedcdffa5eb4cb8a0ec60ebbc5f99d46f",
+          "sha256": "cc19fc4c1b4cd93375292c10aa2fe9f4ec3771f6895a7debeecdc78b8ded39a6",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/units.js"
+        },
+        {
+          "path": "src/core/values.js",
+          "bytes": 10519,
+          "git_blob": "e8c2ca3d00cd8b314e50eade73f82c6365732c17",
+          "sha256": "19a5623474fdf0906beb9d135b3ccc54324dd75e152c541f3860b241f06b9dd9",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/core/values.js"
+        },
+        {
+          "path": "src/easings/cubic-bezier/index.js",
+          "bytes": 1696,
+          "git_blob": "e97e81bf76f8341c3c8a9efae62740b7eb0a3290",
+          "sha256": "32502df12fce043820cacb43fb223043d8fbf4f11812c76cc2c29d534a114360",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/cubic-bezier/index.js"
+        },
+        {
+          "path": "src/easings/eases/index.js",
+          "bytes": 54,
+          "git_blob": "1cee8074319e63de8a6e98bd2dd10fd072c9459a",
+          "sha256": "1120859d6facfbb326a870a424547e536188a8d6bdad19624d3ef17b5a03f1a8",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/eases/index.js"
+        },
+        {
+          "path": "src/easings/eases/parser.js",
+          "bytes": 6938,
+          "git_blob": "e9655e7401850e0d8915b735535c69bd6b41e1a2",
+          "sha256": "e49ce8391cb10030643e397128d4df3d103aff3f3298e17c0bc6ba8f11656a93",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/eases/parser.js"
+        },
+        {
+          "path": "src/easings/index.js",
+          "bytes": 217,
+          "git_blob": "f66c14a69651a39c3b6ab191d83b137d077ca326",
+          "sha256": "2292ab842d46e0f92ba03e732dbd4d76696b036ee9fbbc668277bc5a6d46030d",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/index.js"
+        },
+        {
+          "path": "src/easings/irregular/index.js",
+          "bytes": 1483,
+          "git_blob": "e493c649cb930dfb21c41f1659715e54e59c1138",
+          "sha256": "3180099cd813b9710af29882078f0981ead1ca8e0efd650679d6dd625525a9b6",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/irregular/index.js"
+        },
+        {
+          "path": "src/easings/linear/factory.js",
+          "bytes": 1431,
+          "git_blob": "b283f8714c5df0255d9e53f7b202d96ac06ad0ec",
+          "sha256": "cdf0146baa62d10c2f2dfd65560add3054ab27e703b6abe50bd25c46507faf15",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/linear/factory.js"
+        },
+        {
+          "path": "src/easings/linear/index.js",
+          "bytes": 692,
+          "git_blob": "338229803cbd95a22454a9b41967b876d94245b3",
+          "sha256": "63148a0f9bab3e1c0e2e649d927693340832e9c05b85d7f4e93a1f7e6283c6cc",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/linear/index.js"
+        },
+        {
+          "path": "src/easings/none.js",
+          "bytes": 129,
+          "git_blob": "42847733d19ac2e4614d7ce532f7845c30fb0894",
+          "sha256": "df6416c572ab261f434d088754474f31e84b8ed84614b624bc1edb233fa61aa2",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/none.js"
+        },
+        {
+          "path": "src/easings/spring/index.js",
+          "bytes": 10424,
+          "git_blob": "919562d4f1355bd262e474e53f1e54b393731cf2",
+          "sha256": "130ffe4e69a3a560fb343a88fe055c12f8143f05130215430a135562ef9c659a",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/spring/index.js"
+        },
+        {
+          "path": "src/easings/steps/index.js",
+          "bytes": 763,
+          "git_blob": "b96cb43c11f0776922192f1ddb4084088e72c0c6",
+          "sha256": "205444785e330b62277ca4a84126bb28e35f1ec25f9a1be9a56d98d5fdfaa6b0",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/easings/steps/index.js"
+        },
+        {
+          "path": "src/engine/engine.js",
+          "bytes": 6356,
+          "git_blob": "50689bc313595b7943d2b32c881a81b53d1007fb",
+          "sha256": "a0fb8e8ab8340d57f7c2b5c51c9a8f0bc136d8096657d855ce3bdb80e12d2232",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/engine/engine.js"
+        },
+        {
+          "path": "src/engine/index.js",
+          "bytes": 28,
+          "git_blob": "0a522f4944a8bac2bab76050ea5527e2616702e3",
+          "sha256": "5d3928530ef42becda88fb3a8375ce08c92bf3357e876173c7a67268eaafef29",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/engine/index.js"
+        },
+        {
+          "path": "src/timeline/composition.js",
+          "bytes": 11246,
+          "git_blob": "d8bc96f948922961a65d50f03ed82c2edc948956",
+          "sha256": "bca8b283951fb6de0eaab20643e199c80871aa6f98f00a6e4481d2c125f3f549",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/timeline/composition.js"
+        },
+        {
+          "path": "src/timeline/index.js",
+          "bytes": 30,
+          "git_blob": "efa6efccb3173d04d644b0b270bd472e2f277cc4",
+          "sha256": "dcf638d770f93992ddad8490de3979288fc0f7557569507f6758d3c1dcd6560d",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/timeline/index.js"
+        },
+        {
+          "path": "src/timeline/position.js",
+          "bytes": 2788,
+          "git_blob": "91733ee941edb59d5551281491ecc352e4ca1f35",
+          "sha256": "53e4e1041596d841092199633a058438979e9dc801fd35ae70bd2132838c52c9",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/timeline/position.js"
+        },
+        {
+          "path": "src/timeline/timeline.js",
+          "bytes": 27859,
+          "git_blob": "389e28f14d91c1acbdb855aeaedf80e54bb2d116",
+          "sha256": "dcef23cb24f3cbb68ebfd1cee3ade60b14699e0a91fc796d8195846611b7811a",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/timeline/timeline.js"
+        },
+        {
+          "path": "src/timer/timer.js",
+          "bytes": 19548,
+          "git_blob": "d62e57d2394c05af7c8970e84877b9e6afc369dd",
+          "sha256": "8a320201dfd7c03ca46f9ea05c58fc0a9d4743ae28824210aabd415b510f757b",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/timer/timer.js"
+        },
+        {
+          "path": "src/utils/random.js",
+          "bytes": 6621,
+          "git_blob": "56cc10e8b6999ff5eba1082a397b4495995cf691",
+          "sha256": "356c74d246c6e0cd57d993df6688e813ee17523f589705a05e2cb8bcd2fecb77",
+          "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/utils/random.js"
+        }
+      ],
+      "status": "STATIC_RUNTIME_IMPORT_CLOSURE",
+      "entrypoints": [
+        "src/timeline/index.js",
+        "src/engine/index.js",
+        "src/easings/index.js"
+      ],
+      "static_import_edges": [
+        [
+          "src/animation/additive.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/animation/additive.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/animation/additive.js",
+          "src/core/render.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/adapters/registry.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/animation/composition.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/core/styles.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/core/targets.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/core/units.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/core/values.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/easings/eases/parser.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/easings/none.js"
+        ],
+        [
+          "src/animation/animation.js",
+          "src/timer/timer.js"
+        ],
+        [
+          "src/animation/composition.js",
+          "src/animation/additive.js"
+        ],
+        [
+          "src/animation/composition.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/animation/composition.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/animation/composition.js",
+          "src/core/styles.js"
+        ],
+        [
+          "src/animation/composition.js",
+          "src/core/targets.js"
+        ],
+        [
+          "src/animation/composition.js",
+          "src/engine/engine.js"
+        ],
+        [
+          "src/core/clock.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/clock.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/core/clock.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/core/colors.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/colors.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/core/globals.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/helpers.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/helpers.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/core/render.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/render.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/core/render.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/core/render.js",
+          "src/core/transforms.js"
+        ],
+        [
+          "src/core/render.js",
+          "src/core/values.js"
+        ],
+        [
+          "src/core/styles.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/styles.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/core/styles.js",
+          "src/core/transforms.js"
+        ],
+        [
+          "src/core/styles.js",
+          "src/core/values.js"
+        ],
+        [
+          "src/core/targets.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/targets.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/core/targets.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/core/transforms.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/transforms.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/core/units.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/units.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/core/values.js",
+          "src/adapters/registry.js"
+        ],
+        [
+          "src/core/values.js",
+          "src/core/colors.js"
+        ],
+        [
+          "src/core/values.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/core/values.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/core/values.js",
+          "src/core/transforms.js"
+        ],
+        [
+          "src/core/values.js",
+          "src/core/units.js"
+        ],
+        [
+          "src/easings/cubic-bezier/index.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/easings/cubic-bezier/index.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/easings/cubic-bezier/index.js",
+          "src/easings/none.js"
+        ],
+        [
+          "src/easings/eases/index.js",
+          "src/easings/eases/parser.js"
+        ],
+        [
+          "src/easings/eases/parser.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/easings/eases/parser.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/easings/eases/parser.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/easings/eases/parser.js",
+          "src/easings/none.js"
+        ],
+        [
+          "src/easings/index.js",
+          "src/easings/cubic-bezier/index.js"
+        ],
+        [
+          "src/easings/index.js",
+          "src/easings/eases/index.js"
+        ],
+        [
+          "src/easings/index.js",
+          "src/easings/irregular/index.js"
+        ],
+        [
+          "src/easings/index.js",
+          "src/easings/linear/index.js"
+        ],
+        [
+          "src/easings/index.js",
+          "src/easings/spring/index.js"
+        ],
+        [
+          "src/easings/index.js",
+          "src/easings/steps/index.js"
+        ],
+        [
+          "src/easings/irregular/index.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/easings/irregular/index.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/easings/irregular/index.js",
+          "src/easings/linear/factory.js"
+        ],
+        [
+          "src/easings/irregular/index.js",
+          "src/utils/random.js"
+        ],
+        [
+          "src/easings/linear/factory.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/easings/linear/factory.js",
+          "src/easings/none.js"
+        ],
+        [
+          "src/easings/linear/index.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/easings/linear/index.js",
+          "src/easings/linear/factory.js"
+        ],
+        [
+          "src/easings/linear/index.js",
+          "src/easings/none.js"
+        ],
+        [
+          "src/easings/spring/index.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/easings/spring/index.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/easings/spring/index.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/easings/spring/index.js",
+          "src/core/values.js"
+        ],
+        [
+          "src/easings/steps/index.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/easings/steps/index.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/engine/engine.js",
+          "src/animation/additive.js"
+        ],
+        [
+          "src/engine/engine.js",
+          "src/core/clock.js"
+        ],
+        [
+          "src/engine/engine.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/engine/engine.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/engine/engine.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/engine/engine.js",
+          "src/core/render.js"
+        ],
+        [
+          "src/engine/index.js",
+          "src/engine/engine.js"
+        ],
+        [
+          "src/timeline/composition.js",
+          "src/animation/composition.js"
+        ],
+        [
+          "src/timeline/composition.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/timeline/composition.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/timeline/composition.js",
+          "src/core/render.js"
+        ],
+        [
+          "src/timeline/composition.js",
+          "src/core/targets.js"
+        ],
+        [
+          "src/timeline/composition.js",
+          "src/core/values.js"
+        ],
+        [
+          "src/timeline/index.js",
+          "src/timeline/timeline.js"
+        ],
+        [
+          "src/timeline/position.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/timeline/position.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/timeline/position.js",
+          "src/core/values.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/animation/animation.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/animation/composition.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/core/render.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/core/styles.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/core/targets.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/core/values.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/easings/eases/parser.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/engine/engine.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/timeline/composition.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/timeline/position.js"
+        ],
+        [
+          "src/timeline/timeline.js",
+          "src/timer/timer.js"
+        ],
+        [
+          "src/timer/timer.js",
+          "src/animation/composition.js"
+        ],
+        [
+          "src/timer/timer.js",
+          "src/core/clock.js"
+        ],
+        [
+          "src/timer/timer.js",
+          "src/core/consts.js"
+        ],
+        [
+          "src/timer/timer.js",
+          "src/core/globals.js"
+        ],
+        [
+          "src/timer/timer.js",
+          "src/core/helpers.js"
+        ],
+        [
+          "src/timer/timer.js",
+          "src/core/render.js"
+        ],
+        [
+          "src/timer/timer.js",
+          "src/core/values.js"
+        ],
+        [
+          "src/timer/timer.js",
+          "src/engine/engine.js"
+        ],
+        [
+          "src/utils/random.js",
+          "src/core/globals.js"
+        ]
+      ],
+      "unresolved_static_imports": [],
+      "notes": [
+        "Internal runtime source closure, not a package installation. JSDoc imports/types, build/dev dependencies, package entrypoints and optional adapters excluded. Browser-only APIs need runtime capability validation."
+      ]
+    },
+    {
+      "name": "hyperframes",
+      "commit": "bf3e8ec4600997248d1cf3585d307203784efc0b",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "source_files": 9,
+      "bytes": 55749,
+      "files": [
+        {
+          "path": "LICENSE",
+          "bytes": 10763,
+          "git_blob": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/LICENSE"
+        },
+        {
+          "path": "packages/core/src/clipFacts.ts",
+          "bytes": 5316,
+          "git_blob": "10d27432442447a8c00a264f51d30e7becf9392e",
+          "sha256": "7a0a770842e71a1b5d1bf1f4cf0463f39796de328374c44353802b4f5b5d65bd",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/packages/core/src/clipFacts.ts"
+        },
+        {
+          "path": "packages/core/src/fps.ts",
+          "bytes": 2860,
+          "git_blob": "9e130cb258ebe749631aecde9d6a3b61db54067c",
+          "sha256": "0b2b50829be96787bfb4a4f3e10132418dfb89ab9d8bdb42ba8f290f7e743068",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/packages/core/src/fps.ts"
+        },
+        {
+          "path": "packages/core/src/runtime/timelineValues.ts",
+          "bytes": 2334,
+          "git_blob": "132b35226fa58aeaed03929d9eaacbce6bf695aa",
+          "sha256": "c6c18b22cad755db2a8fd69e14928493f4d1c23674b760244d29f28f87949124",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/packages/core/src/runtime/timelineValues.ts"
+        },
+        {
+          "path": "packages/core/src/timelineImport/mediaOffset.ts",
+          "bytes": 1557,
+          "git_blob": "b64faacddf49f698dc703317676c69e4b862ca58",
+          "sha256": "c8d5668e2c1222d77df073a2a90f20ff81b963781718325925af9f6a2b43b5d3",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/packages/core/src/timelineImport/mediaOffset.ts"
+        },
+        {
+          "path": "packages/core/src/timelineImport/schema.ts",
+          "bytes": 11559,
+          "git_blob": "f523b63105acfd0e7be849d8096451c3243eb551",
+          "sha256": "33b36b970a2e87f0e93cc9dcb2867b1d0613b87dcc93ee31c9a29c3e90fb9954",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/packages/core/src/timelineImport/schema.ts"
+        },
+        {
+          "path": "packages/parsers/src/compositionContract.ts",
+          "bytes": 17335,
+          "git_blob": "cd9b41af6fd2a15e91410899486d4ca26aa36773",
+          "sha256": "77d324a2fb5dea2b07e40f475660bbdf920b5a1c0c2f1b42ff7f9595eecad8a9",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/packages/parsers/src/compositionContract.ts"
+        },
+        {
+          "path": "packages/parsers/src/compositionDuration.ts",
+          "bytes": 1727,
+          "git_blob": "1e9e3a86eceeae74d81dd8eb9bd1f97d694eec0d",
+          "sha256": "570352ec92434c2679474a2c04311e5302d2f6e445e1f05f01502d78d3d6615f",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/packages/parsers/src/compositionDuration.ts"
+        },
+        {
+          "path": "packages/parsers/src/timeSpans.ts",
+          "bytes": 1072,
+          "git_blob": "4f2d4df6faee95533f86b1f257f751be920491ff",
+          "sha256": "9b5e7af7d3dd36219bb63cc7f0e90ee2f6ad04efc610506384bf85c1b507f608",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/packages/parsers/src/timeSpans.ts"
+        },
+        {
+          "path": "packages/parsers/src/timelineLanes.ts",
+          "bytes": 1226,
+          "git_blob": "578e6dfd790547813ea17e9e4651bc3e73a313a5",
+          "sha256": "3d60f496cb4eed0f3c09ecc459e1ee26ceeed67f69ab4aa73de10935b612b8ce",
+          "url": "https://github.com/heygen-com/hyperframes/blob/bf3e8ec4600997248d1cf3585d307203784efc0b/packages/parsers/src/timelineLanes.ts"
+        }
+      ],
+      "status": "STATIC_TIMELINE_CONTRACT_CLOSURE",
+      "entrypoints": [
+        "packages/parsers/src/compositionContract.ts",
+        "packages/parsers/src/compositionDuration.ts",
+        "packages/parsers/src/timelineLanes.ts",
+        "packages/core/src/timelineImport/schema.ts",
+        "packages/core/src/timelineImport/mediaOffset.ts",
+        "packages/core/src/runtime/timelineValues.ts"
+      ],
+      "static_import_edges": [
+        [
+          "packages/core/src/clipFacts.ts",
+          "packages/parsers/src/timeSpans.ts"
+        ],
+        [
+          "packages/core/src/timelineImport/schema.ts",
+          "packages/core/src/clipFacts.ts"
+        ],
+        [
+          "packages/core/src/timelineImport/schema.ts",
+          "packages/core/src/fps.ts"
+        ]
+      ],
+      "unresolved_static_imports": [],
+      "notes": [
+        "Pure TS contracts/utilities, not HyperFrames renderer or CLI. TypeScript transpilation and DOM types need an audited local toolchain. No GSAP copied. Included clipFacts.ts, fps.ts and timeSpans.ts; @hyperframes/parsers/time-spans must be mapped to preserved source via an audited local bundler/alias."
+      ]
+    },
+    {
+      "name": "sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "source_files": 2,
+      "bytes": 45159,
+      "files": [
+        {
+          "path": "LICENSE",
+          "bytes": 1093,
+          "git_blob": "6a5203323e33345d1c7d15c0b32496929019c52d",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675",
+          "url": "https://github.com/wrong-nebula/sculta/blob/36d0cfe89252ebdfd3bd8918f3783af2e897d275/LICENSE"
+        },
+        {
+          "path": "crates/sculta-core/src/analytic.rs",
+          "bytes": 37339,
+          "git_blob": "88a7b03e35a418c9b24f1e339bf1e9a234a8def2",
+          "sha256": "dddc8329de4f1059166abe03fa923ca97853210f5a2d60e756ccabf9d1e902c6",
+          "url": "https://github.com/wrong-nebula/sculta/blob/36d0cfe89252ebdfd3bd8918f3783af2e897d275/crates/sculta-core/src/analytic.rs"
+        },
+        {
+          "path": "crates/sculta-core/src/math.rs",
+          "bytes": 6727,
+          "git_blob": "6f8f87bba12cf34f6924d588175fd6b5bf311876",
+          "sha256": "1b0c55b4afeac9051eb4fd4f89c63f5565b72cbc0cec9cbd58d1d4e850ae1a8e",
+          "url": "https://github.com/wrong-nebula/sculta/blob/36d0cfe89252ebdfd3bd8918f3783af2e897d275/crates/sculta-core/src/math.rs"
+        }
+      ],
+      "status": "STATIC_ANALYTIC_GEOMETRY_SUBSET; FULL_CAD_HOLD",
+      "entrypoints": [
+        "crates/sculta-core/src/analytic.rs"
+      ],
+      "static_import_edges": [
+        [
+          "crates/sculta-core/src/analytic.rs",
+          "crates/sculta-core/src/math.rs"
+        ]
+      ],
+      "unresolved_static_imports": [
+        [
+          "analytic.rs",
+          "serde 1.0 derive"
+        ],
+        [
+          "math.rs",
+          "serde 1.0 derive"
+        ]
+      ],
+      "notes": [
+        "Analytic surfaces and math: plane, cone, cylinder, sphere, torus, projection, distance, normals, AABB. Local module dependency closure inspected: analytic imports crate::math; both import std and serde. Future host crate must declare mod math; mod analytic and audited serde. Rust documentation references to omitted mesh/STEP modules remain unresolved doc links. Full CAD/Boolean/GLB HOLD: primitives, mesh, invariants, boolean files alone total 1,089,475 bytes, depend on Bvh4, fasthash, analytic, smallvec, boxes, many core modules. Do not represent this two-module geometry subset as complete solid modeler. No JPEG vendor C copied."
+      ]
+    }
+  ]
+}
