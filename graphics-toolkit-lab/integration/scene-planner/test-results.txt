@@ -1,0 +1,14 @@
+test_app_ui_requires_current_provenance (test_scene_planner.TestPlanner.test_app_ui_requires_current_provenance) ... ok
+test_bounded_fixture (test_scene_planner.TestPlanner.test_bounded_fixture) ... ok
+test_dependency_and_rights (test_scene_planner.TestPlanner.test_dependency_and_rights) ... ok
+test_exact_contract_and_budget (test_scene_planner.TestPlanner.test_exact_contract_and_budget) ... ok
+test_invalid_payload_or_action (test_scene_planner.TestPlanner.test_invalid_payload_or_action) ... ok
+test_provenance_receipt_changes_with_evidence (test_scene_planner.TestPlanner.test_provenance_receipt_changes_with_evidence) ... ok
+test_quality_and_count (test_scene_planner.TestPlanner.test_quality_and_count) ... ok
+test_quarantine_nonblocking (test_scene_planner.TestPlanner.test_quarantine_nonblocking) ... ok
+test_timeline_invalid (test_scene_planner.TestPlanner.test_timeline_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.018s
+
+OK

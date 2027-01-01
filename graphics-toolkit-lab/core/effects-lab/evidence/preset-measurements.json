@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "width": 540,
+  "height": 960,
+  "fps": 30,
+  "capture": "beginframe",
+  "timing": "host monotonic wall clock; init includes browser and PMREM startup, page.seek and capture timings separate",
+  "results": [
+    {
+      "quality": "preview",
+      "initMs": 521.888,
+      "stats": {
+        "quality": "preview",
+        "surfaceVertices": 193,
+        "bodyTriangles": 64,
+        "bubbles": 28
+      },
+      "frames": [
+        {
+          "frame": 5,
+          "sec": 0.16666666666666666,
+          "seekMs": 439.279,
+          "captureMs": 1166.935,
+          "combinedMs": 1606.214,
+          "bytes": 88942
+        },
+        {
+          "frame": 26,
+          "sec": 0.8666666666666667,
+          "seekMs": 8.631,
+          "captureMs": 180.214,
+          "combinedMs": 188.846,
+          "bytes": 91554
+        },
+        {
+          "frame": 51,
+          "sec": 1.7,
+          "seekMs": 6.475,
+          "captureMs": 166.006,
+          "combinedMs": 172.481,
+          "bytes": 86698
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "quality": "balanced",
+      "initMs": 372.543,
+      "stats": {
+        "quality": "balanced",
+        "surfaceVertices": 385,
+        "bodyTriangles": 96,
+        "bubbles": 48
+      },
+      "frames": [
+        {
+          "frame": 5,
+          "sec": 0.16666666666666666,
+          "seekMs": 562.716,
+          "captureMs": 733.988,
+          "combinedMs": 1296.704,
+          "bytes": 92464
+        },
+        {
+          "frame": 26,
+          "sec": 0.8666666666666667,
+          "seekMs": 5.314,
+          "captureMs": 183.316,
+          "combinedMs": 188.63,
+          "bytes": 97532
+        },
+        {
+          "frame": 51,
+          "sec": 1.7,
+          "seekMs": 2.963,
+          "captureMs": 188.175,
+          "combinedMs": 191.138,
+          "bytes": 92472
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "quality": "detail",
+      "initMs": 429.436,
+      "stats": {
+        "quality": "detail",
+        "surfaceVertices": 641,
+        "bodyTriangles": 128,
+        "bubbles": 72
+      },
+      "frames": [
+        {
+          "frame": 5,
+          "sec": 0.16666666666666666,
+          "seekMs": 425.144,
+          "captureMs": 805.736,
+          "combinedMs": 1230.881,
+          "bytes": 95686
+        },
+        {
+          "frame": 26,
+          "sec": 0.8666666666666667,
+          "seekMs": 4.89,
+          "captureMs": 203.611,
+          "combinedMs": 208.5,
+          "bytes": 103237
+        },
+        {
+          "frame": 51,
+          "sec": 1.7,
+          "seekMs": 8.256,
+          "captureMs": 196.716,
+          "combinedMs": 204.972,
+          "bytes": 99814
+        }
+      ],
+      "pageErrors": []
+    }
+  ]
+}

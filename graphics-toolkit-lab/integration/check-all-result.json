@@ -1,0 +1,156 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "elapsed_seconds": 0.108793,
+      "exit_code": 0,
+      "name": "vendor-integrity",
+      "output_tail": "{\n  \"pass\": true,\n  \"scope\": \"local source integrity only\",\n  \"errors\": []\n}\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.085902,
+      "exit_code": 0,
+      "name": "upstream-integrity",
+      "output_tail": "{\n  \"pass\": true,\n  \"references\": {\n    \"pass\": true,\n    \"declared_files\": 11,\n    \"bytes\": 108453,\n    \"errors\": []\n  },\n  \"source_code\": {\n    \"pass\": true,\n    \"declared_files\": 47,\n    \"bytes\": 336623,\n    \"errors\": []\n  },\n  \"scope\": \"byte integrity only. No execution, installation, compatibility, quality or performance approval.\"\n}\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.048723,
+      "exit_code": 0,
+      "name": "quarantine-next-identity",
+      "output_tail": "{\n  \"status\": \"PASS\",\n  \"files\": 22,\n  \"bytes\": 250170,\n  \"manifest_sha256\": \"2f81e13e07493b1dcfcc79838d3e3b653fea0222da630950e3ee60250d063e99\",\n  \"execution_safety\": \"NOT_VERIFIED\"\n}\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.131657,
+      "exit_code": 0,
+      "name": "vendor-negative",
+      "output_tail": "test_changed_equal_size (test_verify_vendor.InventoryTest.test_changed_equal_size) ... ok\ntest_clean (test_verify_vendor.InventoryTest.test_clean) ... ok\ntest_duplicate (test_verify_vendor.InventoryTest.test_duplicate) ... ok\ntest_missing (test_verify_vendor.InventoryTest.test_missing) ... ok\ntest_path_traversal (test_verify_vendor.InventoryTest.test_path_traversal) ... ok\ntest_symlink (test_verify_vendor.InventoryTest.test_symlink) ... ok\ntest_unexpected (test_verify_vendor.InventoryTest.test_unexpected) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.005s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.151072,
+      "exit_code": 0,
+      "name": "upstream-negative",
+      "output_tail": "test_changed (test_verify_upstream.UpstreamTests.test_changed) ... ok\ntest_clean (test_verify_upstream.UpstreamTests.test_clean) ... ok\ntest_missing (test_verify_upstream.UpstreamTests.test_missing) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.063s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.093312,
+      "exit_code": 0,
+      "name": "quarantine-next-negative",
+      "output_tail": "test_extra_and_symlink (test_verify_quarantine.GateTests.test_extra_and_symlink) ... ok\ntest_missing (test_verify_quarantine.GateTests.test_missing) ... ok\ntest_pristine (test_verify_quarantine.GateTests.test_pristine) ... ok\ntest_same_size_tamper (test_verify_quarantine.GateTests.test_same_size_tamper) ... ok\ntest_traversal_and_manifest_change (test_verify_quarantine.GateTests.test_traversal_and_manifest_change) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.027s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.348051,
+      "exit_code": 0,
+      "name": "core-timing",
+      "output_tail": "\u2714 bounded deterministic easing endpoints (1.158453ms)\n\u2714 key track absolute-time deterministic (0.853111ms)\n\u2714 seeded deterministic and frame clock (0.302747ms)\n\u2714 centered bevel box fits requested dimensions (13.707924ms)\n\u2714 gear geometry and ring finite, deterministic and parametric (103.585309ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 297.465399\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.334572,
+      "exit_code": 0,
+      "name": "liquid-state",
+      "output_tail": "\u2714 preset budgets and input validation (1.737288ms)\n\u2714 absolute deterministic traversal (2.638207ms)\n\u2714 preset topology and seek idempotence (37.406179ms)\n\u2714 bubbles remain bounded (25.296313ms)\n\u2139 tests 4\n\u2139 suites 0\n\u2139 pass 4\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 247.015424\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 6.722832,
+      "exit_code": 0,
+      "name": "performance-fixture",
+      "output_tail": "test_cache_and_tampering (test_performance.TestLayer.test_cache_and_tampering) ... ok\ntest_changed_during_render (test_performance.TestLayer.test_changed_during_render) ... ok\ntest_incomplete_and_wrong_quality_rejected (test_performance.TestLayer.test_incomplete_and_wrong_quality_rejected) ... ok\ntest_parallel_single_flight (test_performance.TestLayer.test_parallel_single_flight) ... ok\ntest_pipe_vs_png (test_performance.TestLayer.test_pipe_vs_png) ... ok\ntest_runtime_asset_invalidation (test_performance.TestLayer.test_runtime_asset_invalidation) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 6.637s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.170212,
+      "exit_code": 0,
+      "name": "mesh-preflight",
+      "output_tail": "test_attributes (test_mesh_preflight.TestMesh.test_attributes) ... ok\ntest_cube (test_mesh_preflight.TestMesh.test_cube) ... ok\ntest_disconnected_components (test_mesh_preflight.TestMesh.test_disconnected_components) ... ok\ntest_duplicate_degenerate_invalid_index (test_mesh_preflight.TestMesh.test_duplicate_degenerate_invalid_index) ... ok\ntest_invalid_input (test_mesh_preflight.TestMesh.test_invalid_input) ... ok\ntest_nonmanifold_edge (test_mesh_preflight.TestMesh.test_nonmanifold_edge) ... ok\ntest_open_surface_allowed_or_rejected (test_mesh_preflight.TestMesh.test_open_surface_allowed_or_rejected) ... ok\ntest_translated_fixture_measurement (test_mesh_preflight.TestMesh.test_translated_fixture_measurement) ... ok\ntest_winding (test_mesh_preflight.TestMesh.test_winding) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.098s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.096038,
+      "exit_code": 0,
+      "name": "scene-plan",
+      "output_tail": "test_app_ui_requires_current_provenance (test_scene_planner.TestPlanner.test_app_ui_requires_current_provenance) ... ok\ntest_bounded_fixture (test_scene_planner.TestPlanner.test_bounded_fixture) ... ok\ntest_dependency_and_rights (test_scene_planner.TestPlanner.test_dependency_and_rights) ... ok\ntest_exact_contract_and_budget (test_scene_planner.TestPlanner.test_exact_contract_and_budget) ... ok\ntest_invalid_payload_or_action (test_scene_planner.TestPlanner.test_invalid_payload_or_action) ... ok\ntest_provenance_receipt_changes_with_evidence (test_scene_planner.TestPlanner.test_provenance_receipt_changes_with_evidence) ... ok\ntest_quality_and_count (test_scene_planner.TestPlanner.test_quality_and_count) ... ok\ntest_quarantine_nonblocking (test_scene_planner.TestPlanner.test_quarantine_nonblocking) ... ok\ntest_timeline_invalid (test_scene_planner.TestPlanner.test_timeline_invalid) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.014s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.077886,
+      "exit_code": 0,
+      "name": "runner-negative",
+      "output_tail": "test_failed_subprocess (test_check_all.TestRunner.test_failed_subprocess) ... ok\ntest_linked_source_rejected (test_check_all.TestRunner.test_linked_source_rejected) ... ok\ntest_missing_never_executes (test_check_all.TestRunner.test_missing_never_executes) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nOK\n",
+      "status": "PASS"
+    }
+  ],
+  "elapsed_seconds": 8.379966,
+  "input_hashes_stable": true,
+  "input_sha256_after": {
+    "core/effects-lab/liquid.mjs": "25b4e299d1af39defd2a170a8f93c7ba90942c6eaede235f0c0a180ac254ec07",
+    "core/effects-lab/state.mjs": "b3da0648930db3aac16d1b1bd572f605fad6479c3882aae8974d6dc55ed8bebd",
+    "core/effects-lab/state.test.mjs": "5d8a4024df0881877db39c06e00bfb654021144c0a782b786fe923191b7cffee",
+    "core/realism-lab-v2/evidence/measurements.json": "d3ea87a611862e43dcd646bc3f1570fa4a67620e31385e7abb5d09560ef2da4e",
+    "core/realism-lab/evidence/measurements.json": "84340338bb8b101dd9e866fb9f44023281b664c2424c0e400d5d3938e8ab5e10",
+    "core/src/studio.mjs": "654bb5c11b2dcb619edee076a4bec68d5b02946f6e2c06205af2872b80d07d22",
+    "core/src/timing.mjs": "bf51ea3b25db5e366fc9459238250bd316f20f2414226c1b6b72c28f64992fb4",
+    "core/tests/timing.test.mjs": "240834a9f997d79c3226c430026f82a938163ea6d0a98e5ffbcc8b8fb48e44dc",
+    "integration/check_all.py": "53f6b95d6d5bf86e46a232d7e28a0fe31c8e1a5a4b89855e34072324b3867675",
+    "integration/scene-contract.json": "b3f37571b9850ac8b4ef8fd852d8587aaef16efae11ba6430e8ad4e6f2c1d34a",
+    "integration/scene-planner/scene_planner.py": "0267fa4c4e799be25a3d30065a8824b7cd913661df2b7a3a8d31879545cf3500",
+    "integration/scene-planner/test_scene_planner.py": "2c1e3f0b2b948fefad30981cee69af94cfceda7d58b3fd198af2f43af9ebbe85",
+    "integration/test_check_all.py": "7035688e8a30d72356aab457454e04f929a1146a118bb0fba8b24cabeca0fb09",
+    "performance/mesh-preflight/mesh_preflight.py": "dae369347a6d465ca531109f042a7f108898f6cae3bb1eba872523d2f916ba16",
+    "performance/mesh-preflight/test_mesh_preflight.py": "e25a7452e6ab885e6f94ced0816edb66dce8ccf7e59534be8192e104b5bc2ecc",
+    "performance/raw_pipe.py": "9a8e518ca99fcb3a7ddb50449b6e1bf941619295df741f1c064b82850fcdbac3",
+    "performance/shot_cache.py": "abceb92922696d98f5ccdaa71912a265c20d2085ea46814c4e9edbedae8aeacb",
+    "performance/test_performance.py": "9cb5d336621ab1eabb02faf44f3cfbcce7cad3fd4f91edf41e8e38e27f80c35f",
+    "upstream-audit/MANIFEST.json": "208f502a00a0675c19c14bfbc92080b80872969a0b8e66a82a0e9ac3e81397d4",
+    "upstream-audit/quarantine-next/MANIFEST.json": "2f81e13e07493b1dcfcc79838d3e3b653fea0222da630950e3ee60250d063e99",
+    "upstream-audit/quarantine-next/test_verify_quarantine.py": "bc109bf28ee4a8e185313ca997b6632a55a4edd13f8265cd1d3b60b1dcec095a",
+    "upstream-audit/quarantine-next/verify_quarantine.py": "e608d7f1bfdd290c6828d576a7676e49c651aabf53802e140d50e1ce9569475d",
+    "upstream-audit/test_verify_upstream.py": "92dee1c43781196a2cc63b3506150b11fc57104028c20fbfbc1873148d35c675",
+    "upstream-audit/verify_upstream.py": "67e3dece44cdb021a577d32d655a539ded33be678bac8f8fe4bf648542cff5b8",
+    "vendor/test_verify_vendor.py": "caa8b2a19b25cad5401b20bd8ea492ecdeba6fb8304eb8ab60fafe2dec2ef7bd",
+    "vendor/tools_manifest.json": "8f1cc8bcaf0c2c1c9b010397f4e08d1dc774737f75e0d64e22e8bc7707718ff4",
+    "vendor/verify_vendor.py": "91ca630fb922c91778ef89fce4706a2cabbe5e898f35c98896a712c213c7d347"
+  },
+  "input_sha256_before": {
+    "core/effects-lab/liquid.mjs": "25b4e299d1af39defd2a170a8f93c7ba90942c6eaede235f0c0a180ac254ec07",
+    "core/effects-lab/state.mjs": "b3da0648930db3aac16d1b1bd572f605fad6479c3882aae8974d6dc55ed8bebd",
+    "core/effects-lab/state.test.mjs": "5d8a4024df0881877db39c06e00bfb654021144c0a782b786fe923191b7cffee",
+    "core/realism-lab-v2/evidence/measurements.json": "d3ea87a611862e43dcd646bc3f1570fa4a67620e31385e7abb5d09560ef2da4e",
+    "core/realism-lab/evidence/measurements.json": "84340338bb8b101dd9e866fb9f44023281b664c2424c0e400d5d3938e8ab5e10",
+    "core/src/studio.mjs": "654bb5c11b2dcb619edee076a4bec68d5b02946f6e2c06205af2872b80d07d22",
+    "core/src/timing.mjs": "bf51ea3b25db5e366fc9459238250bd316f20f2414226c1b6b72c28f64992fb4",
+    "core/tests/timing.test.mjs": "240834a9f997d79c3226c430026f82a938163ea6d0a98e5ffbcc8b8fb48e44dc",
+    "integration/check_all.py": "53f6b95d6d5bf86e46a232d7e28a0fe31c8e1a5a4b89855e34072324b3867675",
+    "integration/scene-contract.json": "b3f37571b9850ac8b4ef8fd852d8587aaef16efae11ba6430e8ad4e6f2c1d34a",
+    "integration/scene-planner/scene_planner.py": "0267fa4c4e799be25a3d30065a8824b7cd913661df2b7a3a8d31879545cf3500",
+    "integration/scene-planner/test_scene_planner.py": "2c1e3f0b2b948fefad30981cee69af94cfceda7d58b3fd198af2f43af9ebbe85",
+    "integration/test_check_all.py": "7035688e8a30d72356aab457454e04f929a1146a118bb0fba8b24cabeca0fb09",
+    "performance/mesh-preflight/mesh_preflight.py": "dae369347a6d465ca531109f042a7f108898f6cae3bb1eba872523d2f916ba16",
+    "performance/mesh-preflight/test_mesh_preflight.py": "e25a7452e6ab885e6f94ced0816edb66dce8ccf7e59534be8192e104b5bc2ecc",
+    "performance/raw_pipe.py": "9a8e518ca99fcb3a7ddb50449b6e1bf941619295df741f1c064b82850fcdbac3",
+    "performance/shot_cache.py": "abceb92922696d98f5ccdaa71912a265c20d2085ea46814c4e9edbedae8aeacb",
+    "performance/test_performance.py": "9cb5d336621ab1eabb02faf44f3cfbcce7cad3fd4f91edf41e8e38e27f80c35f",
+    "upstream-audit/MANIFEST.json": "208f502a00a0675c19c14bfbc92080b80872969a0b8e66a82a0e9ac3e81397d4",
+    "upstream-audit/quarantine-next/MANIFEST.json": "2f81e13e07493b1dcfcc79838d3e3b653fea0222da630950e3ee60250d063e99",
+    "upstream-audit/quarantine-next/test_verify_quarantine.py": "bc109bf28ee4a8e185313ca997b6632a55a4edd13f8265cd1d3b60b1dcec095a",
+    "upstream-audit/quarantine-next/verify_quarantine.py": "e608d7f1bfdd290c6828d576a7676e49c651aabf53802e140d50e1ce9569475d",
+    "upstream-audit/test_verify_upstream.py": "92dee1c43781196a2cc63b3506150b11fc57104028c20fbfbc1873148d35c675",
+    "upstream-audit/verify_upstream.py": "67e3dece44cdb021a577d32d655a539ded33be678bac8f8fe4bf648542cff5b8",
+    "vendor/test_verify_vendor.py": "caa8b2a19b25cad5401b20bd8ea492ecdeba6fb8304eb8ab60fafe2dec2ef7bd",
+    "vendor/tools_manifest.json": "8f1cc8bcaf0c2c1c9b010397f4e08d1dc774737f75e0d64e22e8bc7707718ff4",
+    "vendor/verify_vendor.py": "91ca630fb922c91778ef89fce4706a2cabbe5e898f35c98896a712c213c7d347"
+  },
+  "native_segment_requested": false,
+  "optional_skipped": [
+    "native-segment-reuse"
+  ],
+  "production_ready": false,
+  "quarantine_execution": "NOT_ATTEMPTED",
+  "scope": "LOCAL_LAB_ONLY: synthetic encoding and optional stream-copy native proof, no new native render"
+}

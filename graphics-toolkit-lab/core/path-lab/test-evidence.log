@@ -1,0 +1,17 @@
+✔ linear derivative root retained for quadratic-degenerate cubic (2.702338ms)
+✔ extrema for genuinely cubic path contain dense independent direct Bernstein evaluation (20.22151ms)
+✔ constant-length straight path, endpoints, orientation and reverse (3.338637ms)
+✔ zero-length and stationary endpoints have deterministic finite tangent (0.929493ms)
+✔ joined cubic continuity and a zero-length middle segment (0.861541ms)
+✔ canonical all-coordinates and resolution key, immutable table and no caller-input alias (1.270825ms)
+✔ invalid, disconnected, 3D or excessive inputs fail before setup (0.795701ms)
+✔ seek deterministic across shuffled frame order and repeated calls (25.15407ms)
+✔ arc length accuracy for an analytically integrable cubic (10.555766ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 229.445505

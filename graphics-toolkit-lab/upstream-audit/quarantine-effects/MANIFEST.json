@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2027-01-01T21:47:16.349019+00:00",
+  "tool": "lottie-web",
+  "url": "https://github.com/airbnb/lottie-web",
+  "commit": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+  "tree": "7799994e57c19038d98b177be225c39e7017f173",
+  "tree_entries": 337,
+  "license": "MIT pinned LICENSE.md (Bodymovin)",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "bytes": 1075,
+      "git_blob": "9c1cd7cb84357f4aa3d57ff961cd37d993055ef5",
+      "sha256": "9d8d4d8b4bb99572ee8b51025a30b8493d949798cac465c6c15b1b29420bcb06",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/LICENSE.md"
+    },
+    {
+      "path": "player/js/utils/PolynomialBezier.js",
+      "bytes": 7321,
+      "git_blob": "07e9786f8426fe0119c3d063f5ef776abf3145ed",
+      "sha256": "1686b1c8c3487f8e0d2bec71a64f29350b96238611548655d5883955d235a3ce",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/PolynomialBezier.js"
+    },
+    {
+      "path": "player/js/utils/bez.js",
+      "bytes": 9395,
+      "git_blob": "658d32f0c6462ac802586e1f8ad75b21abd4b679",
+      "sha256": "968ead928de80e078f17259c0ae47b46fb47786d3c85ed326634c3d5b788ca80",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/bez.js"
+    },
+    {
+      "path": "player/js/utils/common.js",
+      "bytes": 6913,
+      "git_blob": "db54dad456e5937d987fb56040d7ddd15a7b8d35",
+      "sha256": "74bf78eeafda78e34be09f023e0f6e84941fb2abe96f618b19c7223936af3ace",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/common.js"
+    },
+    {
+      "path": "player/js/utils/helpers/arrays.js",
+      "bytes": 965,
+      "git_blob": "87caf58a524fe3bfffa6b3bc88557e44c433df8a",
+      "sha256": "81eb356a6ce0a2425110e2022489980991d362384a1bc60628a77558e1e9ad6f",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/helpers/arrays.js"
+    },
+    {
+      "path": "player/js/utils/pooling/bezier_length_pool.js",
+      "bytes": 480,
+      "git_blob": "bd38b8bbf6a0d7136b62be75acc87a14d378e076",
+      "sha256": "6d60ba25ae1ea4fd3c9a7bf71d132623b614683fc10c4a1871dabb9c222d182d",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/pooling/bezier_length_pool.js"
+    },
+    {
+      "path": "player/js/utils/pooling/segments_length_pool.js",
+      "bytes": 519,
+      "git_blob": "e7c69dd035b56d73d2a54e2457b969936be47d20",
+      "sha256": "bbac4a55402ab7fd7e32f8547c342c8a8a60404d5ffc4c30423825bc82e67152",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/pooling/segments_length_pool.js"
+    },
+    {
+      "path": "player/js/utils/pooling/pool_factory.js",
+      "bytes": 873,
+      "git_blob": "5538c6588c43d50f4606bd21dfcf2dd2ecedff7f",
+      "sha256": "e3f6ff95548fa69ee806c91cdabf0669988be28e714d1f131d06136b50355c76",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/pooling/pool_factory.js"
+    },
+    {
+      "path": "player/js/utils/pooling/pooling.js",
+      "bytes": 239,
+      "git_blob": "44e06954ce4fe5cd076ef0fd403ce5d4a73fd138",
+      "sha256": "5c55ab7fcf9e09bd976f159dde1f75738933033c5a5f31842a5266f398ceb43d",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/pooling/pooling.js"
+    },
+    {
+      "path": "player/js/utils/pooling/point_pool.js",
+      "bytes": 268,
+      "git_blob": "79eeacb3f6d04ebb63022f0c68691f5c4e0f1708",
+      "sha256": "b3533283033051df9e2c601801f1de58f12788d68b472636709f6c9cfc697a37",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/pooling/point_pool.js"
+    },
+    {
+      "path": "player/js/utils/shapes/ShapePath.js",
+      "bytes": 2532,
+      "git_blob": "3e55287882cc597b337afdaeb72573f14430135f",
+      "sha256": "13c18fceca22a7a64c6c0761fb2c30e7a822f61e29a8dd5ab05262280ffdd352",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/shapes/ShapePath.js"
+    },
+    {
+      "path": "player/js/utils/shapes/shapePathBuilder.js",
+      "bytes": 810,
+      "git_blob": "36fc1024ff49325787f47c88345167ee0a819ac5",
+      "sha256": "14d0bf5cf282c5c0a77b0d18543c02f970453356691be321e0a53c84db5104a1",
+      "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/player/js/utils/shapes/shapePathBuilder.js"
+    }
+  ],
+  "bytes": 31390,
+  "static_local_import_edges": [
+    [
+      "player/js/utils/bez.js",
+      "player/js/utils/common.js"
+    ],
+    [
+      "player/js/utils/bez.js",
+      "player/js/utils/helpers/arrays.js"
+    ],
+    [
+      "player/js/utils/bez.js",
+      "player/js/utils/pooling/bezier_length_pool.js"
+    ],
+    [
+      "player/js/utils/bez.js",
+      "player/js/utils/pooling/segments_length_pool.js"
+    ],
+    [
+      "player/js/utils/common.js",
+      "player/js/utils/helpers/arrays.js"
+    ],
+    [
+      "player/js/utils/pooling/bezier_length_pool.js",
+      "player/js/utils/common.js"
+    ],
+    [
+      "player/js/utils/pooling/bezier_length_pool.js",
+      "player/js/utils/helpers/arrays.js"
+    ],
+    [
+      "player/js/utils/pooling/bezier_length_pool.js",
+      "player/js/utils/pooling/pool_factory.js"
+    ],
+    [
+      "player/js/utils/pooling/segments_length_pool.js",
+      "player/js/utils/pooling/bezier_length_pool.js"
+    ],
+    [
+      "player/js/utils/pooling/segments_length_pool.js",
+      "player/js/utils/pooling/pool_factory.js"
+    ],
+    [
+      "player/js/utils/pooling/pool_factory.js",
+      "player/js/utils/helpers/arrays.js"
+    ],
+    [
+      "player/js/utils/pooling/pool_factory.js",
+      "player/js/utils/pooling/pooling.js"
+    ],
+    [
+      "player/js/utils/pooling/pooling.js",
+      "player/js/utils/helpers/arrays.js"
+    ],
+    [
+      "player/js/utils/pooling/point_pool.js",
+      "player/js/utils/helpers/arrays.js"
+    ],
+    [
+      "player/js/utils/pooling/point_pool.js",
+      "player/js/utils/pooling/pool_factory.js"
+    ],
+    [
+      "player/js/utils/shapes/ShapePath.js",
+      "player/js/utils/helpers/arrays.js"
+    ],
+    [
+      "player/js/utils/shapes/ShapePath.js",
+      "player/js/utils/pooling/point_pool.js"
+    ]
+  ],
+  "external_static_imports": [],
+  "runtime_qualification": "HOLD; source audit only, no install/execute",
+  "scope": "narrow vector cubic path geometry + arc length/cache/pool + SVG path serialization; no animation player/interpreter, image or audio, third-party scripts, package manifests/binaries",
+  "findings": [
+    "PolynomialBezier.js no static imports; bounds/derivative/split/intersections; potential missing linear derivative root in quadRoots(a===0), needs regression",
+    "bez.js buildBezierData cache key uses only x/y, omits z and defaultCurveSegments; unbounded object cache. Restrict to 2D, precompute once per asset, freeze sample configuration, bounded host cache or disposable process; do not use as general 3D path cache",
+    "getNewSegment returns shared Float32Array scratch; copy immediately before storing",
+    "common.js imports navigator.userAgent at module load, global random reference and DOM helper functions; not a verified Node runtime; dependencies assume extensionless ESM resolution",
+    "shapePathBuilder.js requires caller-provided matrix.applyToPointStringified and matched in/out control point arrays; serialize once for static paths",
+    "intersections recursion worst-case branching >1, not acceptable as per-frame collision solver; set strict recursion/point cap and precompute or reject input"
+  ],
+  "safety": "SOURCE_IDENTITY_VERIFIED; STATIC_IMPORT_CLOSURE_VERIFIED; EXECUTION_SAFETY_NOT_REVIEWED; FUNCTIONAL_TEST_NOT_RUN; PRODUCTION_HOLD"
+}

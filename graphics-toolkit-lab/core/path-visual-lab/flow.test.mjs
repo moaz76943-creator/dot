@@ -1,0 +1,7 @@
+import assert from 'node:assert/strict';import test from 'node:test';
+import {FLOW,flowState,revealPoints,strokePath} from './flow-state.mjs';
+import {T} from '../src/studio.mjs';import {makeFlowModule} from './flow-visual.mjs';
+test('immutable path and seek independence',()=>{const a=flowState(.6);flowState(1.9);assert.deepEqual(a,flowState(.6));assert.ok(Object.isFrozen(FLOW.rows)&&Object.isFrozen(FLOW.rows[0].p));assert.equal(FLOW.rows.length,98)});
+test('cause before activation',()=>{assert.equal(flowState(1.35).activation,0);assert.equal(flowState(1.36).driveAngle,0);assert.ok(flowState(1.5).activation>0);assert.equal(flowState(2).fraction,1)});
+test('vector reveal shares exact moving endpoint',()=>{for(let i=0;i<61;i++){const s=flowState(i/30),p=revealPoints(s);assert.deepEqual(p.at(-1),s.position);assert.ok(p.length<=99);assert.ok(strokePath(s,x=>x).endsWith(s.position.map(v=>v.toFixed(2)).join(',')));}});
+test('3D projection and repeated seek use same vector and no leaks',()=>{let d='';const p={setAttribute(k,v){assert.equal(k,'d');d=v;},style:{}};const scene=new T.Scene(),camera=new T.PerspectiveCamera(50,9/16,.1,30);camera.position.set(.5,.4,6);camera.lookAt(0,0,0);const mod=makeFlowModule(scene,p);mod.seek(.9,camera);const first=d;mod.seek(1.8,camera);mod.seek(.9,camera);assert.equal(d,first);assert.ok(first.startsWith('M'));mod.dispose();assert.equal(scene.children.length,0)});

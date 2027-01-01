@@ -1,0 +1,350 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "elapsed_seconds": 0.063856,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "vendor-integrity",
+      "output_tail": "{\n  \"pass\": true,\n  \"scope\": \"local source integrity only\",\n  \"errors\": []\n}\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.056953,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "upstream-integrity",
+      "output_tail": "{\n  \"pass\": true,\n  \"references\": {\n    \"pass\": true,\n    \"declared_files\": 11,\n    \"bytes\": 108453,\n    \"errors\": []\n  },\n  \"source_code\": {\n    \"pass\": true,\n    \"declared_files\": 47,\n    \"bytes\": 336623,\n    \"errors\": []\n  },\n  \"scope\": \"byte integrity only. No execution, installation, compatibility, quality or performance approval.\"\n}\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.036669,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "quarantine-next-identity",
+      "output_tail": "{\n  \"status\": \"PASS\",\n  \"files\": 22,\n  \"bytes\": 250170,\n  \"manifest_sha256\": \"2f81e13e07493b1dcfcc79838d3e3b653fea0222da630950e3ee60250d063e99\",\n  \"execution_safety\": \"NOT_VERIFIED\"\n}\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.036912,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "lottie-quarantine-identity",
+      "output_tail": "{\n  \"status\": \"PASS\",\n  \"tool\": \"lottie-web\",\n  \"commit\": \"bede03d25d232826e0c9dca1733d542d8a7754fb\",\n  \"files\": 12,\n  \"bytes\": 31390,\n  \"manifest_sha256\": \"0d6c3919660bca3af3bea5de2fde9002d1aa8dd11044c562305a63d5a630923d\",\n  \"execution_safety\": \"NOT_VERIFIED\"\n}\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.070789,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "vendor-negative",
+      "output_tail": "test_changed_equal_size (test_verify_vendor.InventoryTest.test_changed_equal_size) ... ok\ntest_clean (test_verify_vendor.InventoryTest.test_clean) ... ok\ntest_duplicate (test_verify_vendor.InventoryTest.test_duplicate) ... ok\ntest_missing (test_verify_vendor.InventoryTest.test_missing) ... ok\ntest_path_traversal (test_verify_vendor.InventoryTest.test_path_traversal) ... ok\ntest_symlink (test_verify_vendor.InventoryTest.test_symlink) ... ok\ntest_unexpected (test_verify_vendor.InventoryTest.test_unexpected) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.006s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.110601,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "upstream-negative",
+      "output_tail": "test_changed (test_verify_upstream.UpstreamTests.test_changed) ... ok\ntest_clean (test_verify_upstream.UpstreamTests.test_clean) ... ok\ntest_missing (test_verify_upstream.UpstreamTests.test_missing) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.050s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.095219,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "quarantine-next-negative",
+      "output_tail": "test_extra_and_symlink (test_verify_quarantine.GateTests.test_extra_and_symlink) ... ok\ntest_missing (test_verify_quarantine.GateTests.test_missing) ... ok\ntest_pristine (test_verify_quarantine.GateTests.test_pristine) ... ok\ntest_same_size_tamper (test_verify_quarantine.GateTests.test_same_size_tamper) ... ok\ntest_traversal_and_manifest_change (test_verify_quarantine.GateTests.test_traversal_and_manifest_change) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.024s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.089648,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "lottie-quarantine-negative",
+      "output_tail": "test_extra_symlink_and_empty_dir (test_verify_quarantine.VerifyTests.test_extra_symlink_and_empty_dir) ... ok\ntest_missing (test_verify_quarantine.VerifyTests.test_missing) ... ok\ntest_pristine (test_verify_quarantine.VerifyTests.test_pristine) ... ok\ntest_same_length_tamper (test_verify_quarantine.VerifyTests.test_same_length_tamper) ... ok\ntest_traversal_and_manifest_tamper (test_verify_quarantine.VerifyTests.test_traversal_and_manifest_tamper) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.019s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.268656,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "core-timing",
+      "output_tail": "\u2714 bounded deterministic easing endpoints (1.258782ms)\n\u2714 key track absolute-time deterministic (0.72554ms)\n\u2714 seeded deterministic and frame clock (0.254339ms)\n\u2714 centered bevel box fits requested dimensions (6.281941ms)\n\u2714 gear geometry and ring finite, deterministic and parametric (30.866892ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 207.901485\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.207207,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "liquid-state",
+      "output_tail": "\u2714 preset budgets and input validation (1.363383ms)\n\u2714 absolute deterministic traversal (1.505765ms)\n\u2714 preset topology and seek idempotence (12.827165ms)\n\u2714 bubbles remain bounded (6.535372ms)\n\u2139 tests 4\n\u2139 suites 0\n\u2139 pass 4\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 145.929563\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.174127,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "path-math",
+      "output_tail": "\u2714 linear derivative root retained for quadratic-degenerate cubic (2.351751ms)\n\u2714 extrema for genuinely cubic path contain dense independent direct Bernstein evaluation (10.64441ms)\n\u2714 constant-length straight path, endpoints, orientation and reverse (3.057213ms)\n\u2714 zero-length and stationary endpoints have deterministic finite tangent (0.630934ms)\n\u2714 joined cubic continuity and a zero-length middle segment (0.600688ms)\n\u2714 canonical all-coordinates and resolution key, immutable table and no caller-input alias (1.282027ms)\n\u2714 invalid, disconnected, 3D or excessive inputs fail before setup (1.344961ms)\n\u2714 seek deterministic across shuffled frame order and repeated calls (16.899615ms)\n\u2714 arc length accuracy for an analytically integrable cubic (2.520709ms)\n\u2139 tests 9\n\u2139 suites 0\n\u2139 pass 9\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 128.163584\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 8.425047,
+      "exit_code": 0,
+      "isolated_fixture_output": true,
+      "name": "performance-fixture",
+      "output_tail": "test_cache_and_tampering (test_performance.TestLayer.test_cache_and_tampering) ... ok\ntest_changed_during_render (test_performance.TestLayer.test_changed_during_render) ... ok\ntest_incomplete_and_wrong_quality_rejected (test_performance.TestLayer.test_incomplete_and_wrong_quality_rejected) ... ok\ntest_parallel_single_flight (test_performance.TestLayer.test_parallel_single_flight) ... ok\ntest_pipe_vs_png (test_performance.TestLayer.test_pipe_vs_png) ... ok\ntest_runtime_asset_invalidation (test_performance.TestLayer.test_runtime_asset_invalidation) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 8.330s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.177629,
+      "exit_code": 0,
+      "isolated_fixture_output": true,
+      "name": "mesh-preflight",
+      "output_tail": "test_attributes (test_mesh_preflight.TestMesh.test_attributes) ... ok\ntest_cube (test_mesh_preflight.TestMesh.test_cube) ... ok\ntest_disconnected_components (test_mesh_preflight.TestMesh.test_disconnected_components) ... ok\ntest_duplicate_degenerate_invalid_index (test_mesh_preflight.TestMesh.test_duplicate_degenerate_invalid_index) ... ok\ntest_invalid_input (test_mesh_preflight.TestMesh.test_invalid_input) ... ok\ntest_nonmanifold_edge (test_mesh_preflight.TestMesh.test_nonmanifold_edge) ... ok\ntest_open_surface_allowed_or_rejected (test_mesh_preflight.TestMesh.test_open_surface_allowed_or_rejected) ... ok\ntest_translated_fixture_measurement (test_mesh_preflight.TestMesh.test_translated_fixture_measurement) ... ok\ntest_winding (test_mesh_preflight.TestMesh.test_winding) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.102s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.090075,
+      "exit_code": 0,
+      "isolated_fixture_output": true,
+      "name": "scene-plan",
+      "output_tail": "test_app_ui_requires_current_provenance (test_scene_planner.TestPlanner.test_app_ui_requires_current_provenance) ... ok\ntest_bounded_fixture (test_scene_planner.TestPlanner.test_bounded_fixture) ... ok\ntest_dependency_and_rights (test_scene_planner.TestPlanner.test_dependency_and_rights) ... ok\ntest_exact_contract_and_budget (test_scene_planner.TestPlanner.test_exact_contract_and_budget) ... ok\ntest_invalid_payload_or_action (test_scene_planner.TestPlanner.test_invalid_payload_or_action) ... ok\ntest_provenance_receipt_changes_with_evidence (test_scene_planner.TestPlanner.test_provenance_receipt_changes_with_evidence) ... ok\ntest_quality_and_count (test_scene_planner.TestPlanner.test_quality_and_count) ... ok\ntest_quarantine_nonblocking (test_scene_planner.TestPlanner.test_quarantine_nonblocking) ... ok\ntest_timeline_invalid (test_scene_planner.TestPlanner.test_timeline_invalid) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.010s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 0.068655,
+      "exit_code": 0,
+      "isolated_fixture_output": false,
+      "name": "runner-negative",
+      "output_tail": "test_failed_subprocess (test_check_all.TestRunner.test_failed_subprocess) ... ok\ntest_isolated_fixture_preserves_prior (test_check_all.TestRunner.test_isolated_fixture_preserves_prior) ... ok\ntest_linked_source_rejected (test_check_all.TestRunner.test_linked_source_rejected) ... ok\ntest_missing_never_executes (test_check_all.TestRunner.test_missing_never_executes) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.003s\n\nOK\n",
+      "status": "PASS"
+    },
+    {
+      "elapsed_seconds": 5.137361,
+      "exit_code": 0,
+      "isolated_fixture_output": true,
+      "name": "native-segment-reuse",
+      "output_tail": "test_actual_incompatible_timebase (test_segment_reuse.TestSegmentReuse.test_actual_incompatible_timebase) ... ok\ntest_disguised_ffconcat_and_nonregular_rejected (test_segment_reuse.TestSegmentReuse.test_disguised_ffconcat_and_nonregular_rejected) ... ok\ntest_incompatible_contract (test_segment_reuse.TestSegmentReuse.test_incompatible_contract) ... ok\ntest_missing_and_corrupt (test_segment_reuse.TestSegmentReuse.test_missing_and_corrupt) ... ok\ntest_native_concat_and_exact_order (test_segment_reuse.TestSegmentReuse.test_native_concat_and_exact_order) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 5.048s\n\nOK\n",
+      "status": "PASS"
+    }
+  ],
+  "elapsed_seconds": 15.151152,
+  "generated_binary_evidence": {
+    "performance/segment-reuse/native-A-then-B.mp4": {
+      "bytes": 2439047,
+      "sha256": "ef1b870dafc356b2564aac6dbd536c0e31e951741ba8aa4f0ccfa2fecd8b2428"
+    }
+  },
+  "generated_evidence_json": {
+    "integration/scene-planner/benchmark.json": {
+      "elapsed_seconds": 0.0007251659990288317,
+      "pass": true,
+      "scope": "synthetic scene metadata only; no render and no production prediction",
+      "shots": 30,
+      "total_frames": 1800
+    },
+    "performance/benchmark.json": {
+      "cache_hit_seconds": 0.27290788499522023,
+      "cache_miss_seconds": 0.7736040320014581,
+      "cache_render_calls": 1,
+      "container_equal": true,
+      "decoded_equal": true,
+      "decoded_sha256": "10f390f68915d52548f5aa17cae64f58c3cd4b649f8fb92561b1ffcea507416d",
+      "direct_bytes": 17415,
+      "direct_seconds": 0.13881507299811346,
+      "fixture": {
+        "codec": "h264",
+        "crf": 18,
+        "fps": 30,
+        "frames": 30,
+        "height": 192,
+        "pix_fmt": "yuv420p",
+        "preset": "medium",
+        "stage": "fixture",
+        "width": 108
+      },
+      "png_intermediate_bytes": 1761707,
+      "png_seconds": 0.35265109200554434,
+      "png_video_bytes": 17415,
+      "scope": "single tiny synthetic fixture, no full-video or browser speed claim"
+    },
+    "performance/mesh-preflight/benchmark.json": {
+      "components": 512,
+      "descriptor_bytes": 139161,
+      "pass": true,
+      "scope": "synthetic CPU-only Python mesh preflight fixture",
+      "seconds": 0.09112504099903163,
+      "triangles": 6144,
+      "vertices": 4096
+    },
+    "performance/segment-reuse/benchmark.json": {
+      "copy_seconds": 0.10623428800317924,
+      "decoded_order_sha256": "2d74dec49de60b04512128071c23c9794ed3e234513f0003951228c249e5df94",
+      "decoded_pixels_order_exact": true,
+      "decoded_verification_seconds": 3.3811621159984497,
+      "elapsed_seconds": 3.817255528003443,
+      "inputs": [
+        {
+          "frames": 60,
+          "seconds": 2.0,
+          "sha256": "43c10d4f1179c9baebefb821ad629f7fc5cb393a70911a65abbc1a37d2f0c263"
+        },
+        {
+          "frames": 60,
+          "seconds": 2.0,
+          "sha256": "96387002ed75394f415121c95c3a1ac8f71d9dabdcb3c4fa79646d7cb1556065"
+        }
+      ],
+      "output_bytes": 2439047,
+      "output_frames": 120,
+      "output_seconds": 4.0,
+      "output_sha256": "ef1b870dafc356b2564aac6dbd536c0e31e951741ba8aa4f0ccfa2fecd8b2428",
+      "packet_bytes_order_exact": true,
+      "packet_verification_seconds": 0.09382273400115082,
+      "preflight_seconds": 0.23399653600063175,
+      "result": "PASS",
+      "scope": "SILENT_VISUAL_ASSEMBLY_ONLY",
+      "segment_first_last_decoded": [
+        [
+          "f6d39a5599476b1a0a566346f2224dee672a75d26ba64b2789579ba2d3eafd4c",
+          "a94c37d74ca6780ca89feedc1d7cf9d3d413cdb9d50449a6ef0e9d29dfd5ec89"
+        ],
+        [
+          "98ac918516140c205250119d3971e13821cdd7b82fdb4341f5495fb8429d6171",
+          "46775b4c0a7faea551bb4759ee7a6aa768e6c710d0765bdcfa8c6922ed287d94"
+        ]
+      ],
+      "signature": {
+        "avg_frame_rate": "30/1",
+        "chroma_location": "center",
+        "codec_name": "h264",
+        "codec_tag_string": "avc1",
+        "coded_height": 1920,
+        "coded_width": 1080,
+        "color_primaries": "bt709",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "extradata_hash": "SHA256:584810c82e0e264800945224470d1f8dfa99b3a446a17639cb85951bfa72cd82",
+        "field_order": "progressive",
+        "has_b_frames": 2,
+        "height": 1920,
+        "level": 40,
+        "pix_fmt": "yuv420p",
+        "profile": "High",
+        "r_frame_rate": "30/1",
+        "sample_aspect_ratio": "1:1",
+        "side_data_list": null,
+        "time_base": "1/15360",
+        "width": 1080
+      },
+      "stream_copy": true
+    }
+  },
+  "generated_evidence_sha256": {
+    "integration/scene-planner/benchmark.json": "53e0785dd2480f662a6ca39bb5b7177431939f47f2d11bead9487a605b836c4b",
+    "performance/benchmark.json": "e2c76d4166ecd350fb45147a44c24be9d256ac3b2193ab8da3470d842d5c6019",
+    "performance/mesh-preflight/benchmark.json": "484ce85e4684b38e93a25d67da61a424c446bf7e92d7f1bf1eb039fd953b7e4b",
+    "performance/segment-reuse/benchmark.json": "ad21953e9069dbe80513501e3a7f27ac928c3d575aacbd2b8548d259afdbf785",
+    "performance/segment-reuse/native-A-then-B.mp4": "ef1b870dafc356b2564aac6dbd536c0e31e951741ba8aa4f0ccfa2fecd8b2428"
+  },
+  "input_hashes_stable": true,
+  "input_sha256_after": {
+    "core/effects-lab/liquid.mjs": "25b4e299d1af39defd2a170a8f93c7ba90942c6eaede235f0c0a180ac254ec07",
+    "core/effects-lab/state.mjs": "b3da0648930db3aac16d1b1bd572f605fad6479c3882aae8974d6dc55ed8bebd",
+    "core/effects-lab/state.test.mjs": "5d8a4024df0881877db39c06e00bfb654021144c0a782b786fe923191b7cffee",
+    "core/path-lab/evidence.json": "8ba4efce62774d6bf2dbe07cb3447e2688f85381ddf5f4171cf640c121a2e5bf",
+    "core/path-lab/path.mjs": "7627c01c8e804b34178706495dad89af1368a194def3c440e2cf9e2d6cf19282",
+    "core/path-lab/path.test.mjs": "8e6f7f1533d10480c97bf90a0bcf191df106ac475ab37662645882ef2090054b",
+    "core/path-lab/test-evidence.log": "9bb162d59c53ae611225433915823db1f007996e5e02089762145ee5c6bb45fe",
+    "core/realism-lab-v2/evidence/measurements.json": "d3ea87a611862e43dcd646bc3f1570fa4a67620e31385e7abb5d09560ef2da4e",
+    "core/realism-lab/evidence/dot-realism-baseline.mp4": "43c10d4f1179c9baebefb821ad629f7fc5cb393a70911a65abbc1a37d2f0c263",
+    "core/realism-lab/evidence/dot-realism-enhanced.mp4": "96387002ed75394f415121c95c3a1ac8f71d9dabdcb3c4fa79646d7cb1556065",
+    "core/realism-lab/evidence/measurements.json": "84340338bb8b101dd9e866fb9f44023281b664c2424c0e400d5d3938e8ab5e10",
+    "core/src/studio.mjs": "654bb5c11b2dcb619edee076a4bec68d5b02946f6e2c06205af2872b80d07d22",
+    "core/src/timing.mjs": "bf51ea3b25db5e366fc9459238250bd316f20f2414226c1b6b72c28f64992fb4",
+    "core/tests/timing.test.mjs": "240834a9f997d79c3226c430026f82a938163ea6d0a98e5ffbcc8b8fb48e44dc",
+    "integration/check_all.py": "12a3d734a0cf8f8b67e10fffdf9973ce56b2da55cd2e750015661991c9b2d6eb",
+    "integration/scene-contract.json": "b3f37571b9850ac8b4ef8fd852d8587aaef16efae11ba6430e8ad4e6f2c1d34a",
+    "integration/scene-planner/benchmark.json": "52aee32240d5c4520e05330c7e7ab76893b3d758c373abef99ac8e8763f76cff",
+    "integration/scene-planner/scene_planner.py": "0267fa4c4e799be25a3d30065a8824b7cd913661df2b7a3a8d31879545cf3500",
+    "integration/scene-planner/test_scene_planner.py": "2c1e3f0b2b948fefad30981cee69af94cfceda7d58b3fd198af2f43af9ebbe85",
+    "integration/test_check_all.py": "4af5063a5ab4793c902e64d65b7f36cbdaa93eb37528015820acf2194815527e",
+    "performance/benchmark.json": "22fb0cebd6aa7a6b4365e2700edc2601f3ec3cb883550ca3aba0e2672d8d5488",
+    "performance/mesh-preflight/benchmark.json": "985cf86f8a2bfe113bc10d5862031d9c1c2842d9a96a9040f2b4020794552b34",
+    "performance/mesh-preflight/mesh_preflight.py": "dae369347a6d465ca531109f042a7f108898f6cae3bb1eba872523d2f916ba16",
+    "performance/mesh-preflight/test_mesh_preflight.py": "e25a7452e6ab885e6f94ced0816edb66dce8ccf7e59534be8192e104b5bc2ecc",
+    "performance/raw_pipe.py": "9a8e518ca99fcb3a7ddb50449b6e1bf941619295df741f1c064b82850fcdbac3",
+    "performance/segment-reuse/benchmark.json": "90620d91a7dfdf3ae5c8041475baebbdaf60c1c37aeb8ffeec043004d7ed34b6",
+    "performance/segment-reuse/native-A-then-B.mp4": "ef1b870dafc356b2564aac6dbd536c0e31e951741ba8aa4f0ccfa2fecd8b2428",
+    "performance/segment-reuse/segment_reuse.py": "4ab6c413451090aa4dcd811579cac297ff37f31a67c00f15880f9f17214aad0a",
+    "performance/segment-reuse/test_segment_reuse.py": "3bc8cdac4918d08d7040ee5cef465ef407a48ac25999b0366b1f086a62403333",
+    "performance/shot_cache.py": "abceb92922696d98f5ccdaa71912a265c20d2085ea46814c4e9edbedae8aeacb",
+    "performance/test_performance.py": "9cb5d336621ab1eabb02faf44f3cfbcce7cad3fd4f91edf41e8e38e27f80c35f",
+    "upstream-audit/MANIFEST.json": "208f502a00a0675c19c14bfbc92080b80872969a0b8e66a82a0e9ac3e81397d4",
+    "upstream-audit/quarantine-effects/MANIFEST.json": "0d6c3919660bca3af3bea5de2fde9002d1aa8dd11044c562305a63d5a630923d",
+    "upstream-audit/quarantine-effects/test_verify_quarantine.py": "00a50cbac63e35032a133fbadf156ff25b703913f4b89835d808d07cb9a6a282",
+    "upstream-audit/quarantine-effects/verify_quarantine.py": "bf69a440e6357bc62413e69eefb0978629a78ee23c6869c2a7c7b060ff622df0",
+    "upstream-audit/quarantine-next/MANIFEST.json": "2f81e13e07493b1dcfcc79838d3e3b653fea0222da630950e3ee60250d063e99",
+    "upstream-audit/quarantine-next/test_verify_quarantine.py": "bc109bf28ee4a8e185313ca997b6632a55a4edd13f8265cd1d3b60b1dcec095a",
+    "upstream-audit/quarantine-next/verify_quarantine.py": "e608d7f1bfdd290c6828d576a7676e49c651aabf53802e140d50e1ce9569475d",
+    "upstream-audit/test_verify_upstream.py": "92dee1c43781196a2cc63b3506150b11fc57104028c20fbfbc1873148d35c675",
+    "upstream-audit/verify_upstream.py": "67e3dece44cdb021a577d32d655a539ded33be678bac8f8fe4bf648542cff5b8",
+    "vendor/test_verify_vendor.py": "caa8b2a19b25cad5401b20bd8ea492ecdeba6fb8304eb8ab60fafe2dec2ef7bd",
+    "vendor/tools_manifest.json": "8f1cc8bcaf0c2c1c9b010397f4e08d1dc774737f75e0d64e22e8bc7707718ff4",
+    "vendor/verify_vendor.py": "91ca630fb922c91778ef89fce4706a2cabbe5e898f35c98896a712c213c7d347"
+  },
+  "input_sha256_before": {
+    "core/effects-lab/liquid.mjs": "25b4e299d1af39defd2a170a8f93c7ba90942c6eaede235f0c0a180ac254ec07",
+    "core/effects-lab/state.mjs": "b3da0648930db3aac16d1b1bd572f605fad6479c3882aae8974d6dc55ed8bebd",
+    "core/effects-lab/state.test.mjs": "5d8a4024df0881877db39c06e00bfb654021144c0a782b786fe923191b7cffee",
+    "core/path-lab/evidence.json": "8ba4efce62774d6bf2dbe07cb3447e2688f85381ddf5f4171cf640c121a2e5bf",
+    "core/path-lab/path.mjs": "7627c01c8e804b34178706495dad89af1368a194def3c440e2cf9e2d6cf19282",
+    "core/path-lab/path.test.mjs": "8e6f7f1533d10480c97bf90a0bcf191df106ac475ab37662645882ef2090054b",
+    "core/path-lab/test-evidence.log": "9bb162d59c53ae611225433915823db1f007996e5e02089762145ee5c6bb45fe",
+    "core/realism-lab-v2/evidence/measurements.json": "d3ea87a611862e43dcd646bc3f1570fa4a67620e31385e7abb5d09560ef2da4e",
+    "core/realism-lab/evidence/dot-realism-baseline.mp4": "43c10d4f1179c9baebefb821ad629f7fc5cb393a70911a65abbc1a37d2f0c263",
+    "core/realism-lab/evidence/dot-realism-enhanced.mp4": "96387002ed75394f415121c95c3a1ac8f71d9dabdcb3c4fa79646d7cb1556065",
+    "core/realism-lab/evidence/measurements.json": "84340338bb8b101dd9e866fb9f44023281b664c2424c0e400d5d3938e8ab5e10",
+    "core/src/studio.mjs": "654bb5c11b2dcb619edee076a4bec68d5b02946f6e2c06205af2872b80d07d22",
+    "core/src/timing.mjs": "bf51ea3b25db5e366fc9459238250bd316f20f2414226c1b6b72c28f64992fb4",
+    "core/tests/timing.test.mjs": "240834a9f997d79c3226c430026f82a938163ea6d0a98e5ffbcc8b8fb48e44dc",
+    "integration/check_all.py": "12a3d734a0cf8f8b67e10fffdf9973ce56b2da55cd2e750015661991c9b2d6eb",
+    "integration/scene-contract.json": "b3f37571b9850ac8b4ef8fd852d8587aaef16efae11ba6430e8ad4e6f2c1d34a",
+    "integration/scene-planner/benchmark.json": "52aee32240d5c4520e05330c7e7ab76893b3d758c373abef99ac8e8763f76cff",
+    "integration/scene-planner/scene_planner.py": "0267fa4c4e799be25a3d30065a8824b7cd913661df2b7a3a8d31879545cf3500",
+    "integration/scene-planner/test_scene_planner.py": "2c1e3f0b2b948fefad30981cee69af94cfceda7d58b3fd198af2f43af9ebbe85",
+    "integration/test_check_all.py": "4af5063a5ab4793c902e64d65b7f36cbdaa93eb37528015820acf2194815527e",
+    "performance/benchmark.json": "22fb0cebd6aa7a6b4365e2700edc2601f3ec3cb883550ca3aba0e2672d8d5488",
+    "performance/mesh-preflight/benchmark.json": "985cf86f8a2bfe113bc10d5862031d9c1c2842d9a96a9040f2b4020794552b34",
+    "performance/mesh-preflight/mesh_preflight.py": "dae369347a6d465ca531109f042a7f108898f6cae3bb1eba872523d2f916ba16",
+    "performance/mesh-preflight/test_mesh_preflight.py": "e25a7452e6ab885e6f94ced0816edb66dce8ccf7e59534be8192e104b5bc2ecc",
+    "performance/raw_pipe.py": "9a8e518ca99fcb3a7ddb50449b6e1bf941619295df741f1c064b82850fcdbac3",
+    "performance/segment-reuse/benchmark.json": "90620d91a7dfdf3ae5c8041475baebbdaf60c1c37aeb8ffeec043004d7ed34b6",
+    "performance/segment-reuse/native-A-then-B.mp4": "ef1b870dafc356b2564aac6dbd536c0e31e951741ba8aa4f0ccfa2fecd8b2428",
+    "performance/segment-reuse/segment_reuse.py": "4ab6c413451090aa4dcd811579cac297ff37f31a67c00f15880f9f17214aad0a",
+    "performance/segment-reuse/test_segment_reuse.py": "3bc8cdac4918d08d7040ee5cef465ef407a48ac25999b0366b1f086a62403333",
+    "performance/shot_cache.py": "abceb92922696d98f5ccdaa71912a265c20d2085ea46814c4e9edbedae8aeacb",
+    "performance/test_performance.py": "9cb5d336621ab1eabb02faf44f3cfbcce7cad3fd4f91edf41e8e38e27f80c35f",
+    "upstream-audit/MANIFEST.json": "208f502a00a0675c19c14bfbc92080b80872969a0b8e66a82a0e9ac3e81397d4",
+    "upstream-audit/quarantine-effects/MANIFEST.json": "0d6c3919660bca3af3bea5de2fde9002d1aa8dd11044c562305a63d5a630923d",
+    "upstream-audit/quarantine-effects/test_verify_quarantine.py": "00a50cbac63e35032a133fbadf156ff25b703913f4b89835d808d07cb9a6a282",
+    "upstream-audit/quarantine-effects/verify_quarantine.py": "bf69a440e6357bc62413e69eefb0978629a78ee23c6869c2a7c7b060ff622df0",
+    "upstream-audit/quarantine-next/MANIFEST.json": "2f81e13e07493b1dcfcc79838d3e3b653fea0222da630950e3ee60250d063e99",
+    "upstream-audit/quarantine-next/test_verify_quarantine.py": "bc109bf28ee4a8e185313ca997b6632a55a4edd13f8265cd1d3b60b1dcec095a",
+    "upstream-audit/quarantine-next/verify_quarantine.py": "e608d7f1bfdd290c6828d576a7676e49c651aabf53802e140d50e1ce9569475d",
+    "upstream-audit/test_verify_upstream.py": "92dee1c43781196a2cc63b3506150b11fc57104028c20fbfbc1873148d35c675",
+    "upstream-audit/verify_upstream.py": "67e3dece44cdb021a577d32d655a539ded33be678bac8f8fe4bf648542cff5b8",
+    "vendor/test_verify_vendor.py": "caa8b2a19b25cad5401b20bd8ea492ecdeba6fb8304eb8ab60fafe2dec2ef7bd",
+    "vendor/tools_manifest.json": "8f1cc8bcaf0c2c1c9b010397f4e08d1dc774737f75e0d64e22e8bc7707718ff4",
+    "vendor/verify_vendor.py": "91ca630fb922c91778ef89fce4706a2cabbe5e898f35c98896a712c213c7d347"
+  },
+  "native_segment_requested": true,
+  "optional_skipped": [],
+  "production_ready": false,
+  "quarantine_execution": "NOT_ATTEMPTED",
+  "scope": "LOCAL_LAB_ONLY: synthetic encoding and optional stream-copy native proof, no new native render",
+  "tracked_evidence_policy": "read-only; fixture outputs isolated in temporary tree"
+}

@@ -170,5 +170,55 @@
     "purpose": "bounded offline topology, bounds, signed volume for closed meshes, normal/UV/material identity; exclude explicit open surfaces from solid requirements",
     "limitations": "no self-intersection or exact topology certification, no glTF or Manifold integration yet",
     "benchmark_scope": "512 cubes with 4096 vertices and 6144 triangles; not live imported assets"
+  },
+  "path_lab": {
+    "status": "PASS_NUMERIC_FIXTURES_HOLD_VISUAL_INTEGRATION",
+    "source": "core/path-lab/README.md",
+    "tests": 9,
+    "external_imports": false
+  },
+  "lottie_quarantine": {
+    "status": "SOURCE_ONLY_HOLD_EXECUTION",
+    "files": 12,
+    "bytes": 31390,
+    "source": "upstream-audit/quarantine-effects/MANIFEST.json"
+  },
+  "scene_planner": {
+    "status": "PASS_SYNTHETIC_PLAN_FIXTURES_ONLY",
+    "tests": 9,
+    "source": "integration/scene-planner/README.md",
+    "production_registered": false
+  },
+  "liquid_preset_benchmark": {
+    "status": "PASS_9_STILL_CAPTURE_COMPARISON_ONLY",
+    "source": "core/effects-lab/PRESET-BENCH.md",
+    "resolution": [
+      540,
+      960
+    ],
+    "warm_seek_capture_ms": [
+      180.664,
+      189.884,
+      206.736
+    ],
+    "selected_for_this_lab": "balanced",
+    "visual_production_hold": true
+  },
+  "unified_lab_check": {
+    "status": "PASS_LOCAL_NOT_PRODUCTION",
+    "default_groups": 15,
+    "native_groups": 16,
+    "default_s": 9.296,
+    "native_s": 15.151,
+    "source": "integration/CHECK_ALL.md",
+    "prior_evidence_unchanged": true,
+    "quarantined_code_execution": false
+  },
+  "path_visual_integration": {
+    "status": "PASS_STILLED_LAB_HOLD_PRODUCTION",
+    "source": "core/path-visual-lab/README.md",
+    "tests": 4,
+    "still_frames": 3,
+    "no_physics_claim": true
   }
 }

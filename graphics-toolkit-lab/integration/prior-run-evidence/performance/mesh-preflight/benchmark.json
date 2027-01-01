@@ -1,0 +1,9 @@
+{
+  "scope": "synthetic CPU-only Python mesh preflight fixture",
+  "seconds": 0.09960117100126809,
+  "vertices": 4096,
+  "triangles": 6144,
+  "components": 512,
+  "descriptor_bytes": 139161,
+  "pass": true
+}

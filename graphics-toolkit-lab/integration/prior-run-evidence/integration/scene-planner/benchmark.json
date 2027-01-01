@@ -1,0 +1,7 @@
+{
+  "scope": "synthetic scene metadata only; no render and no production prediction",
+  "shots": 30,
+  "total_frames": 1800,
+  "elapsed_seconds": 0.0009824320004554465,
+  "pass": true
+}

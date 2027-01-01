@@ -1,0 +1,25 @@
+{
+  "fixture": {
+    "width": 108,
+    "height": 192,
+    "fps": 30,
+    "frames": 30,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "crf": 18,
+    "preset": "medium",
+    "stage": "fixture"
+  },
+  "direct_seconds": 0.16191676900052698,
+  "png_seconds": 0.3044674389966531,
+  "png_intermediate_bytes": 1761707,
+  "direct_bytes": 17415,
+  "png_video_bytes": 17415,
+  "decoded_sha256": "10f390f68915d52548f5aa17cae64f58c3cd4b649f8fb92561b1ffcea507416d",
+  "decoded_equal": true,
+  "container_equal": true,
+  "cache_miss_seconds": 0.7026839369937079,
+  "cache_hit_seconds": 0.3012191759989946,
+  "cache_render_calls": 1,
+  "scope": "single tiny synthetic fixture, no full-video or browser speed claim"
+}

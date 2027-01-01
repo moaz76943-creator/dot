@@ -1,0 +1,18 @@
+{
+  "integration/scene-planner/benchmark.json": {
+    "retained_sha256": "df92abbe12b5d1e0f30f9910419cb31ae58771baf0e0ddaa662e8716b621b06d",
+    "restored_committed_git_blob": "e7f685ac4ac7886294d99ae00bd48db648279428"
+  },
+  "performance/benchmark.json": {
+    "retained_sha256": "df8ace0e0f9c71e8eab2e80088025dbdacdfc080a1fa03ae170ce3ae96e2093a",
+    "restored_committed_git_blob": "664486006317416098f48fc69002ef4dc8c41ac1"
+  },
+  "performance/mesh-preflight/benchmark.json": {
+    "retained_sha256": "c1a5aaddfe33683bed5bd0049b5022c8a9c151702e1a9cebe0ff0fcfb2bbf01f",
+    "restored_committed_git_blob": "f53a612e57725e3ec48cb114c11c35e48745bee0"
+  },
+  "performance/segment-reuse/benchmark.json": {
+    "retained_sha256": "69f29c64fa388ef9d89e5a37babeef6432991dbec9a9eff85b6a595c19ff308f",
+    "restored_committed_git_blob": "c1616ea0816ee6dcf9d9d971f6ce850cc4b9c91c"
+  }
+}
