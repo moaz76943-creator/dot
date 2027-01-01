@@ -1,0 +1,1234 @@
+{
+  "status": "PASS_ESSENTIAL_GEOMETRY_HOLD_VISUAL",
+  "shots": [
+    {
+      "name": "source-acquisition",
+      "first": 0,
+      "last": 20,
+      "distance": 6.193798597761843
+    },
+    {
+      "name": "lift-and-transfer-detail",
+      "first": 21,
+      "last": 40,
+      "distance": 3.90809090390285
+    },
+    {
+      "name": "destination-release",
+      "first": 41,
+      "last": 60,
+      "distance": 6.24665711864831
+    }
+  ],
+  "pass": true,
+  "summary": [
+    {
+      "shot": "source-acquisition",
+      "frames": 21,
+      "baselineMeanWidth": 0.4317614693608051,
+      "detailMeanWidth": 0.5550881049027386,
+      "baselineMeanHeight": 0.21259092274655184,
+      "detailMeanHeight": 0.3174601738707453,
+      "essentialClipped": 0,
+      "essentialUnsafe": 0,
+      "allClipped": 12244,
+      "allVertices": 186102
+    },
+    {
+      "shot": "lift-and-transfer-detail",
+      "frames": 20,
+      "baselineMeanWidth": 0.22834308657649763,
+      "detailMeanWidth": 0.533311202127084,
+      "baselineMeanHeight": 0.102367654102412,
+      "detailMeanHeight": 0.22103347568802106,
+      "essentialClipped": 0,
+      "essentialUnsafe": 0,
+      "allClipped": 9930,
+      "allVertices": 177240
+    },
+    {
+      "shot": "destination-release",
+      "frames": 20,
+      "baselineMeanWidth": 0.455543575494468,
+      "detailMeanWidth": 0.5580543021796862,
+      "baselineMeanHeight": 0.22793451527341863,
+      "detailMeanHeight": 0.3275565425800061,
+      "essentialClipped": 0,
+      "essentialUnsafe": 0,
+      "allClipped": 11592,
+      "allVertices": 177240
+    }
+  ],
+  "records": [
+    {
+      "frame": 0,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.42849643539331533,
+        "height": 0.2076153503636327
+      },
+      "detail": {
+        "width": 0.5554235591111737,
+        "height": 0.3097836148848243,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 585,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 1,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.42849888484841003,
+        "height": 0.2076153930762522
+      },
+      "detail": {
+        "width": 0.5554235591111737,
+        "height": 0.3097836148848243,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 585,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 2,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4285155370052831,
+        "height": 0.20761568312269413
+      },
+      "detail": {
+        "width": 0.5554235591111737,
+        "height": 0.3097836148848243,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 585,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 3,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4285592497428619,
+        "height": 0.20761644179261268
+      },
+      "detail": {
+        "width": 0.5554235591111737,
+        "height": 0.3097836148848243,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 585,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 4,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.42864143436450086,
+        "height": 0.2076171211190836
+      },
+      "detail": {
+        "width": 0.5554236161190709,
+        "height": 0.30978248473465586,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 585,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 5,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4287720694052266,
+        "height": 0.2068969192560315
+      },
+      "detail": {
+        "width": 0.5554798649090318,
+        "height": 0.30869543886521567,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 585,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 6,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4289597099266368,
+        "height": 0.20394922905809904
+      },
+      "detail": {
+        "width": 0.5557155140125176,
+        "height": 0.3043979856389347,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 585,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 7,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.429211496862478,
+        "height": 0.19965398421925606
+      },
+      "detail": {
+        "width": 0.5560875265519514,
+        "height": 0.29786154226898,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 586,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 8,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.42953317004740077,
+        "height": 0.19630747077560123
+      },
+      "detail": {
+        "width": 0.5563840932720177,
+        "height": 0.29292938635645543,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 590,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 9,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4299290877237575,
+        "height": 0.1955332745970515
+      },
+      "detail": {
+        "width": 0.5564536808085359,
+        "height": 0.2917952696932859,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 590,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 10,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4304022545731122,
+        "height": 0.19588623103260844
+      },
+      "detail": {
+        "width": 0.5564218582383185,
+        "height": 0.2923076395096488,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 590,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 11,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.43095435965582285,
+        "height": 0.19795943702250562
+      },
+      "detail": {
+        "width": 0.5562333395706027,
+        "height": 0.295353085230886,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 586,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 12,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.431585825058558,
+        "height": 0.20245177153357574
+      },
+      "detail": {
+        "width": 0.555827809956673,
+        "height": 0.3019790837343493,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 585,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 13,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.43229586554039456,
+        "height": 0.20900381832246473
+      },
+      "detail": {
+        "width": 0.555246142047343,
+        "height": 0.31186728759478727,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 583,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 14,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.43308255902764586,
+        "height": 0.21661430486795927
+      },
+      "detail": {
+        "width": 0.5546031144439286,
+        "height": 0.3232423817116296,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 581,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 15,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4339429274303952,
+        "height": 0.22388186820090944
+      },
+      "detail": {
+        "width": 0.5540349346129716,
+        "height": 0.33437912237117307,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 577,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 16,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4348931259562183,
+        "height": 0.22984705753793816
+      },
+      "detail": {
+        "width": 0.5536382575933773,
+        "height": 0.34357714974607606,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 577,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 17,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.435947264579985,
+        "height": 0.2341300175340965
+      },
+      "detail": {
+        "width": 0.5534333139204981,
+        "height": 0.35020135906250655,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 577,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 18,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4370649821223593,
+        "height": 0.23683629047079968
+      },
+      "detail": {
+        "width": 0.5533735589236994,
+        "height": 0.35439365341878215,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 575,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 19,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.4382398292984594,
+        "height": 0.23830699735026992
+      },
+      "detail": {
+        "width": 0.5533865588674136,
+        "height": 0.35683469880718405,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 575,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 20,
+      "shot": "source-acquisition",
+      "baseline": {
+        "width": 0.43946478801408506,
+        "height": 0.23907071642414696
+      },
+      "detail": {
+        "width": 0.5534127826648645,
+        "height": 0.35793162300180487,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 577,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 21,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.2623775574999193,
+        "height": 0.09583453348066431
+      },
+      "detail": {
+        "width": 0.6528382943290876,
+        "height": 0.17516088270361968,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 868,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 22,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.2632157359370429,
+        "height": 0.09583711409799633
+      },
+      "detail": {
+        "width": 0.6529004872214956,
+        "height": 0.17494533094137907,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 868,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 23,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.26342435391776947,
+        "height": 0.09611405965047805
+      },
+      "detail": {
+        "width": 0.6541382870485758,
+        "height": 0.17533304344995032,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 869,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 24,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.26166364372085,
+        "height": 0.09688185080908174
+      },
+      "detail": {
+        "width": 0.6584840195213157,
+        "height": 0.17678481974850005,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 871,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 25,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.2566265194163289,
+        "height": 0.09832423126373346
+      },
+      "detail": {
+        "width": 0.6661163660310665,
+        "height": 0.17980104606635547,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 869,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 26,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.24664182969023643,
+        "height": 0.10046597323691243
+      },
+      "detail": {
+        "width": 0.6753010678490754,
+        "height": 0.18470832506779988,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 854,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 27,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.22963884759020814,
+        "height": 0.10314226266359806
+      },
+      "detail": {
+        "width": 0.6829600979212291,
+        "height": 0.19165527883430694,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 732,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 28,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.20364218631942504,
+        "height": 0.10598875631256066
+      },
+      "detail": {
+        "width": 0.6952773512133636,
+        "height": 0.2005566292237757,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 650,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 29,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.16775101028490683,
+        "height": 0.10851089011696924
+      },
+      "detail": {
+        "width": 0.7011395389936541,
+        "height": 0.21106770028844835,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 570,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 30,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.1230260143779384,
+        "height": 0.11010344118367361
+      },
+      "detail": {
+        "width": 0.6876900670993276,
+        "height": 0.2225891603898397,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 469,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 31,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.11075412114052563,
+        "height": 0.11062588237054408
+      },
+      "detail": {
+        "width": 0.6436695714397405,
+        "height": 0.23041783625230716,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 282,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 32,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.15319206175143546,
+        "height": 0.11031511731675961
+      },
+      "detail": {
+        "width": 0.5880027787164521,
+        "height": 0.2407020142784111,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 132,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 33,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.19455696149490032,
+        "height": 0.10870310260103778
+      },
+      "detail": {
+        "width": 0.5176575620592065,
+        "height": 0.24898030521750347,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 48,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 34,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.2263088894862636,
+        "height": 0.10627212738512136
+      },
+      "detail": {
+        "width": 0.4412464834497897,
+        "height": 0.25456656617512574,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 96,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 35,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.24826447287597267,
+        "height": 0.1036377168003534
+      },
+      "detail": {
+        "width": 0.36848656317026135,
+        "height": 0.25768756070642823,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 201,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 36,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.2620061237209799,
+        "height": 0.10128567665058276
+      },
+      "detail": {
+        "width": 0.30718339510417214,
+        "height": 0.25900364648111474,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 264,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 37,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.2697831506627531,
+        "height": 0.09956581979162922
+      },
+      "detail": {
+        "width": 0.26834649561855706,
+        "height": 0.2592998316879515,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 295,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 38,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.2736528079808167,
+        "height": 0.09862651732310918
+      },
+      "detail": {
+        "width": 0.26830269632204407,
+        "height": 0.2592153868320407,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 324,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 39,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.27510976711820817,
+        "height": 0.09841719339859561
+      },
+      "detail": {
+        "width": 0.26824862250673226,
+        "height": 0.25911091844664313,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 334,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 40,
+      "shot": "lift-and-transfer-detail",
+      "baseline": {
+        "width": 0.2752256765434704,
+        "height": 0.0987008155948388
+      },
+      "detail": {
+        "width": 0.2682342969265343,
+        "height": 0.25908323096891983,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 4344
+      },
+      "all": {
+        "clipped": 334,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 41,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45879039908206487,
+        "height": 0.24220607559757182
+      },
+      "detail": {
+        "width": 0.5570709707790478,
+        "height": 0.35335196671394564,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 578,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 42,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45827907816925173,
+        "height": 0.24258117571970872
+      },
+      "detail": {
+        "width": 0.5570683028973644,
+        "height": 0.3529566473590783,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 578,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 43,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.457782365366985,
+        "height": 0.24244372209972068
+      },
+      "detail": {
+        "width": 0.5570666374670225,
+        "height": 0.35193460202726656,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 578,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 44,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.4573050562447201,
+        "height": 0.24170111368106967
+      },
+      "detail": {
+        "width": 0.5570813298272735,
+        "height": 0.349961241757507,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 578,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 45,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.4568516248222381,
+        "height": 0.24005886286287437
+      },
+      "detail": {
+        "width": 0.557139095545216,
+        "height": 0.34674216538818564,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 578,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 46,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45642612575496777,
+        "height": 0.2374616875678111
+      },
+      "detail": {
+        "width": 0.5572689232905975,
+        "height": 0.3423317047748142,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 578,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 47,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45603210216508216,
+        "height": 0.23390421579601456
+      },
+      "detail": {
+        "width": 0.5574871472932359,
+        "height": 0.33653912896509025,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 578,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 48,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.4556725010440823,
+        "height": 0.22968944802057298
+      },
+      "detail": {
+        "width": 0.557783716138673,
+        "height": 0.33000547811436076,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 578,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 49,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.4553495979647502,
+        "height": 0.2253110494666104
+      },
+      "detail": {
+        "width": 0.558118623284972,
+        "height": 0.323253373415055,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 579,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 50,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.4550649325846575,
+        "height": 0.2213903632682076
+      },
+      "detail": {
+        "width": 0.5584329791317454,
+        "height": 0.31734421857734396,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 579,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 51,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.4548192560970846,
+        "height": 0.21859452448779274
+      },
+      "detail": {
+        "width": 0.5586708271353131,
+        "height": 0.3130602691020345,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 582,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 52,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.4546239877700695,
+        "height": 0.21713665112522945
+      },
+      "detail": {
+        "width": 0.5588024992002836,
+        "height": 0.3107283175895763,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 582,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 53,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45447295907545143,
+        "height": 0.21680608018293518
+      },
+      "detail": {
+        "width": 0.5588407247278204,
+        "height": 0.31005602728846515,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 582,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 54,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45435422122047686,
+        "height": 0.216965344388113
+      },
+      "detail": {
+        "width": 0.5588375228678866,
+        "height": 0.3101271684316305,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 582,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 55,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45426543795957364,
+        "height": 0.21787484261772852
+      },
+      "detail": {
+        "width": 0.5587819388478132,
+        "height": 0.31131550160133487,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 582,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 56,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.454203478928333,
+        "height": 0.2198065611510387
+      },
+      "detail": {
+        "width": 0.5586675217832568,
+        "height": 0.3139149853158271,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 582,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 57,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45416443736348766,
+        "height": 0.2220049588344588
+      },
+      "detail": {
+        "width": 0.5585539370776174,
+        "height": 0.31702589389265534,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 581,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 58,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45414365225189524,
+        "height": 0.22363711085859628
+      },
+      "detail": {
+        "width": 0.5584874956289068,
+        "height": 0.3193114634118166,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 579,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 59,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.45413573070617086,
+        "height": 0.22448187045183912
+      },
+      "detail": {
+        "width": 0.5584645596708255,
+        "height": 0.32047551960884224,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 579,
+        "vertices": 8862
+      }
+    },
+    {
+      "frame": 60,
+      "shot": "destination-release",
+      "baseline": {
+        "width": 0.4541345653180171,
+        "height": 0.22463464729047866
+      },
+      "detail": {
+        "width": 0.5584612909988522,
+        "height": 0.32069517826529215,
+        "clipped": 0,
+        "unsafe": 0,
+        "vertices": 8033
+      },
+      "all": {
+        "clipped": 579,
+        "vertices": 8862
+      }
+    }
+  ],
+  "captureResolution": [
+    540,
+    960
+  ],
+  "visualFrames": [
+    5,
+    32,
+    57
+  ],
+  "originalSheetSha": "ce2d62c56af8610388d2fe2add26d6e45d0871c6e26880225b1ebf6ca85973af",
+  "portableJPEG": "83bf9650661350eb2638fdaefa34060c7d1718cb435aee1cb9a1165deb683613"
+}

@@ -68,6 +68,17 @@ CHECKS = (
            "8cc15fa00ab7677759771fd8b24a7eb8bdbc99205a40b205608e09d156c165dd",
            "570b6d4a1c704b2636bcde2fc43cbea051780ea1f767e18f1db7c2b7975f640b"),
           ("presets.mjs","presets.test.mjs","evidence/compare-59.png","evidence/measurements.json"), integrity=True),
+    Check("rig-motion-evidence-digest", "core/rig-motion-lab", "digest",
+          ("1de5a7e13eb311c5a07cd24fa4caaa3db4fea584aac7c980d616d723d7e6ea7d",
+           "4f753c79a39943375d279c9ab70b69a85110bd5da10cb121812a39f4293274da"),
+          ("evidence/measurements.json","evidence/three-pose-strip.png"), integrity=True),
+    Check("rig-detail-evidence-digest", "core/rig-detail-lab", "digest",
+          ("5c494c60fa3aa9fb7cd078cf1b9f56faff60e80bcc30fe0c9dabd3c5d5667e48",
+           "83bf9650661350eb2638fdaefa34060c7d1718cb435aee1cb9a1165deb683613",
+           "dcb25bb3ad1df5926dbc143b424cd45678080ca72a815e7bd5c761ca262f81b7",
+           "9eca7a4724b331fbf79ef0d70a936561bfee5da6c651724cbdd2885da2347fe9"),
+          ("evidence/projection.json","evidence/sheet-review.jpg",
+           "evidence/refined-projection.json","evidence/refined-review.jpg"), integrity=True),
     Check("vendor-negative", "vendor", "python", ("-m","unittest","-v","test_verify_vendor"),
           ("verify_vendor.py","test_verify_vendor.py","tools_manifest.json")),
     Check("upstream-negative", "upstream-audit", "python", ("-m","unittest","-v","test_verify_upstream"),
@@ -105,6 +116,12 @@ CHECKS = (
           ("composition.test.mjs","composition.mjs")),
     Check("pbr-presets", "core/pbr-studio-lab", "node", ("--test","presets.test.mjs"),
           ("presets.test.mjs","presets.mjs")),
+    Check("rig-motion", "core/rig-motion-lab", "node", ("--test","rig.test.mjs"),
+          ("rig.test.mjs","kinematics.mjs","rig.mjs","camera.mjs")),
+    Check("rig-detail", "core/rig-detail-lab", "node", ("--test","detail.test.mjs"),
+          ("detail.test.mjs","detail.mjs")),
+    Check("rig-refined-detail", "core/rig-detail-lab", "node", ("--test","refined-detail.test.mjs"),
+          ("refined-detail.test.mjs","refined-detail.mjs","detail.mjs")),
     Check("performance-fixture", "performance", "python", ("-m","unittest","-v","test_performance"),
           ("test_performance.py","shot_cache.py","raw_pipe.py"), isolated=True),
     Check("mesh-preflight", "performance/mesh-preflight", "python",
@@ -121,6 +138,12 @@ CHECKS = (
           ("receipt_adapter.py","test_receipt_adapter.py"), isolated=True),
     Check("storyboard-structure", "integration/storyboard-lab", "python",
           ("-m","unittest","-v","test_storyboard"), ("storyboard.py","test_storyboard.py"), isolated=True),
+    Check("hybrid-budget-dry-run-only", "integration/hybrid-inference-lab", "python",
+          ("-m","unittest","-v","test_hybrid_budget"),
+          ("hybrid_budget.py","test_hybrid_budget.py"), isolated=True),
+    Check("release-preflight", "integration/release-preflight", "python",
+          ("-m","unittest","-v","test_release_preflight"),
+          ("release_preflight.py","audit_clean.py","test_release_preflight.py")),
     Check("runner-negative", "integration", "python", ("-m","unittest","-v","test_check_all"),
           ("check_all.py","test_check_all.py")),
     Check("native-segment-reuse", "performance/segment-reuse", "python",
@@ -135,7 +158,8 @@ NATIVE_INPUTS = ("core/realism-lab/evidence/dot-realism-baseline.mp4",
                  "core/realism-lab/evidence/dot-realism-enhanced.mp4")
 GENERATED_EVIDENCE = ("performance/benchmark.json","performance/mesh-preflight/benchmark.json",
                       "integration/scene-planner/benchmark.json","integration/work-budget-lab/benchmark.json",
-                      "integration/receipt-planning-lab/benchmark.json")
+                      "integration/receipt-planning-lab/benchmark.json",
+                      "integration/hybrid-inference-lab/example-report.json")
 NATIVE_EVIDENCE = ("performance/segment-reuse/benchmark.json",
                    "performance/segment-reuse/native-A-then-B.mp4")
 PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
@@ -151,7 +175,12 @@ PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
     "integration/check-all-v6-native-result.json",
     "core/composition-lab/evidence.json","core/composition-lab/test-evidence.log",
     "integration/storyboard-lab/fixture.json","integration/storyboard-lab/fixture-result.json",
-    "integration/storyboard-lab/test-results.txt")
+    "integration/storyboard-lab/test-results.txt",
+    "integration/check-all-v7-result.json","integration/check-all-v7-native-result.json",
+    "integration/release-preflight/actual-snapshot-summary.json",
+    "integration/release-preflight/actual-clean-audit-summary.json",
+    "integration/release-preflight/actual-clean-proof-envelope.json",
+    "integration/release-preflight/test-results.txt")
 
 
 def digest(path):

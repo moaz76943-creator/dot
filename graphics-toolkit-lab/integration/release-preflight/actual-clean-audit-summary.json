@@ -1,0 +1,18 @@
+{
+  "status": "EXACT_SNAPSHOT_CHECKS_VERIFIED",
+  "snapshot_sha256": "3c428cfc326bf149f19e17142bb83c894d19978656041ca60c5a507b5b665758",
+  "source_commit": "95824fd5bacec94a0acb8d80690a5b7dafed1d37",
+  "publishable_snapshot_checks": true,
+  "publication_authorized": false,
+  "actual_clean_receipt_pin": "8becdd5ced89699d6926cf26a8cc3f1874f0ff67be1e76a3a6d3ff162f927e18",
+  "default_checks": 33,
+  "native_checks": 34,
+  "public_files": 420,
+  "audited_file_sha256": {
+    "public-manifest.json": "2edc5249738785494c1742279538f3754b2c037d0713d8d92e73f23fe870668a",
+    "default-report.json": "59c9cc03bde948d6dd33de2c3bac3bae84f2857480391058eb409204ca512e9c",
+    "native-report.json": "c8b11765a548c5a3b4dbd1147043559dc5d579162240042f7a7faacb5bdda5b1",
+    "clean-proof.json": "8becdd5ced89699d6926cf26a8cc3f1874f0ff67be1e76a3a6d3ff162f927e18"
+  },
+  "elapsed_seconds": 56.54187009599991
+}

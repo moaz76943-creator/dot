@@ -1,0 +1,8 @@
+import assert from 'node:assert/strict';import test from 'node:test';
+import {T} from '../src/studio.mjs';import {makeMechanism} from '../rig-motion-lab/rig.mjs';import {DOCKS,rigState} from '../rig-motion-lab/kinematics.mjs';
+import {repairDockCaps,expandedSweep,refinedEssential,planRefinedDetail,refinedCameraAt,verifyRefinedDetail} from './refined-detail.mjs';
+const scene=new T.Scene(),rig=makeMechanism(scene);repairDockCaps(rig);const plan=planRefinedDetail(rig);
+test('body ends at steel cap underside; original contact plane, load state retained',()=>{for(const p of Object.values(DOCKS)){const h=p[1]-.08,body=rig.group.children.find(o=>o.isMesh&&o.geometry.type==='CylinderGeometry'&&Math.abs(o.geometry.parameters.height-h)<1e-8&&Math.abs(o.position.x-p[0])<1e-8);assert.ok(Math.abs(body.position.y+body.scale.y*h/2-(h-.036))<1e-8)}assert.deepEqual(rig.seek(.5).position,rigState(.5).position)});
+test('expanded cyclorama keeps ground plane at y zero and extends sides/up',()=>{const s=expandedSweep(scene);assert.deepEqual(s.scale.toArray(),[4,4,2]);assert.equal(s.position.y,0)});
+test('refined essential exact vertex gate, no partial inactive dock across all 61 samples',()=>{const v=verifyRefinedDetail(rig,plan);assert.equal(v.pass,true);assert.equal(v.partialDockFrames,0);assert.equal(v.offscreenDockFrames,81);assert.ok(v.summary[1].heroMeanHeight>.35)});
+test('random-seek, wrist focus includes payload and camera pose stays frozen',()=>{const c=new T.PerspectiveCamera();refinedCameraAt(c,1.07,plan);const a=c.matrixWorld.elements.slice();refinedCameraAt(c,.17,plan);refinedCameraAt(c,1.07,plan);assert.deepEqual(c.matrixWorld.elements,a);assert.ok(refinedEssential(rig,32).includes(rig.payload));assert.ok(Object.isFrozen(plan.frames))});

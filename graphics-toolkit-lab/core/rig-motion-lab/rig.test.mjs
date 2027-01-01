@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';import test from 'node:test';
+import {T} from '../src/studio.mjs';
+import {SPEC,JOINTS,CLIPS,poseForClip,rigState,solveIK,worldWrist,DOCKS} from './kinematics.mjs';
+import {makeMechanism} from './rig.mjs';import {planRigCamera,verifyRigCamera} from './camera.mjs';
+const close=(a,b,e=1e-7)=>a.every((v,i)=>Math.abs(v-b[i])<e);
+test('named reusable clips and immutability',()=>{assert.ok(Object.isFrozen(CLIPS));assert.equal(Object.keys(CLIPS).length,6);assert.deepEqual(poseForClip('lift',.5),poseForClip('lift',.5));assert.throws(()=>poseForClip('other',.5))});
+test('all joint limits and workspace rejection',()=>{for(let i=0;i<=120;i++){const s=rigState(i/60);for(const[k,[lo,hi]]of Object.entries(JOINTS))assert.ok(s.joints[k]>=lo&&s.joints[k]<=hi)}assert.throws(()=>solveIK({yaw:-1,x:9,y:0}))});
+test('random seek exactly deterministic',()=>{const indices=[3,18,40,9,57,21,4,10,59,0];const a=indices.map(i=>rigState(i/30));indices.reverse();const b=indices.map(i=>rigState(i/30)).reverse();assert.deepEqual(a,b)});
+test('clip continuity and payload continuity',()=>{for(const t of [.13,.30,.72,1.34,1.78]){const a=rigState(t-1e-6),b=rigState(t+1e-6);assert.ok(close(Object.values(a.joints),Object.values(b.joints),1e-4));assert.ok(close(a.position,b.position,1e-4))}});
+test('payload only attached between pickup and placement, follows suction',()=>{assert.deepEqual(rigState(0).position,DOCKS.source);assert.deepEqual(rigState(2).position,DOCKS.destination);for(const t of [.35,.8,1.4]){const s=rigState(t),p=worldWrist(s.joints);assert.equal(s.held,true);assert.ok(close(s.position,[p[0],p[1]-SPEC.toolOffset-SPEC.payloadHeight/2,p[2]]))}});
+test('named hierarchy world wrist matches IK and is vertical',()=>{const scene=new T.Scene(),r=makeMechanism(scene);for(const t of [.1,.5,1.1,1.8]){const s=r.seek(t),p=r.joints.wrist.getWorldPosition(new T.Vector3()).toArray();assert.ok(close(p,worldWrist(s.joints)));assert.ok(Math.abs(s.joints.shoulder+s.joints.elbow+s.joints.wrist)<1e-8);for(const k of Object.keys(JOINTS))assert.equal(r.joints[k].name,k)}});
+test('shared camera and projected actual vertices stay inside crop',()=>{const r=makeMechanism(new T.Scene()),p=planRigCamera(r),v=verifyRigCamera(r,p);assert.equal(v.pass,true)});

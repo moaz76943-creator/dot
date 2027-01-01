@@ -1,0 +1,36 @@
+{
+  "scope": "actual read-only committed snapshot identity and static runner input closure; no clean execution certified here",
+  "source_commit": "95824fd5bacec94a0acb8d80690a5b7dafed1d37",
+  "snapshot_sha256": "3c428cfc326bf149f19e17142bb83c894d19978656041ca60c5a507b5b665758",
+  "manifest_file_sha256": "3d6d072d77107c505f68ab4fbb3188de6d5ab770c69d96cd547ab14aa458b803",
+  "public_files": 420,
+  "public_bytes": 16931495,
+  "excluded": [
+    "CHECKPOINT.json"
+  ],
+  "required_path_count": 118,
+  "default_check_groups": 33,
+  "native_check_groups": 34,
+  "staged_fixture_extra": [
+    "core/camera-visual-lab/adapter.mjs",
+    "core/realism-lab-v2/evidence/measurements.json",
+    "core/realism-lab/evidence/dot-realism-baseline.mp4",
+    "core/realism-lab/evidence/dot-realism-enhanced.mp4",
+    "core/realism-lab/evidence/measurements.json",
+    "integration/scene-contract.json",
+    "integration/work-budget-lab/work_budget.py",
+    "performance/raw_pipe.py",
+    "performance/shot_cache.py"
+  ],
+  "composition_log_tracked": {
+    "path": "core/composition-lab/test-evidence.log",
+    "mode": "100644",
+    "blob": "7211c6a94d7c6fc3e087e4f71b748814f1fdf51e",
+    "size": 832,
+    "sha256": "adfb9bae8e379073ed0b5d20de393d4862958d70fc1c2409af212f9eaf2348ed"
+  },
+  "missing_required_paths": [],
+  "elapsed_seconds": 0.2567032590013696,
+  "status": "MANIFEST_AND_CLOSURE_PASS_HOLD_NEW_EXACT_CLEAN_RECEIPT_PIN",
+  "publication_authorized": false
+}

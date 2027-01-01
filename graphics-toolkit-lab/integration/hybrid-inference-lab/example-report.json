@@ -1,0 +1,42 @@
+{
+  "state": "HOLD_NO_EXPLICIT_APPROVAL",
+  "scope": "HYPOTHETICAL_LOCAL_DRY_RUN_ONLY",
+  "batch_intent_sha256": "86ba1c455507e9086a221bdd4ceab3062cb48937c86942320e8f58242d7e3f10",
+  "currency": "USD",
+  "cap_cents": 500,
+  "optimistic_cents": 6,
+  "worst_cents": 24,
+  "remaining_cents_under_cap": 476,
+  "within_cap": true,
+  "approval_status": "HOLD_NO_EXPLICIT_APPROVAL",
+  "requests": [
+    {
+      "scene_id": "scene-001",
+      "content_sha256": "4ab44ef59398de359ff3d07e3dcaf14fab251fe0dcdd783952a6270ae8288be1",
+      "start_frame": 60,
+      "end_frame": 210,
+      "provider_id": "hypothetical-provider",
+      "price_quote_sha256": "c79085b40d129e5913457b1c7a2d2a4b10a1bd8de293a1b5b7330ceb62a527a6",
+      "optimistic_attempt": {
+        "usage_microusd": 44445,
+        "total_microusd": 54445,
+        "charged_ceiling_cents": 6,
+        "billed_ms": 80000
+      },
+      "worst_attempt": {
+        "usage_microusd": 66667,
+        "total_microusd": 76667,
+        "charged_ceiling_cents": 8,
+        "billed_ms": 120000
+      },
+      "worst_attempt_count": 3,
+      "optimistic_cents": 6,
+      "worst_cents": 24
+    }
+  ],
+  "actual_spend_cents": 0,
+  "dispatch_authorized": false,
+  "provider_api_calls": 0,
+  "gpu_execution": false,
+  "auto_refill": false
+}

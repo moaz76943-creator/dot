@@ -1,0 +1,9 @@
+import assert from 'node:assert/strict';import test from 'node:test';
+import {T} from '../src/studio.mjs';import {makeMechanism} from '../rig-motion-lab/rig.mjs';
+import {SHOTS,essentialMeshes,planDetail,detailCameraAt,verifyDetail} from './detail.mjs';
+const rig=makeMechanism(new T.Scene()),plan=planDetail(rig);
+test('three functional shots cover all 61 sample frames with no overlaps',()=>{assert.equal(plan.frames.length,61);for(let i=0;i<=60;i++)assert.equal(plan.frames[i].frame,i);assert.equal(SHOTS[0].first,0);assert.equal(SHOTS.at(-1).last,60);assert.ok(Object.isFrozen(plan.frames))});
+test('each shot uses a constant distance and no unplanned drift',()=>{for(const s of plan.shots){for(let f=s.first;f<=s.last;f++)assert.equal(plan.frames[f].distance,s.distance)}});
+test('random seek gives exact same camera projection',()=>{const c=new T.PerspectiveCamera();detailCameraAt(c,1.07,plan);const a=c.matrixWorld.elements.slice();detailCameraAt(c,.17,plan);detailCameraAt(c,1.07,plan);assert.deepEqual(c.matrixWorld.elements,a);assert.throws(()=>detailCameraAt(c,NaN,plan))});
+test('mid-shot focuses elbow and wrist plus payload, endpoint shots retain relevant dock',()=>{const mid=essentialMeshes(rig,SHOTS[1]),first=essentialMeshes(rig,SHOTS[0]),last=essentialMeshes(rig,SHOTS[2]);assert.ok(mid.includes(rig.payload));assert.ok(first.length>mid.length&&last.length>mid.length);assert.ok(first.includes(rig.payload)&&last.includes(rig.payload))});
+test('actual vertices in all 61 frames: essential safe and occupancy improvement recorded',()=>{const v=verifyDetail(rig,plan);assert.equal(v.pass,true);assert.ok(v.summary.every(s=>s.essentialClipped===0&&s.essentialUnsafe===0));assert.ok(v.summary.every(s=>s.detailMeanWidth>s.baselineMeanWidth&&s.detailMeanHeight>s.baselineMeanHeight));});

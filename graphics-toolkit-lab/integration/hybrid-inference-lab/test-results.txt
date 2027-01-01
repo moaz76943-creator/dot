@@ -1,0 +1,15 @@
+test_approval_scope_no_call_guarantee (test_hybrid_budget.TestDryRun.test_approval_scope_no_call_guarantee) ... ok
+test_bounded_payload_and_invalid_urls (test_hybrid_budget.TestDryRun.test_bounded_payload_and_invalid_urls) ... ok
+test_full_five_dollar_cap_and_overflow (test_hybrid_budget.TestDryRun.test_full_five_dollar_cap_and_overflow) ... ok
+test_gpu_quote_setup_and_failed_retry_math (test_hybrid_budget.TestDryRun.test_gpu_quote_setup_and_failed_retry_math) ... ok
+test_invalid_id_timeline_and_duplicate (test_hybrid_budget.TestDryRun.test_invalid_id_timeline_and_duplicate) ... ok
+test_output_duration_rounding_and_minimum (test_hybrid_budget.TestDryRun.test_output_duration_rounding_and_minimum) ... ok
+test_quote_and_approval_digest_changes_with_scope (test_hybrid_budget.TestDryRun.test_quote_and_approval_digest_changes_with_scope) ... ok
+test_retry_and_refill_rejected (test_hybrid_budget.TestDryRun.test_retry_and_refill_rejected) ... ok
+test_source_prompt_and_seed_bounds (test_hybrid_budget.TestDryRun.test_source_prompt_and_seed_bounds) ... ok
+test_unknown_rights_price_capability (test_hybrid_budget.TestDryRun.test_unknown_rights_price_capability) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.008s
+
+OK
