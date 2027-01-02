@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 16 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 17 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -182,3 +182,14 @@
 - uv المثبت 0.13.15: وجود الإصدار فقط؛ لا تأهيل وظائف.
 
 لا تُعمّم هاتان النتيجتان على كل وظائف الأدوات أو السرعة أو التوكنز أو المجانية الشاملة. لا درجات جودة رقمية.
+
+## مراجعة وثائق إضافية — وظائف وسائط محددة
+
+الإصدارات أدناه وسوم موثقة أو نسخة معلنة، وليست بصمات مصدر ثابتة. لا تشغيل أو تأهيل أو درجة جودة؛ الاختبارات المقترحة ليست نتائج.
+
+<a id="naptha-tesseract-js"></a>
+### naptha/tesseract.js — #864 (38,926 stars)
+- الوظيفة والمقارنة: Browser/Node portable WASM OCR for preview-side caption QA. Same underlying Tesseract recognition family, not improved recognition by default; native OCR already available. Docs say no PDF support and no core recognition changes. Only valuable if portable local UI needs independent OCR access without native install.
+- الإصدار والترخيص والمصادر: [v7.0.0](https://github.com/naptha/tesseract.js/releases/tag/v7.0.0), [Apache-2.0 repository](https://github.com/naptha/tesseract.js), WASM wrapper. Language packs, WASM binary, worker/local cache separate; verify each exact asset, do not auto-fetch from CDN.
+- اختبار مقترح: Same eight authorized caption crops including decimal punctuation, clipping, low contrast and small text against native Tesseract, compare exact words/CER and per-crop latency/RSS, deterministic worker reuse. No face/visual-semantic assessment; if native route suffices, no install.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
