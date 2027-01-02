@@ -11,6 +11,7 @@ Optional original source modules for flexible reel editing and studio work. Choo
 | `integration/segment-checkpoint` | Resume only verified, finalized native render segments; optional local probe | `python -B -m unittest -v test_segment_checkpoint` |
 | `integration/shot-beat-advisory` | Declared visible-information timing and unchanged view warning before render; not creative approval | `python -B -m unittest -v test_shot_beat` |
 | `integration/recurrence-advisory` | Bounded optional recurrence versus stagnation diagnosis; never clears a quality hold | `python -B -m unittest -v test_recurrence` |
+| `integration/annexb-join` | Optional strict-default H.264 source and complete decoded join receipt compatibility; no execution | `python -B -m unittest -v test_annexb_join` |
 | `core/macro-stage-lab` | Parameterized continuous backdrop geometry for a Three.js scene | `node --test cyclorama.test.mjs` |
 
 Run tests in each module's directory. Python modules are local-only; feature visibility, motion rehearsal and recurrence advice require a separately trusted NumPy installation. Other Python modules use the standard library. The studio geometry helper is dependency-free JavaScript and is intended for a separately verified renderer. No model API, publishing or package installation is performed by these tools. Read each module's limitations; synthetic tests are not proof of production quality or compatibility with an external editor. Retain original source and data, review real output independently, and keep credentials outside the repository.
