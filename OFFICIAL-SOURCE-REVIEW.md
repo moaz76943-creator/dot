@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 55 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 59 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -487,3 +487,47 @@
 - اختبار مقترح غير منفذ: Synthetic 10MB staged package with 20 duplicate files, two changed files, and manifest; make two local snapshots in a fresh bounded directory, restore each separately; require all SHA exactly, no unexpected files, source unchanged, measure actual incremental bytes/time and compare ZIP baseline. Prohibit prune. Encryption password only ephemeral synthetic; archive independent recovery plan before real use.
 - المصادر الرسمية: [official source 1](https://github.com/kopia/kopia) · [official source 2](https://kopia.io/docs/)
 - الحالة: HOLD؛ CONDITIONAL_LOCAL_RESTORE_TEST_ONLY؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — فهرسة الوسائط، التشخيص والطباعة
+
+هذه مراجعة الوثائق فقط؛ جميع الأدوات الجديدة HOLD حتى اختبار معزول مستقل، بلا تثبيت أو تشغيل أو درجة رقمية.
+
+<a id="googlechromelabs-squoosh"></a>
+### GoogleChromeLabs/squoosh — #1665 (26,352 stars)
+- المصدر والإصدار: dev branch; no GitHub releases found; commit not pinned؛ Apache-2.0 dev root; exact WASM codecs and commit not pinned.
+- الوظيفة: مقارنة بصرية side-by-side للضغط على still assets قبل إدخالها إلى video؛ ليس encoder فيديو ولا بديل master/FFmpeg أو Sharp.
+- الحدود: واجهة browser، بناء Node وWASM؛ docs تقول ضغط الصورة محلي لكن ترسل analytics تشمل الحجم قبل/بعد. لا نعالج صور المستخدم في hosted site. لا pin ولا تدقيق تراخيص codecs؛ تشغيل/دمج HOLD.
+- اختبار مقترح غير منفذ: 6 صور اصطناعية 512×512 (gradient/text edges/alpha/texture)؛ قارن WebP عند الحجم نفسه مع Sharp، SSIM/شفافية/hash الأبعاد وزمن encode ووضع offline بعد إعداد مصرح. فشل إذا لم تحافظ على alpha أو حواف الكابشن.
+- القرار: HOLD، القيمة فقط واجهة A/B مرئية محلية. أدواتنا الحالية تؤدي الضغط الحتمي؛ لا اعتماد بلا تفوق.
+- المصادر الرسمية: [official source 1](https://github.com/GoogleChromeLabs/squoosh/releases) · [official source 2](https://github.com/GoogleChromeLabs/squoosh/blob/dev/LICENSE) · [official source 3](https://github.com/GoogleChromeLabs/squoosh/blob/dev/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="brendangregg-flamegraph"></a>
+### brendangregg/FlameGraph — #2476 (19,901 stars)
+- المصدر والإصدار: v1.0 (2017 tag)؛ CDDL-1.0 for flamegraph.pl, source header and full docs license verified.
+- الوظيفة: أفضل مرشح بسيط هذه الجولة: تحويل عينات call stack موجودة إلى SVG تشخيص تراكمي. يكمل py-spy وقياس الوقت ولا يجمع عينات جديدة أو يقيس GPU وحده.
+- الحدود: Perl ومتصفح محلي؛ لا API مدفوع. CDDL ملفي copyleft؛ استعمال خارجي فقط، لا نسخ إلى المنتج. المصدر يذكر ألوان عشوائية افتراضياً؛ ثبّت ألوان الوظائف في أي تجربة حتمية؛ الرسم ليس تسلسل زمني. لا stack حقيقي أو مسارات حساسة.
+- اختبار مقترح غير منفذ: ملف folded-stack اصطناعي 100 عينة، 70 decode و30 compose؛ الرسم يظهر النسب نفسها بعد تغيير ترتيب الإدخال، مع تحقق من label/count/width، وثبات الرسم عند اختيار hash؛ لا قياس سرعة حقيقي من هذه العينة.
+- القرار: عند توفر عينات profiler معروفة؛ أسهل من إضافة profiler ثانٍ. افحص إصداراً حديثاً ثابتاً قبل تفعيل إنتاجي، الإصدار المدروس قديم.
+- المصادر الرسمية: [official source 1](https://github.com/brendangregg/FlameGraph/releases/tag/v1.0) · [official source 2](https://github.com/brendangregg/FlameGraph/blob/v1.0/README.md) · [official source 3](https://github.com/brendangregg/FlameGraph/blob/v1.0/flamegraph.pl) · [official source 4](https://github.com/brendangregg/FlameGraph/blob/v1.0/docs/cddl1.txt)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="adobe-fonts-source-han-sans"></a>
+### adobe-fonts/source-han-sans — #2884 (17,658 stars)
+- المصدر والإصدار: 2.005R؛ OFL-1.1 exact tagged font and CID-source license.
+- الوظيفة: مصدر fallback لحروف CJK (صيني/ياباني/كوري) فقط إذا جاء عمل لغوي مرخص لاحقاً. ليس خط عربي أو تحسين كابشن إنجليزي تلقائي، ولا سبب لتغيير Roboto المعتمد.
+- الحدود: OTF/OTC/subset/variable؛ اختر subset للغة والوزن المطلوب فقط بدل ملفات متعددة ثقيلة؛ يحتاج renderer يدعم الصيغة وlanguage tags للـlocl. OFL يسمح الاستخدام مع التزامات font redistribution؛ لا بيع الخط وحده. لا تنزيل أو تجريب ولا افتراض أن contrast يتحسن بالخط.
+- اختبار مقترح غير منفذ: نصوص اصطناعية قصيرة تشمل اليابانية والصينية والكورية مع رموز مشتركة؛ render على 94px، لا tofu ولا clipping، افحص glyph حسب locale وقياس عرض/contrast في مشهد فاتح وداكن. لا تستخدم لقناة English-only.
+- القرار: P3/HOLD حتى حاجة متعددة اللغات حقيقية؛ لا تغيير الإنتاج الحالي.
+- المصادر الرسمية: [official source 1](https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R) · [official source 2](https://github.com/adobe-fonts/source-han-sans/blob/2.005R/LICENSE.txt) · [official source 3](https://github.com/adobe-fonts/source-han-sans/blob/2.005R/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="wolfpld-tracy"></a>
+### wolfpld/tracy — #2964 (17,367 stars)
+- المصدر والإصدار: v0.15.1؛ BSD-3-Clause root source tag; dependency closure unverified.
+- الوظيفة: قياس CPU zones وتوقيت إطار لمحرك native، وتمييز allocations/locks؛ قيمته فقط إذا ظهر اختناق C/C++ غير مكشوف بقياسات Python.
+- الحدود: محلي مفتوح، لكن instrumented client + capture/viewer وتهيئة build. يدعم CPU مستقلاً عن GPU، لا يعني أن GPU viewer قابل للتشغيل على CPU headless، ويضم remote telemetry. لا اتصال خارج المضيف، لا تعديل renderer جاهز أو attach، لا تشغيل على الهاتف.
+- اختبار مقترح غير منفذ: برنامج C++ اصطناعي صغير يعيّن منطقتين ثابتتي التكرار: decode/cache. قارِن median/p95 مع timer بلا instrumentation، واختبر overhead <=5% هدف مقترح ووجود zone counts؛ لا دمج إذا لم يفسر اختناقاً جديداً.
+- القرار: P2/HOLD: فقط إذا أثبت profiler الحالي اختناقاً native، لا إضافة مكررة.
+- المصادر الرسمية: [official source 1](https://github.com/wolfpld/tracy/releases/tag/v0.15.1) · [official source 2](https://github.com/wolfpld/tracy/blob/v0.15.1/LICENSE) · [official source 3](https://github.com/wolfpld/tracy/blob/v0.15.1/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
