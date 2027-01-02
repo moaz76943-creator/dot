@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 63 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 66 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -574,4 +574,38 @@
 - اختبار مقترح غير منفذ: 6 بطاقات اختبار اصطناعية تشمل 1/2-line English 94px، decimal، سطر طويل، وArabic RTL للتوثيق المستقبلي فقط. rasterize بأداة ثابتة محلية لاحقاً؛ قارن bounding box وclipping والنص مع Chromium/libass المرجعي. ارفض اختلافات القياس >2px أو فقد glyph؛ لا تغيير الكابشن الفعلي حتى proof متوافق.
 - القرار: P2/HOLD لمعاينة ثابتة فقط إذا خفض وقت اكتشاف قص النص؛ لا وضع عربي بالقناة الإنجليزية، لا استبدال libass.
 - المصادر الرسمية: [official source 1](https://github.com/vercel/satori/releases/tag/0.67.2) · [official source 2](https://github.com/vercel/satori/blob/0.67.2/LICENSE) · [official source 3](https://github.com/vercel/satori/blob/0.67.2/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — محاذاة الصوت والنقل المحلي ومعالجة الصور المحمولة
+
+هذه مراجعة الوثائق فقط؛ جميع الأدوات الجديدة HOLD حتى اختبار معزول مستقل، بلا تثبيت أو تشغيل أو درجة رقمية.
+
+<a id="modelscope-funasr"></a>
+### modelscope/FunASR — #2247 (21,555 stars)
+- المصدر والإصدار: v1.5.0; SenseVoiceSmall model card at a59927a2bd8c75ef9d2d76c3bf4c8dd6a00badd7؛ MIT exact toolkit tag; SenseVoiceSmall custom MODEL_LICENSE v1.1, not MIT/OSI; exact commercial usage approval unestablished.
+- الوظيفة: بديل لتدقيق ASR متعدد اللغات على CPU، وليس ضمان word boundaries. الوثائق تفرق وحدات alignment/character/subword/word، وتعتمد timestamp على checkpoint. قد يفيد مستقلاً إذا أخفق ASR الحالي، ولا حاجة لإضافة مشغل صوت ثانٍ في كل ريلز.
+- الحدود: Python/native dependencies، وثائق CPU موجودة لكن لا ذاكرة/زمن مقاس. ModelScope/HF لا تعني تشغيل خدمة مجانية. اتفاقية النموذج المخصصة تنص على الإسناد وقيود السلوك وإنهاء الترخيص ولغة reference/learning؛ لا نعتبرها رخصة استخدام تجاري حر. لا تحميل نموذج أو remote code، لا token ولا diarization أو TTS.
+- اختبار مقترح غير منفذ: لو ظهر لاحقاً نموذج إنجليزي محلي صغير برخصة مناسبة وtimestamp مثبت، قارن نفس 3 مقاطع Sherpa المملوكة مع WER وtimestamp errors وCPU RSS، انسخ وحدات التوقيت المتاحة فقط واختبر فشل غيابها. لا تستعمل MODEL_LICENSE الخاص في المنتج.
+- القرار: HOLD/exclude SenseVoice الحالي لعدم تلبية OSS التجاري الواضح؛ الأهم Sherpa. لا بديل غير مرخص.
+- المصادر الرسمية: [official source 1](https://github.com/modelscope/FunASR/releases/tag/v1.5.0) · [official source 2](https://github.com/modelscope/FunASR/blob/v1.5.0/LICENSE) · [official source 3](https://github.com/modelscope/FunASR/blob/v1.5.0/MODEL_LICENSE) · [official source 4](https://github.com/modelscope/FunASR/blob/v1.5.0/docs/model_selection.md) · [official source 5](https://github.com/modelscope/FunASR/blob/v1.5.0/docs/python_api.md) · [official source 6](https://huggingface.co/FunAudioLLM/SenseVoiceSmall/blob/a59927a2bd8c75ef9d2d76c3bf4c8dd6a00badd7/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="k2-fsa-sherpa-onnx"></a>
+### k2-fsa/sherpa-onnx — #3015 (17,095 stars)
+- المصدر والإصدار: v2.0.4; english-mfa-v3.1.0 acoustic + English (US) MFA dictionary v3.1.0؛ Apache-2.0 exact toolkit tag; upstream acoustic and dictionary CC BY 4.0 per exact official cards; repack and example WAV rights not inspected.
+- الوظيفة: الأهم: Forced alignment صوت ونص معروف فعلياً، لا تخمين ASR ثم توزيع كلمات؛ GMM/MFA يصدر TextGrid بفواصل الكلمات والفونيمات، يدعم >=2.0.2. استخدامه كدليل مستقل على توقيت Kokoro، وليس تغيير صوت أو إلغاء الفحص الحالي.
+- الحدود: مسارات C++/CLI/Python/Android/web موثقة؛ inference محلي دون خدمة/GPU لازم، والـ10ms frame grid لا تعني دقة 10ms. قاموس v3.1.0 الأساسي نحو 42 ألف كلمة و43 ألف سطر، مقابل 95 ألف كلمة في v3.0.0 وفق المصدر. تحذير محدد من الدليل: FaLexicon يتجاهل المفاتيح الرقمية، لذا 12.5 يجب أن يُطابق عبر النص الملفوظ twelve point five مع خريطة حتمية إلى ذرة الكابشن الأصلية؛ لا تمرير OOV أو وقت مفقود. OOV والتطبيع والنطق غير المعتاد قد تفشل؛ لا forced pass مع نص خاطئ. القاموس والنموذج CC BY يتطلبان الإسناد؛ لا ترخيص مثبت للـWAV التجريبي المضمّن، استبعده. الـlexicon المجمّع يضم قائمة إضافية lexicon-en-us.txt؛ راجع مصدرها ورخصتها في الأرشيف قبل التوزيع. الحجم الموثق للذاكرة غير متاح في الصفحات المفتوحة؛ حجم archive/hash غير متحقق، لا تقدير. البيئة الحالية ONNX runtime غير متاح بحسب تقرير التشغيل؛ لا تثبيت ولا retry لأي ملف مرفوض. قبل أي تنزيل منفصل تحقق archive hash/size/تكوين/رخص، لا تشغّل installer أو auto-download. الواجهة Android ليست إذن تثبيت على هاتف المستخدم.
+- اختبار مقترح غير منفذ: 3 مقاطع 10–15s fixture لصوت Kokoro المملوك (كلمات عادية، decimal 12.5، تكرار كلمتين/وقفات) مع word boundaries مرجعية مستقلة يراجعها بشر أو محرر. قارن مع faster-whisper المثبت: WER مرجعي منفصل، absolute onset/end median/p95، نسبة <=180ms، OOV وفواصل الصمت، زمن CPU/peak RSS. احتفظ بـ12.5 ذرة مستقلة بعد ربط كلماتها الثلاث الملفوظة؛ مقطع بنص خاطئ عمدًا يجب ألا يمر بوابة تطابق ASR حتى لو فرض aligner حدوداً. اشترط عدم فقد الكلمات/decimal ونتيجة محسنة قابلة لتكرار.
+- القرار: P1 أقوى مرشح للاختبار المصرح لاحقاً: يلائم نصنا المعروف ويضيف مستقلاً عن ASR. HOLD التنفيذ حتى تحقق الأرشيف والنموذج، لا ادعاء جاهزية أو دقة.
+- المصادر الرسمية: [official source 1](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.4) · [official source 2](https://github.com/k2-fsa/sherpa-onnx/blob/v2.0.4/LICENSE) · [official source 3](https://github.com/k2-fsa/sherpa-onnx/blob/v2.0.4/scripts/mfa/README.md) · [official source 4](https://k2-fsa.github.io/sherpa/onnx/forced-alignment/models.html) · [official source 5](https://k2-fsa.github.io/sherpa/onnx/forced-alignment/python-api.html) · [official source 6](https://github.com/k2-fsa/sherpa-onnx/blob/v2.0.4/python-api-examples/forced-alignment-english.py) · [official source 7](https://github.com/k2-fsa/sherpa-onnx/releases/tag/fa-models) · [official source 8](https://mfa-models.readthedocs.io/en/latest/acoustic/English/English%20MFA%20acoustic%20model%20v3_1_0.html) · [official source 9](https://mfa-models.readthedocs.io/en/latest/dictionary/English/English%20MFA%20dictionary%20v3_1_0.html)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="t8rin-imagetoolbox"></a>
+### T8RIN/ImageToolbox — #3186 (16,420 stars)
+- المصدر والإصدار: 4.3.1؛ Apache-2.0 exact root source tag; model, codecs, build variants and optional modules separate unverified.
+- الوظيفة: معاينة وإعداد صور محلية على الهاتف Android: قص دقيق، تصغير/تحويل format، قراءة/إزالة EXIF في نسخة مشاركة (ليس master)، إمكانية مراجعة alpha وألوان قبل الإرسال إلى مكتبة المستخدم. منفصل عن محرر الفيديو أو إعادة توزيع مصادر الصور.
+- الحدود: Android APK، المؤلف يقول التطبيق مجاني؛ no mandatory paid UI claim خارج وثائقه. الميزات العادية محلية حسب العملية، لا افتراض offline الكل، README يتضمن تحميل صور/نماذج وشبكة وخيارات AI كثيرة (حقوق منفصلة)، لا استخدامها أو تحميلها. لا model rights مثبتة، لا GPU/زمن الهاتف مقاس، لا install أو صلاحية على هاتف حقيقي.
+- اختبار مقترح غير منفذ: إذا طلب المستخدم لاحقاً تجربة مصرح بها: 4 صور اصطناعية لهاتف اختبار دون بيانات شخصية: PNG بalpha، شبكة خطوط، JPEG بEXIF وهمي، WebP. قص 256/512 ونسخة حذف EXIF فقط، تحقق الأبعاد/opacity/ICC إذا وجد وSHA للـmaster لم يتغير، قارن Sharp/FFmpeg؛ اختبر offline دون network.
+- القرار: P2 مفيد كأداة يدويّة للمستخدم على هاتف، لا جزء من خط الإنتاج أو أداة لتعديل الصور الأصلية. لا AI model ضمن نطاق.
+- المصادر الرسمية: [official source 1](https://github.com/T8RIN/ImageToolbox/releases/tag/4.3.1) · [official source 2](https://github.com/T8RIN/ImageToolbox/blob/4.3.1/LICENSE) · [official source 3](https://github.com/T8RIN/ImageToolbox/blob/4.3.1/README.md)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
