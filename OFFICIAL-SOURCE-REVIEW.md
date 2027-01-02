@@ -1,0 +1,184 @@
+# مراجعة المصادر الرسمية — 16 أداة من الألف + مراجعة إصدار مستقلة
+
+هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
+
+<a id="paddlepaddle-paddleocr"></a>
+## PaddlePaddle/PaddleOCR — #173 (95,289 stars)
+- الوظيفة: Image/document OCR. قراءة النصوص في اللقطات والمستندات؛ الأوزان والسرعة والدقة على CPU تحتاج مراجعة.
+- ترخيص الوثائق: Apache-2.0 code; model/runtime rights separate.
+- الإصدار الموثق: v3.7.0 ([المصدر](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.7.0))
+- المرجع: b03f46425e8ff4442b268ce449e3eef758146cd4
+- ملاءمة CPU: CPU routes documented; performance unmeasured.
+- المصادر: [وثيقة عامة 1](https://github.com/PaddlePaddle/PaddleOCR), [وثيقة عامة 2](https://github.com/PaddlePaddle/PaddleOCR/blob/main/LICENSE)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="astral-sh-uv"></a>
+## astral-sh/uv — #176 (94,193 stars)
+- الوظيفة: Python environment and dependency locking. قفل بيئة Python؛ التنزيل والتثبيت يحتاجان مراجعة التبعيات ولا يُشغّلان تلقائياً.
+- ترخيص الوثائق: MIT OR Apache-2.0.
+- الإصدار الموثق: 0.14.0 ([المصدر](https://github.com/astral-sh/uv/releases/tag/0.14.0))
+- المرجع: 5fa93ac02c84eea0a6dd6eb672562b94d79a75a6
+- ملاءمة CPU: Local CPU environment manager; offline requires existing cache.
+- المصادر: [وثيقة عامة 1](https://github.com/astral-sh/uv/blob/main/docs/reference/policies/license.md), [وثيقة عامة 2](https://docs.astral.sh/uv/concepts/projects/sync/)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="rtk-ai-rtk"></a>
+## rtk-ai/rtk — #187 (92,175 stars)
+- الوظيفة: OSS shell-output summarization (edition-specific). مراجعة إصدار OSS فقط؛ النسخة الافتراضية والوسيط BUSL وليسا معتمدين، ولا دليل على توفير حصة فعلية.
+- ترخيص الوثائق: rtk-oss Apache-2.0; default/proxy BUSL-1.1.
+- الإصدار الموثق: v1.4.0 ([المصدر](https://github.com/rtk-ai/rtk/tree/53db0fe8254ac6589b4c7f8ff8e4d00b880a3a56))
+- المرجع: 53db0fe8254ac6589b4c7f8ff8e4d00b880a3a56
+- ملاءمة CPU: Local OSS output filter; no proxy, hook or runtime test.
+- المصادر: [وثيقة عامة 1](https://github.com/rtk-ai/rtk/blob/53db0fe8254ac6589b4c7f8ff8e4d00b880a3a56/docs/guide/resources/editions.md)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="storytold-photocraft"></a>
+## storytold/photocraft — #206 (87,360 stars)
+- الوظيفة: Layered raster editing and alpha masks. تحرير طبقات ومقاطع Alpha؛ نسخة مبكرة وحقوق الخطوط والأصول منفصلة.
+- ترخيص الوثائق: MIT OR Apache-2.0 as documented; assets separate.
+- الإصدار الموثق: v0.25.0 ([المصدر](https://github.com/storytold/photocraft/releases/tag/v0.25.0))
+- المرجع: ce1b4ec6683c161b9686fd20ccd735539a729eaa
+- ملاءمة CPU: Local raster path; CPU throughput unknown.
+- المصادر: [وثيقة عامة 1](https://github.com/storytold/photocraft#license-and-credits)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="colbymchenry-codegraph"></a>
+## colbymchenry/codegraph — #244 (81,652 stars)
+- الوظيفة: Local code dependency graph. فهرسة العلاقات البرمجية؛ يلزم عزل الشبكة ومراجعة القياس والتثبيت.
+- ترخيص الوثائق: MIT.
+- الإصدار الموثق: v1.6.7 ([المصدر](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7))
+- المرجع: بصمة commit غير مثبتة
+- ملاءمة CPU: Local CPU indexing documented; background connectivity requires review.
+- المصادر: [وثيقة عامة 1](https://github.com/colbymchenry/codegraph/blob/v1.6.7/LICENSE), [وثيقة عامة 2](https://github.com/colbymchenry/codegraph/blob/v1.6.7/README.md), [وثيقة عامة 3](https://github.com/colbymchenry/codegraph/blob/v1.6.7/TELEMETRY.md)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="nektos-act"></a>
+## nektos/act — #302 (73,090 stars)
+- الوظيفة: Local GitHub Actions workflow simulation. محاكاة CI محلياً عبر Docker؛ تحتاج صوراً معتمدة وعزلاً ولا تطابق الخدمة تماماً.
+- ترخيص الوثائق: MIT.
+- الإصدار الموثق: v0.2.99 ([المصدر](https://github.com/nektos/act/releases/tag/v0.2.99))
+- المرجع: بصمة commit غير مثبتة
+- ملاءمة CPU: Docker/runtime resources required.
+- المصادر: [وثيقة عامة 1](https://github.com/nektos/act/blob/main/README.md)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="burntsushi-ripgrep"></a>
+## BurntSushi/ripgrep — #317 (71,512 stars)
+- الوظيفة: Local text search. بحث محلي في النصوص مع حدود ملفات ومخرجات؛ ليس توفير توكنز مثبتاً.
+- ترخيص الوثائق: MIT OR Unlicense.
+- الإصدار الموثق: 16.0.0 ([المصدر](https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0))
+- المرجع: بصمة commit غير مثبتة
+- ملاءمة CPU: CPU local search documented; no runtime proof.
+- المصادر: [وثيقة عامة 1](https://github.com/BurntSushi/ripgrep/blob/16.0.0/README.md)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="facebookresearch-segment-anything"></a>
+## facebookresearch/segment-anything — #482 (55,332 stars)
+- الوظيفة: One-time image subject segmentation. فصل العنصر عن الخلفية؛ حقوق الأوزان وكلفة CPU تحتاج فحصاً منفصلاً.
+- ترخيص الوثائق: Apache-2.0 code; weights/data separate.
+- الإصدار الموثق: UNKNOWN؛ غير مثبت
+- المرجع: بصمة commit غير مثبتة
+- ملاءمة CPU: CPU encoder cost unknown; ONNX decoder only.
+- المصادر: [وثيقة عامة 1](https://github.com/facebookresearch/segment-anything), [وثيقة عامة 2](https://github.com/facebookresearch/segment-anything/blob/main/LICENSE)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="astral-sh-ruff"></a>
+## astral-sh/ruff — #518 (52,423 stars)
+- الوظيفة: Python static lint. فحص أخطاء Python بلا تشغيل المشروع؛ لا يعوّض اختبار السلوك.
+- ترخيص الوثائق: MIT.
+- الإصدار الموثق: 0.17.8 ([المصدر](https://github.com/astral-sh/ruff/releases/tag/0.17.8))
+- المرجع: 9c57bfb5156c57d704518ceee4fbbc39545a5ace
+- ملاءمة CPU: Local static CPU analysis documented.
+- المصادر: [وثيقة عامة 1](https://github.com/astral-sh/ruff/blob/0.17.8/README.md)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="roboflow-supervision"></a>
+## roboflow/supervision — #519 (52,402 stars)
+- الوظيفة: Mask and tracking QA utilities. قياس الأقنعة وتتبع العناصر؛ الأداة لا تثبت صحة كاشف أو ترخيص أوزانه.
+- ترخيص الوثائق: MIT code metadata; detector rights separate.
+- الإصدار الموثق: 0.34.4 ([المصدر](https://github.com/roboflow/supervision/releases/tag/0.34.4))
+- المرجع: c8f18c0 (short reference only)
+- ملاءمة CPU: Model-agnostic CPU metrics possible; dependencies untested.
+- المصادر: [وثيقة عامة 1](https://github.com/roboflow/supervision)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="mifi-lossless-cut"></a>
+## mifi/lossless-cut — #602 (47,904 stars)
+- الوظيفة: Source-span review and EDL editing. مراجعة مقاطع المصدر والقص؛ النسخ دون ترميز ليس مضمون الدقة لكل إطار.
+- ترخيص الوثائق: GPL-2.0 metadata; standalone obligations.
+- الإصدار الموثق: v3.70.2 ([المصدر](https://github.com/mifi/lossless-cut/releases/tag/v3.70.2))
+- المرجع: 2610284 (short reference only)
+- ملاءمة CPU: GUI/FFmpeg dependencies; headless speed unknown.
+- المصادر: [وثيقة عامة 1](https://github.com/mifi/lossless-cut)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="wrong-nebula-sculta"></a>
+## wrong-nebula/sculta — #708 (43,749 stars)
+- الوظيفة: Rust B-rep modeling / GLB export. تشكيل هندسة CAD ومسار GLB؛ التصدير والتبعيات ومسار CPU غير مثبتة بالتشغيل.
+- ترخيص الوثائق: MIT metadata and upstream license reviewed.
+- الإصدار الموثق: UNKNOWN؛ غير مثبت
+- المرجع: بصمة commit غير مثبتة
+- ملاءمة CPU: Headless CPU route not tested.
+- المصادر: [وثيقة عامة 1](https://github.com/wrong-nebula/sculta), [وثيقة عامة 2](https://github.com/wrong-nebula/sculta/blob/main/LICENSE)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="koalaman-shellcheck"></a>
+## koalaman/shellcheck — #806 (40,704 stars)
+- الوظيفة: Shell script static lint. فحص النصوص دون تشغيلها؛ أداة مستقلة GPL تحتاج مراجعة الالتزامات.
+- ترخيص الوثائق: GPLv3 (standalone review).
+- الإصدار الموثق: v0.12.0 ([المصدر](https://github.com/koalaman/shellcheck/releases/tag/v0.12.0))
+- المرجع: بصمة commit غير مثبتة
+- ملاءمة CPU: Local standalone CPU analysis.
+- المصادر: [وثيقة عامة 1](https://github.com/koalaman/shellcheck/blob/v0.12.0/README.md)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="xinntao-real-esrgan"></a>
+## xinntao/Real-ESRGAN — #882 (38,568 stars)
+- الوظيفة: Conditional image restoration/upscaling. رفع دقة الصور بشروط؛ التفاصيل المختلقة عيب، ومسار GPU المحمول لا يثبت أداء CPU.
+- ترخيص الوثائق: BSD-3-Clause code metadata; weights separate.
+- الإصدار الموثق: v0.3.0 ([المصدر](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0))
+- المرجع: fa4c8a03ae3dbc9ea6ed471a6ab5da94ac15c2ea
+- ملاءمة CPU: Portable Vulkan GPU path; CPU performance unknown.
+- المصادر: [وثيقة عامة 1](https://github.com/xinntao/Real-ESRGAN)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="casey-just"></a>
+## casey/just — #939 (37,277 stars)
+- الوظيفة: Named local task runner. تبسيط الأوامر المعروفة؛ الوصفات قد تشغّل أوامر ويجب فحصها.
+- ترخيص الوثائق: CC0.
+- الإصدار الموثق: 1.60.0 ([المصدر](https://github.com/casey/just/releases/tag/1.60.0))
+- المرجع: بصمة commit غير مثبتة
+- ملاءمة CPU: Local task runner; recipe-dependent compute.
+- المصادر: [وثيقة عامة 1](https://github.com/casey/just/blob/1.60.0/LICENSE)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="freecad-freecad"></a>
+## FreeCAD/FreeCAD — #940 (37,251 stars)
+- الوظيفة: CAD/B-rep product geometry. هندسة CAD للمجسمات الدقيقة؛ مسار CPU بلا واجهة رسومية يحتاج اختباراً والتزامات LGPL.
+- ترخيص الوثائق: LGPL metadata; verify component obligations.
+- الإصدار الموثق: 26.3 ([المصدر](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3))
+- المرجع: bdfd04f951df2520c80ef7229a83e37b1d89d4a2
+- ملاءمة CPU: CPU tessellation plausible; headless Qt not verified.
+- المصادر: [وثيقة عامة 1](https://github.com/FreeCAD/FreeCAD), [وثيقة عامة 2](https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+<a id="jqlang-jq"></a>
+## jqlang/jq — #967 (36,612 stars)
+- الوظيفة: Structured JSON output filtering. تلخيص JSON للعرض؛ لا يبدّل حقيقة البوابات والترخيص يشمل مكونات إضافية.
+- ترخيص الوثائق: MIT code; distribution components differ.
+- الإصدار الموثق: jq-1.8.2 ([المصدر](https://github.com/jqlang/jq/releases/tag/jq-1.8.2))
+- المرجع: بصمة commit غير مثبتة
+- ملاءمة CPU: Local CPU JSON processor.
+- المصادر: [وثيقة عامة 1](https://github.com/jqlang/jq/blob/jq-1.8.2/README.md)
+- التشغيل والكلفة الفعلية: غير متحققين. لا اعتماد تلقائياً.
+
+## أدوات خارج ترتيب الألف — سياق منفصل
+- OpenTimelineIO 0.18.1: تبادل التايملاين، لا رندر أو محرر كامل؛ Apache-2.0، [المصدر المثبت](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/tree/44236713c1db295a6ffc66189ae98dbdfd0cb9c4)، [الترخيص](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/LICENSE.txt). غير مثبت التشغيل هنا ولا تحوّل الكابشن/المؤثرات تلقائياً.
+- RTK أعلاه ضمن الألف، لكن توثيق إصدار OSS منفصل عن مراجعة الـ16 الأساسية. رخصة النسخة الافتراضية/الوسيط مختلفة؛ لا ضمان مجاني لكل نسخة.
+
+## نتائج محدودة لوظيفتين محليتين
+- ripgrep المثبت 15.2.0: نجح اختبار اصطناعي في 16 مطابقة حرفية؛ تطابق الناتج مع المرجع. يختلف عن الإصدار الأحدث الموثق أعلاه.
+- jq المثبت 1.7: نجح اختبار اصطناعي لاستخراج الحالة HOLD والعدد وحالة الخروج والخطأ، مع تطابق الناتج بالمرجع وعدم تغيير المدخل الأصلي. يختلف عن الإصدار الموثق أعلاه.
+- uv المثبت 0.13.15: وجود الإصدار فقط؛ لا تأهيل وظائف.
+
+لا تُعمّم هاتان النتيجتان على كل وظائف الأدوات أو السرعة أو التوكنز أو المجانية الشاملة. لا درجات جودة رقمية.
