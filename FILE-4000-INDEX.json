@@ -15,12 +15,12 @@
     "KNOWN_REVIEW_ONLY": 61
   },
   "actual_verified_free_use_count": 0,
-  "focused_official_docs_reviewed": 71,
+  "focused_official_docs_reviewed": 74,
   "data_files": [
     {
       "path": "data/repos-1001-2000.json",
       "rows": 1000,
-      "sha256": "7f9169ac294598d8da8d28f43b7286bd8fa14a0bfc0ede7c71563de2e39d8daf"
+      "sha256": "2f5738cc8f81b3c8aadd46e8eb431e88a12ca1f4db5c242c96d0821c3f041aad"
     },
     {
       "path": "data/repos-2001-3000.json",
@@ -30,7 +30,7 @@
     {
       "path": "data/repos-3001-4000.json",
       "rows": 1000,
-      "sha256": "00062dd9ff8703f798fb411926fd993ebfc5f66e9d71aa11add7b93fd41c1e17"
+      "sha256": "2c0109ba976b5ef6224fffeea325cc88109ffbfa9a3f4aa9e9e6db8ee1c47308"
     },
     {
       "path": "data/repos-4001-5000.json",
@@ -38,6 +38,6 @@
       "sha256": "d0bba3d18f98c4d6cce66e19a48df3e482d804de24783a180d7af8eab8ea4877"
     }
   ],
-  "focused_docs_reviewed_known_comparators": 13,
-  "focused_docs_reviewed_runtime_hold": 71
+  "focused_docs_reviewed_known_comparators": 14,
+  "focused_docs_reviewed_runtime_hold": 74
 }

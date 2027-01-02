@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 71 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 74 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -666,4 +666,41 @@
 - اختبار مقترح غير منفذ: 6 stills اصطناعية 512px (dark metal, matte ceramic, diffuse fabric, gradient, highlight clipping, alpha mask)؛ طبق grade محدود A/B غير مدمر وحفظ bytes الأصل، افحص clipping/halo/ΔE patches/alpha وثبات الناتج من CLI CPU المتوقع. قارن أداة التدرج الحالية أو Darktable؛ لا زيادة build overhead إذا لم تظهر فائدة ملموسة.
 - القرار: P2/HOLD مصدر مرجعي للتلوين فقط؛ لا اعتماد alpha أو GPU claims أو CPU performance قبل قياس.
 - المصادر الرسمية: [official source 1](https://github.com/storytold/lightcraft/releases/tag/v0.24.0) · [official source 2](https://github.com/storytold/lightcraft/blob/v0.24.0/LICENSE-MIT) · [official source 3](https://github.com/storytold/lightcraft/blob/v0.24.0/LICENSE-APACHE) · [official source 4](https://github.com/storytold/lightcraft/blob/v0.24.0/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — مراجع الحركة وتبادل الرسوم ومراجعة الصور وحدود الترخيص
+
+هذه مراجعة الوثائق فقط؛ مراجعة وثائق؛ لا تثبيت أو تشغيل أو اعتماد جديد. Palmier binary الحالي مستبعد صراحة، وباقي الاختبارات المقترحة HOLD.
+
+<a id="airbnb-lottie-web"></a>
+### airbnb/lottie-web — #1121 (33,595 stars)
+- المصدر والإصدار: 5.13.0 (exact package at pinned commit; existing selected reference quarantine)؛ MIT exact pinned LICENSE.md; separate authoring software and JSON/vector/image/font assets not covered.
+- الوظيفة: نقل animation vector صغيرة عبر JSON أصلي مع goToAndStop(frame,true) وsetSubframe(false)، لا إعادة بناء motion graphics مشهد كامل. موجود منه source reference معزول سابقاً، لا نضيف player في هذه الجولة.
+- الحدود: SVG/Canvas/browser، player يحتاج DOM وfeature differences. أدوات After Effects المدفوعة ليست شرطاً إذا كتبنا JSON الأصلي الصغير، ولا استخدام export assets الغير المصرح أو URLs/scripts/expressions/fonts خارجية؛ لا source trust بوجود MIT. لا تأكيد deterministic renderer قبل test.
+- اختبار مقترح غير منفذ: لاحقاً إذا صُرح: JSON أصلي 30 إطار vector بسيط (مستطيلان لطواقي قص متماثلة)، لا Lottie مكتبة مستخدم أو نص، افحص محدودية schema والخطوط والـexternal refs أولاً؛ autoplay/subframes off، seek 0/29/15/0 يعيد نفس pixel hashes، قارن alpha clipping مع SVG/CSS الموجود.
+- القرار: P2 interchange اختيارية، existing quarantine لا تنفيذ أو دمج. لا تضف runtime فقط لحساب الأدوات.
+- حقول إثبات مقترحة مستقبلاً (ليست إيصال تنفيذ): upstream_commit_sha, package_version, license_path_and_sha256, source_subset_manifest_digest, asset_license_id, json_schema_version, external_refs=0, expressions=0, fps/frame_range, alpha_digest_expected_observed, scope=REFERENCE_ONLY_NO_RUNTIME
+- المصادر الرسمية: [official source 1](https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/LICENSE.md) · [official source 2](https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/package.json) · [official source 3](https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="d2phap-imageglass"></a>
+### d2phap/ImageGlass — #3404 (15,571 stars)
+- المصدر والإصدار: 10.1.0.1221 (source tag, Classic only)؛ GPLv3 source and free Classic exact tag; paid Pro/official binary terms, trademark and third-party codecs separate.
+- الوظيفة: مرشح لمراجعة بشرية لصور still/contact sheet على لابتوب، تنقل إلى صور وتسلسل إطارات وcrop/color picker/rotate ضمن الفحص اليدوي لا تعديل الأصول؛ مفيد لمراجعة WebP/GIF/PNG بعد المونتاج.
+- الحدود: وثائق tag: Windows10/11 >=1809 x64/arm64؛ macOS14+ Apple Silicon؛ Linux Desktop X11 x64، Ubuntu20.04+ وما يماثل؛ لا ادعاء headless/phone. Classic مجاني وGPLv3، Pro مدفوع وترخيص binary منفصل؛ لا شراء أو bypass، لا plugins/Exif edit/AI أو تنظيف المجلدات. لا نسخ اسم/شعار. ملفات codec منفصلة ولا claim تصوير color-managed دقيق.
+- اختبار مقترح غير منفذ: 6 صور اصطناعية 128/256/512 بما فيها alpha checkerboard وgradient وJPEG مع ICC معروف. مراجعة فتح الأبعاد/حواف transparency/تتابع صور ثابت وسرعة تنقل على جهاز مناسب، قارن مرجع renderer من FFmpeg وhash الملف؛ لا save changes، لا شبكة أو تعديل metadata.
+- القرار: P2 أداة GUI خارجية فقط إذا اختصار حقيقي لوقت المراجعة عن المعاينة الحالية؛ لا دمج GPL أو Pro.
+- حقول إثبات مقترحة مستقبلاً (ليست إيصال تنفيذ): edition=Classic, source_tag, resolved_commit_sha, license_scope_source_vs_binary, artifact_sha256 (null), fixture_images_manifest, viewer_backend_and_OS, no_write/no_network_proof, qa_observation_and_actual_ms=null
+- المصادر الرسمية: [official source 1](https://github.com/d2phap/ImageGlass/releases/tag/10.1.0.1221) · [official source 2](https://github.com/d2phap/ImageGlass/blob/10.1.0.1221/LICENSE) · [official source 3](https://github.com/d2phap/ImageGlass/blob/10.1.0.1221/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="palmier-io-palmier-pro"></a>
+### palmier-io/palmier-pro — #3608 (14,980 stars)
+- المصدر والإصدار: v1.1.0 binary proprietary; historical GPL source through last-gpl-source and public releases <=v0.7.6؛ GPLv3 historical source only, exact v1.1.0 README says later binaries proprietary and corresponding source unpublished.
+- الوظيفة: تمييز مهم: محرر timeline حقيقي macOS مع agent interface، لكن الإصدارات الأحدث ليست OSS رغم metadata GPL. لا نعتبره أداة جاهزة مجانية، لا استنساخ ولا تشغيل. القيمة المعرفية فقط: توثيق edits قبل/بعد في manifest قابل للتحقق.
+- الحدود: macOS26+ Apple Silicon فقط حسب README، لا Linux CPU/Android. بعد v0.7.6 binaries proprietary ولا المصدر المقابل؛ لا إثبات أن إصدار تاريخي متاح كبرنامج آمن حالي، source usage فقط GPL. لا استعمال MCP أو providers أو إنشاء agent config أو تنزيل إصدار قديم كالتفاف، لا اشتراك.
+- اختبار مقترح غير منفذ: لا تجربة Palmier في نطاقنا. اختبار الفكرة فقط على fixture الحالي لاحقاً: سجل 3 تغييرات timeline (trim/reorder/transition) كمعرّف shot وstart/end/input hash، أعد حساب الترتيب ورفض overlap/undefined path بدون استدعاء Palmier.
+- القرار: EXCLUDE_CURRENT_BINARY لا يدخل مجموعة الأدوات، توثيق license trap فقط. لا اختيار حتى source/OS/terms المناسبة منفصلة وبحاجة فعلية.
+- حقول إثبات مقترحة مستقبلاً (ليست إيصال تنفيذ): source_tag_evaluated, historical_source_ref=last-gpl-source, binary_proprietary=true, matching_source_published=false, OS=macOS26_arm64, artifact_sha256=null, decision=EXCLUDE_CURRENT_BINARY, no_install=true
+- المصادر الرسمية: [official source 1](https://github.com/palmier-io/palmier-pro/releases/tag/v1.1.0) · [official source 2](https://github.com/palmier-io/palmier-pro/blob/v1.1.0/LICENSE) · [official source 3](https://github.com/palmier-io/palmier-pro/blob/v1.1.0/README.md)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
