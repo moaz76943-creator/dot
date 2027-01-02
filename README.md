@@ -17,3 +17,7 @@ From `core/`: `python -B -m unittest discover -v`; `python -B advisor.py < examp
 ## Growth
 
 Start from the existing project's stack, choose a candidate by function, test a small synthetic fixture, record exact version/license and resource use, and adopt only after independent comparison. Keep different projects' asset budgets and offline requirements separate. Do not install every catalog item or migrate an application based on popularity. The catalog is a dated discovery list, not a guarantee of commercial rights, ongoing free availability or production compatibility.
+
+## Optional toolkit-only GitHub CPU checks
+
+Use `python3 -I -B ci/check.py` locally for the fixed standard-library suites and manifest integrity check. See [CI scope and branch restriction](ci/README.md). No application build, secrets or release authority; GitHub execution remains unverified.
