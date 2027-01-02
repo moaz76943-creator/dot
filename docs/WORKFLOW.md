@@ -49,3 +49,16 @@ The local helper uses the exact existing decoder and validates word interval
 and script equality; independent export ASR still required. Old external
 vision execution route and original run_item entrypoint were excluded from
 the source subset deliberately. No automatic service call or publish route.
+
+## Optional advanced scene/editor handoff
+Use tools/editor_interchange/edit_interchange.py to declare exact 30fps
+half-open timeline and source trims/handles when working with a different
+editor or source take. Review tools/editor_interchange/README.md first.
+    python -B tools/editor_interchange/edit_interchange.py --plan tools/editor_interchange/sample/synthetic-plan.json --registry tools/editor_interchange/sample/synthetic-registry.json --format json
+    python -B tools/editor_interchange/edit_interchange.py --plan tools/editor_interchange/sample/synthetic-plan.json --registry tools/editor_interchange/sample/synthetic-registry.json --format csv
+These are invented sample metadata, not approved sources. JSON remains exact
+canonical authority; CSV is export-only and neither grants render nor assembly
+permission. A changed clock requires new evidence/timings; unchanged cut clock
+may preserve existing verified audio/caption alignment but actual source file
+and cut safety must be checked separately. No OpenTimelineIO/OTIO, NLE timeline
+import or montage execution asserted.

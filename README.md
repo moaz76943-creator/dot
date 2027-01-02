@@ -36,3 +36,16 @@ job's exact plan, runtime, source, staged input and artifact receipts; it
 returns existing REVIEW_ONLY_HOLD evidence without rerender. One Linux
 advisory lane lock across all job IDs, stale work marker fails closed.
 Legacy native demo remains HOLD for recovery, no retroactive proof.
+
+## Compact source navigation and optional cut map
+- Local read-only source navigation (optional Claude skill reel-code-nav):
+  tools/repo_nav/README.md. Exact committed explicitly listed public code only;
+  no private worktree dumps or token-proxy hooks. Compact context is a
+  navigation aid, not a measured model token or quota saving. Read full
+  targeted source before modifying.
+- Optional original engine-neutral cut metadata tool: tools/editor_interchange/
+  README.md, exact JSON + human-readable CSV source IN/OUT/handle map,
+  preserving integer native clock when rebinding declared cut source.
+  No OpenTimelineIO/OTIO support claim, no NLE import, renderer or stream-copy
+  qualification. Full authoritative media/receipt and licensed asset checks
+  remain separate. Synthetic 11/11 tests and exact JSON/CSV fixture replay.

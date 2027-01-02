@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "id": "A",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "frame_count": 100,
+      "fps": 30,
+      "silent_visual": true,
+      "verification_receipt_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    }
+  ]
+}

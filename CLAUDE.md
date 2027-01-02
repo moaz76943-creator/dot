@@ -18,3 +18,8 @@ One active renderer on ordinary laptop; one named active job, immutable receipt.
 Recover existing job explicitly using docs/RESUME.md and same trusted runtime
 and QA dependency directory. Never rerender merely to resume; missing or changed
 identity and stale lane marker HOLD, no automatic clearing/bypass.
+
+For optional compact code search and an editor-neutral cut map, see the two
+small local tools linked in README. Use only exact public source and explicit
+query; do not dump full repos, private project data or logs into context.
+Keep all authoritative receipts even if compacting chat/context.

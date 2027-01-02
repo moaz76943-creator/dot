@@ -18,6 +18,11 @@
       "sha256": "7ebb3c30313624c5bc02b7485a2bdce47a40042b3fb410821a3138ca2a464380"
     },
     {
+      "path": ".claude/skills/reel-code-nav/SKILL.md",
+      "bytes": 878,
+      "sha256": "0b764f8f68ed186a1d250bba20fdbaeb6dd28e7656065e48cf1408f148b4920f"
+    },
+    {
       "path": ".claude/skills/reel-plan/SKILL.md",
       "bytes": 403,
       "sha256": "c947c777a365d366acef232b17c4aa6a63652773762f2038eb114fe5504a10cb"
@@ -39,8 +44,8 @@
     },
     {
       "path": "CLAUDE.md",
-      "bytes": 2776,
-      "sha256": "64648cf08945362d240e70d6403c850ec5b0a18e9e2fb152db72d24ee5a469f7"
+      "bytes": 3070,
+      "sha256": "bc111868f246bb77ace27327cb6e88ccf7a2e8f9121c86c159e33258f865e4d8"
     },
     {
       "path": "NOTICE.md",
@@ -49,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3406,
-      "sha256": "0e9befac139eebcec9d02dcd6981a3b478869999b36cbd8ad8e4a0c8720daf1b"
+      "bytes": 4243,
+      "sha256": "39eea64ddeeedad08ebdf8f303c6036c8e039d12373702d873f9bb77881c234e"
     },
     {
       "path": "SOURCE-LOCK.json",
@@ -69,8 +74,8 @@
     },
     {
       "path": "docs/WORKFLOW.md",
-      "bytes": 7170,
-      "sha256": "c9e039aa7abd9d23176ad7f26d46fcb6b974f4382cc3395a6abc4bc67277e8e8"
+      "bytes": 8259,
+      "sha256": "f42c2ca508a99ad75982e3026e9229a76a61d438485d17819f878ec3f688d4c4"
     },
     {
       "path": "engine_snapshot/assets/fonts/Montserrat_700Bold.ttf",
@@ -1126,8 +1131,68 @@
       "path": "tools/align_local.py",
       "bytes": 1205,
       "sha256": "52d10a97430da1e23924988515bbfaeab9f034c6155d4794c0bfab8af6ce1b5b"
+    },
+    {
+      "path": "tools/editor_interchange/LICENSE",
+      "bytes": 1081,
+      "sha256": "fa298986f87510a8a16a545c0374b6cb077ad77df5b53a58ab421c944971710e"
+    },
+    {
+      "path": "tools/editor_interchange/README.md",
+      "bytes": 5076,
+      "sha256": "d328e731cae803730f4a65c917df65553383725b4b66561139351c6e20b09523"
+    },
+    {
+      "path": "tools/editor_interchange/edit_interchange.py",
+      "bytes": 8643,
+      "sha256": "c8d7c8c042a79c1d75f35adf065ff3bdf6c94ebaf138e4d63497a11f14c7d0b6"
+    },
+    {
+      "path": "tools/editor_interchange/sample/synthetic-edit.csv",
+      "bytes": 914,
+      "sha256": "daf16c32a73c2898cbee2862950c938234528ad474566902eabec122e9660d1b"
+    },
+    {
+      "path": "tools/editor_interchange/sample/synthetic-edit.json",
+      "bytes": 1507,
+      "sha256": "baa26d5da72cf05c0f79588e5e08ba84d708f1ee818bfbdba12cb48dedd03dc8"
+    },
+    {
+      "path": "tools/editor_interchange/sample/synthetic-plan.json",
+      "bytes": 809,
+      "sha256": "f241567292d4af977bab26104515bdf1dd227d1cd275b6d4134c4b2a711c77a1"
+    },
+    {
+      "path": "tools/editor_interchange/sample/synthetic-registry.json",
+      "bytes": 312,
+      "sha256": "2bbd93fd8136f5aa0b063487fc58a50a22912c102c9d9c67f17e6c203f64e97f"
+    },
+    {
+      "path": "tools/editor_interchange/test_edit_interchange.py",
+      "bytes": 4516,
+      "sha256": "44273e4b4e0158d56ae6ee7bc2ed048ee6201b62cba06ed1e7fcc0a42cc41ce5"
+    },
+    {
+      "path": "tools/repo_nav/LICENSE",
+      "bytes": 1081,
+      "sha256": "fa298986f87510a8a16a545c0374b6cb077ad77df5b53a58ab421c944971710e"
+    },
+    {
+      "path": "tools/repo_nav/README.md",
+      "bytes": 1882,
+      "sha256": "54aa9af2b817a5250b293ef190ab79f8e1288085ad37a41fe12925d7353f6700"
+    },
+    {
+      "path": "tools/repo_nav/repo_nav.py",
+      "bytes": 8472,
+      "sha256": "064b0d185065f056a6b18a37666ac06dc19040bc38f46f776fef100ef1180056"
+    },
+    {
+      "path": "tools/repo_nav/test_repo_nav.py",
+      "bytes": 4261,
+      "sha256": "ea87ecbf5d0de46db1909a0195fcd1e68bfca3e4d9b97f7aa5fc042cd18ad465"
     }
   ],
-  "total_bytes": 5167842,
+  "total_bytes": 5209494,
   "scope": "All staged public-safe source files except this self-index. No generated media, model binaries, credentials or local project inputs."
 }
