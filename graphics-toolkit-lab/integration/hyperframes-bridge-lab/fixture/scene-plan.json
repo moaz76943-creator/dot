@@ -1,0 +1,69 @@
+{
+  "contract_version": "0.1",
+  "fps": 30,
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "crf": 18
+  },
+  "total_frames": 137,
+  "shots": [
+    {
+      "id": "s1",
+      "profile": "macro_3d",
+      "start_frame": 0,
+      "end_frame": 31,
+      "asset_ids": [
+        "mesh"
+      ],
+      "visual_action": "Object changes position",
+      "visible_result": "Clear endpoint is visible",
+      "camera_track": "locked",
+      "renderer": "primary",
+      "purpose": "native_review"
+    },
+    {
+      "id": "s2",
+      "profile": "macro_3d",
+      "start_frame": 31,
+      "end_frame": 92,
+      "asset_ids": [
+        "mesh"
+      ],
+      "visual_action": "Object changes position",
+      "visible_result": "Clear endpoint is visible",
+      "camera_track": "locked",
+      "renderer": "alternative",
+      "purpose": "native_review"
+    },
+    {
+      "id": "s3",
+      "profile": "macro_3d",
+      "start_frame": 92,
+      "end_frame": 137,
+      "asset_ids": [
+        "mesh"
+      ],
+      "visual_action": "Object changes position",
+      "visible_result": "Clear endpoint is visible",
+      "camera_track": "locked",
+      "renderer": "primary",
+      "purpose": "native_review"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "mesh",
+      "sha256": "de98858e30e441360c33c06443d00e766ff71bc61023965db78eb81aad0d62ae"
+    },
+    {
+      "id": "engine",
+      "sha256": "de98858e30e441360c33c06443d00e766ff71bc61023965db78eb81aad0d62ae"
+    }
+  ],
+  "runtime_ids": [
+    "engine"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "LAB_REVIEW_ONLY",
+  "files": {
+    "bridge.py": "ddf657831e0a4be24c2a6886c665b5a9579ede2597f6e530cfc59fc73b788de4",
+    "test_bridge.py": "706499b0a8add2320c3f306e979c0694fb8f0243ad793cc267f39660a0a44302",
+    "README.md": "668a59d6c8210205b8ed9626b0f389943972daaffaafb3faebf3e3cc2ee7a641",
+    "fixture/scene-plan.json": "5f16c5b74a0ab8b9b6d6c30b8097ef06473daf63061c5feae694cb4b8cb97fb6",
+    "fixture/caption-events.json": "77e71fa868c2a3873b269f538cc537b7fc80d70d8f6a707af5733f435d3f4e39",
+    "fixture/timing-contract.json": "51d9609399b751895484713219ea6170714668959270da457fb354861874b62e",
+    "fixture/index.html": "b5f1a9424d186ee0870a92659358e7f18318932a808e700de2d1fe6b4c5ba78d",
+    "fixture-receipt.json": "198e529cbcf241ef27eaf089dac76bd0d18c22f9eccefec722c39d257beff2d3"
+  },
+  "scope": "original offline timing fixtures; no upstream runtime, no private data, no generated source execution",
+  "excluded": [
+    "__pycache__/"
+  ]
+}

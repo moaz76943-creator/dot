@@ -1,0 +1,15 @@
+✔ exact first 15 frames hook, reveal at frame 15, distinct stagger (3.530649ms)
+✔ stagger distinct target/property allowed; accidental shared writer rejected (2.491037ms)
+✔ half-open adjacency allowed if same endpoint; no hidden jump (0.52892ms)
+✔ unknown, forward, circular reference fails without deferred resolution (0.394826ms)
+✔ arbitrary frame seeks equivalent and frozen, bounds and forged compiled rejected (7.910055ms)
+✔ invalid frames, duplicate IDs/targets, unsafe accessors and proxy (1.936056ms)
+✔ relative offsets and group end use last stagger, no hidden current-time reference (1.135451ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 199.74002

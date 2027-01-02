@@ -1,0 +1,33 @@
+{
+  "status": "STATIC_FIXTURE_ONLY",
+  "fixture": {
+    "status": "STATIC_FIXTURE_CONSISTENT",
+    "frames": 137,
+    "clips": 6,
+    "runtime_executed": false,
+    "publish": false
+  },
+  "all_frame_states": 137,
+  "first": {
+    "absolute_frame": 0,
+    "absolute_seconds": "0",
+    "shot_id": "s1",
+    "local_frame": 0,
+    "local_seconds": "0",
+    "caption_id": null,
+    "active_word": null
+  },
+  "last": {
+    "absolute_frame": 136,
+    "absolute_seconds": "4.533333333333",
+    "shot_id": "s3",
+    "local_frame": 44,
+    "local_seconds": "1.466666666667",
+    "caption_id": null,
+    "active_word": null
+  },
+  "elapsed_seconds_observed": 0.009225,
+  "html_sha256": "b5f1a9424d186ee0870a92659358e7f18318932a808e700de2d1fe6b4c5ba78d",
+  "runtime_executed": false,
+  "render_tested": false
+}

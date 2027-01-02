@@ -1,0 +1,112 @@
+{
+  "status": "HOLD_RUNTIME_UNQUALIFIED",
+  "scope": "inert frame mapping only",
+  "source_plan_sha256": "7a817f8a6a6ee9fe73edfe743342eb01a68956f81a11eded8c4d90ab14b1e6b6",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "total_frames": 137,
+  "duration_seconds": "4.566666666667",
+  "composition_id": "main",
+  "shots": [
+    {
+      "start_frame": 0,
+      "end_frame": 31,
+      "frame_count": 31,
+      "data_start": "0",
+      "data_duration": "1.033333333333",
+      "track_index": 0,
+      "track_kind": "graphics",
+      "dom_id": "shot-001",
+      "shot_id": "s1",
+      "prior_route": "primary"
+    },
+    {
+      "start_frame": 31,
+      "end_frame": 92,
+      "frame_count": 61,
+      "data_start": "1.033333333333",
+      "data_duration": "2.033333333333",
+      "track_index": 0,
+      "track_kind": "graphics",
+      "dom_id": "shot-002",
+      "shot_id": "s2",
+      "prior_route": "alternative"
+    },
+    {
+      "start_frame": 92,
+      "end_frame": 137,
+      "frame_count": 45,
+      "data_start": "3.066666666667",
+      "data_duration": "1.5",
+      "track_index": 0,
+      "track_kind": "graphics",
+      "dom_id": "shot-003",
+      "shot_id": "s3",
+      "prior_route": "primary"
+    }
+  ],
+  "captions": [
+    {
+      "start_frame": 2,
+      "end_frame": 11,
+      "frame_count": 9,
+      "data_start": "0.066666666667",
+      "data_duration": "0.3",
+      "track_index": 1,
+      "track_kind": "captions",
+      "dom_id": "caption-001",
+      "lines": [
+        [
+          "First",
+          "move"
+        ]
+      ],
+      "active_word": 0
+    },
+    {
+      "start_frame": 11,
+      "end_frame": 20,
+      "frame_count": 9,
+      "data_start": "0.366666666667",
+      "data_duration": "0.3",
+      "track_index": 1,
+      "track_kind": "captions",
+      "dom_id": "caption-002",
+      "lines": [
+        [
+          "First",
+          "move"
+        ]
+      ],
+      "active_word": 1
+    },
+    {
+      "start_frame": 92,
+      "end_frame": 112,
+      "frame_count": 20,
+      "data_start": "3.066666666667",
+      "data_duration": "0.666666666667",
+      "track_index": 1,
+      "track_kind": "captions",
+      "dom_id": "caption-003",
+      "lines": [
+        [
+          "Clear"
+        ],
+        [
+          "result."
+        ]
+      ],
+      "active_word": 1
+    }
+  ],
+  "audio": {
+    "music": false,
+    "voice": "external_not_attached",
+    "foley": "external_not_attached"
+  },
+  "publish": false,
+  "runtime_executed": false,
+  "actual_render_ready": false
+}

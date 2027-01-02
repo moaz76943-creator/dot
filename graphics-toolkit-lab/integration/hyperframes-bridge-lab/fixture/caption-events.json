@@ -1,0 +1,37 @@
+[
+  {
+    "start_frame": 2,
+    "end_frame": 11,
+    "lines": [
+      [
+        "First",
+        "move"
+      ]
+    ],
+    "active_word": 0
+  },
+  {
+    "start_frame": 11,
+    "end_frame": 20,
+    "lines": [
+      [
+        "First",
+        "move"
+      ]
+    ],
+    "active_word": 1
+  },
+  {
+    "start_frame": 92,
+    "end_frame": 112,
+    "lines": [
+      [
+        "Clear"
+      ],
+      [
+        "result."
+      ]
+    ],
+    "active_word": 1
+  }
+]

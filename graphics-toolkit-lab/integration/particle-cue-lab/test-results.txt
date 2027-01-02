@@ -1,0 +1,15 @@
+✔ exact trigger, birth and half-open expiration at frame boundary (3.079107ms)
+✔ analytic position and fade by age, no playback state (0.531404ms)
+✔ seeded plans and full reused buffer deterministic shuffled/reversed seeks (14.876459ms)
+✔ stale tail cleared reusing buffer; changed seed changes actual initialized state (3.482627ms)
+✔ peak budget counts same-frame bursts and overlapping lifetimes (0.832077ms)
+✔ bad lifetime/bounds/finite/frame and forged buffer refused (1.524247ms)
+✔ plain immutable cue state, reject accessor/proxy or buffer subclass (0.443884ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 240.109725
