@@ -254,6 +254,39 @@ CHECKS = (
            "a40e0df10b0668569d0da84f54a3e2089947c4a72ec6b6a99c8b110df80828e6",
            "e380ab0b437d8b3c687ae2f2627c240b67aac1f883ad99826f73c2b47183c623",),
           ("subject_motion.py", "test_subject_motion.py", "actual-plan.json", "actual-receipt.json", "tests.log", "actual-test.log", "README.md", "SHA256SUMS",), integrity=True),
+    Check("historical-v17-clean-proof-digest", "integration/release-clean-proof", "digest",
+          ("3248f2431adb9e9ce38dbf5d4c5b473f3821e80ee3133188f92339e18d26b1b8",),
+          ("bf702a6-proof.json",), integrity=True),
+    Check("window-source-evidence-digest", "core/window-lab", "digest",
+          ("263cc45e9045cb63a77bff488dc6b65ffe371cae0835902d2a8c5b5c942feccd",
+           "3a5741813f26f9b86cd1a675c40f6f69d281a5e44f786ad099dcfe4475b3cfa5",
+           "fd83bd6aa66e6f708755b7b7c42fbbd82ba25f03d2b3890738c4043aab8431d6",
+           "61b9268101304d587084ff9cc10c873315d91acf1746bb4c7cf9996c73bbd78f",
+           "90b0384fa8151c3c6870716d45e33c965a6f4f4457ac7ae179c64446c5ac54a2",
+           "7a79699f448c3a3a5b6ab056fbc47e871555d40cbe6c21cbb94e49e1e3378a76",
+           "927f056a48ddc9ad0c032bb7e7f060c508f00d9a92110ac54a0fa409b77e32d1",),
+          ("window.mjs", "window.test.mjs", "bench-stills.mjs", "README.md", "SHA256SUMS", "evidence/still-measurements.json", "evidence/surface-cavity-frame30.jpg",), integrity=True),
+    Check("window-wipe-source-evidence-digest", "core/window-wipe-lab", "digest",
+          ("748032346016348b996535187bd942bdefdf28b7dcee9bfea1fb05fa304a1db0",
+           "e805a03633d07eb358f776c3813ba749dd3765eb5f600136a7e23b9a38fac39e",
+           "2b761fcb6f7d0d9d39024ea4c365e171e6252a5462b418057230ef5154f13b8c",
+           "3b08ef0c3834737b63cca914062323728eedfa8bbdac9fde71d1547bc3037e8d",
+           "ca9a0267d21c32cd0343f4517c75fdad1b4dbddb513073252047a44a0b434f9a",
+           "0903e2d5ffbba9b559b7a4458acf2998100c03f9f2185b88d04762aab97f384d",
+           "a3585832b8300809fd14388f41e63af8631077bfb1328328eb7dd3b51b83f99d",),
+          ("wipe.mjs", "wipe.test.mjs", "bench-compare.mjs", "README.md", "SHA256SUMS", "evidence/before-after-composite.jpg", "evidence/still-measurements.json",), integrity=True),
+    Check("host-resource-source-evidence-digest", "integration/host-resource-lab", "digest",
+          ("85a94b75e34b7bbeb061c3d1d179072589f71c84f557995790f80edee5554ad7",
+           "071c226902fddfb4448eb63632cf2324d22a765a02f2153f6a32ac7bc32361d5",
+           "3537ace66cb8bf3db2ef5f485040d816092d3728506cf350b4ab794921f61a14",
+           "2cd2dca7802590f0e472fedb39adb43f493b7ef23d3cd54ac59b4a8cc4fa65c9",
+           "f71553da9b8d89cf801184d5563a1b6e505d4ee40f209fa048965506472cd506",
+           "1fd0912d0403c9a0004dca6961af7b0c0d8faff6d11e611caa69c17806ef3f5d",),
+          ("README.md", "evaluate_host.py", "evidence.json", "host_sample.py", "test-results.txt", "test_host_sample.py",), integrity=True),
+    Check("photo-motion-historical-evidence-digest", "integration/photo-motion-proof", "digest",
+          ("d24ceedc46b7683b354b3d83d37b74d7208d7d84876988ca38a96e4a7e1f16be",
+           "8cf5c7eda4dba1d6e212e9769d641a9576f6af19825fab226597078d6425f793"),
+          ("README.md","evidence.json"), integrity=True),
     Check("vendor-negative", "vendor", "python", ("-m","unittest","-v","test_verify_vendor"),
           ("verify_vendor.py","test_verify_vendor.py","tools_manifest.json")),
     Check("upstream-negative", "upstream-audit", "python", ("-m","unittest","-v","test_verify_upstream"),
@@ -351,6 +384,10 @@ CHECKS = (
           ("-m","unittest","-v","test_glyph_capture"), ("audit_capture.py","test_glyph_capture.py"), isolated=True),
     Check("subject-motion-synthetic", "integration/subject-motion-lab", "python",
           ("-m","unittest","-v","test_subject_motion"), ("subject_motion.py","test_subject_motion.py"), isolated=True),
+    Check("window-depth-math", "core/window-lab", "node", ("--test","window.test.mjs"), ("window.mjs","window.test.mjs")),
+    Check("window-wipe-math", "core/window-wipe-lab", "node", ("--test","wipe.test.mjs"), ("wipe.mjs","wipe.test.mjs")),
+    Check("host-resource-synthetic", "integration/host-resource-lab", "python",
+          ("-m","unittest","-v","test_host_sample"), ("host_sample.py","test_host_sample.py"), isolated=True),
     Check("release-preflight", "integration/release-preflight", "python",
           ("-m","unittest","-v","test_release_preflight"),
           ("release_preflight.py","audit_clean.py","test_release_preflight.py")),
@@ -367,9 +404,12 @@ FIXED_INPUTS = ("integration/scene-contract.json",
                 "pbr-studio-demo.html","vendor/sources/three/build/three.module.js",
                 "vendor/sources/three/build/three.core.js",
                 "foil-hero-A.html","foil-hero-B.html","foil-hero-C.html",
-                "foil-feed-D.html","foil-feed-E.html","foil-spool-hook.html")
+                "foil-feed-D.html","foil-feed-E.html","foil-spool-hook.html",
+                "window-surface.html","window-cavity.html","window-wipe-surface.html",
+                "window-wipe-cavity.html","window-wipe-compare.html")
 # Fixed root-level demo identity; never opened by browser or subprocess.
-FOIL_DEMO_PINS = {'foil-hero-A.html': 'ea4c96c96ba1a847a05eea3914305aff88a121c99870bde66239c3030108807d', 'foil-hero-B.html': 'd643cb071d8c283ba8fd1a0607847ac6a3b5fdf993b6b9340ae28e0de671fda6', 'foil-hero-C.html': '47818efba996e54a230b98c8da2ddf6b59f71fed657e5f2f7282183ebffc623a', 'foil-feed-D.html': '2acf4180bb7405efb78c608dd3e03a86f8b33fa2257b571473859877119b0cd2', 'foil-feed-E.html': '040a435ef7b79806677518c5c2b0405128f01846817e21840ff75f3636d46715', 'foil-spool-hook.html': '906020d6eeeb698e02a761f87116e403d8f75eae3925aed3455614859164297f'}
+# Historical field name kept for report compatibility; includes window demos in V18.
+FOIL_DEMO_PINS = {'foil-hero-A.html': 'ea4c96c96ba1a847a05eea3914305aff88a121c99870bde66239c3030108807d', 'foil-hero-B.html': 'd643cb071d8c283ba8fd1a0607847ac6a3b5fdf993b6b9340ae28e0de671fda6', 'foil-hero-C.html': '47818efba996e54a230b98c8da2ddf6b59f71fed657e5f2f7282183ebffc623a', 'foil-feed-D.html': '2acf4180bb7405efb78c608dd3e03a86f8b33fa2257b571473859877119b0cd2', 'foil-feed-E.html': '040a435ef7b79806677518c5c2b0405128f01846817e21840ff75f3636d46715', 'foil-spool-hook.html': '906020d6eeeb698e02a761f87116e403d8f75eae3925aed3455614859164297f', 'window-surface.html': '49b32a4e4b24d872238f22b63ab020d9dc30781abe82f7d4f988a4e511932248', 'window-cavity.html': 'b2efc5b5b2c52638063b3cc3029db99581bed57e4346d00f3915dbc3600acf4e', 'window-wipe-surface.html': 'd0c3b4068fa702720da8ed1c58f430fd32a3b426c987238dd4fb72fe5d91d9e9', 'window-wipe-cavity.html': '5d71217d068820982cf1274dc335e1df37261881acb5043202cfd040c3252874', 'window-wipe-compare.html': '4b3232bd464caf3154c35c37be1a41303bb02c999bd4129f9b89a74428e04950'}
 NATIVE_INPUTS = ("core/realism-lab/evidence/dot-realism-baseline.mp4",
                  "core/realism-lab/evidence/dot-realism-enhanced.mp4")
 GENERATED_EVIDENCE = ("performance/benchmark.json","performance/mesh-preflight/benchmark.json",
@@ -417,7 +457,9 @@ PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
     "integration/check-all-v15-result.json","integration/check-all-v15-native-result.json",
     "integration/release-clean-proof/54b03e0-proof.json",
     "integration/check-all-v16-result.json","integration/check-all-v16-native-result.json",
-    "integration/release-clean-proof/0a0e924-proof.json")
+    "integration/release-clean-proof/0a0e924-proof.json",
+    "integration/check-all-v17-result.json","integration/check-all-v17-native-result.json",
+    "integration/release-clean-proof/bf702a6-proof.json")
 
 
 def digest(path):
@@ -534,7 +576,7 @@ def execute(native=False):
         report["input_sha256_before"] = inventory(root,chosen,native)
         demo_hashes = {name:report["input_sha256_before"][name] for name in FOIL_DEMO_PINS}
         if demo_hashes != FOIL_DEMO_PINS:
-            raise ValueError("fixed foil demo digest mismatch")
+            raise ValueError("fixed demo digest mismatch")
         report["foil_demo_sha256"] = demo_hashes
         contract = json.loads(regular_local(root,"integration/scene-contract.json").read_text())
         if contract["fps"] != 30 or contract["output"]["crf"] != 18 or contract["quality"]["music"] is not False:

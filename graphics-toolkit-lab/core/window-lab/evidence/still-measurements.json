@@ -1,0 +1,83 @@
+{
+  "status": "TWO_STILLS_ONLY",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "results": [
+    {
+      "mode": "surface",
+      "frame": 30,
+      "seconds": 1,
+      "stats": {
+        "mode": "surface",
+        "window": {
+          "outerWidth": 1.12,
+          "outerHeight": 1.18,
+          "bottom": 0.72,
+          "frame": 0.072,
+          "glassThickness": 0.004,
+          "cavity": 0.016,
+          "farOuter": 0.006,
+          "farInner": 0.01,
+          "nearInner": 0.026,
+          "nearOuter": 0.03
+        },
+        "seed": 5094,
+        "count": 620,
+        "contactPlane": 0.03,
+        "glassProxy": "alpha specular single surface per pane; no refractive or thermal simulation",
+        "dropletGeometry": "instanced hemisphere, alpha specular, no transmission",
+        "renderOrder": [
+          4,
+          7,
+          6
+        ]
+      },
+      "initMs": 995.672,
+      "seekMs": 308.646,
+      "captureMs": 2528.661,
+      "combinedMs": 2837.307,
+      "bytes": 71426,
+      "pageErrors": []
+    },
+    {
+      "mode": "cavity",
+      "frame": 30,
+      "seconds": 1,
+      "stats": {
+        "mode": "cavity",
+        "window": {
+          "outerWidth": 1.12,
+          "outerHeight": 1.18,
+          "bottom": 0.72,
+          "frame": 0.072,
+          "glassThickness": 0.004,
+          "cavity": 0.016,
+          "farOuter": 0.006,
+          "farInner": 0.01,
+          "nearInner": 0.026,
+          "nearOuter": 0.03
+        },
+        "seed": 5094,
+        "count": 620,
+        "contactPlane": 0.01,
+        "glassProxy": "alpha specular single surface per pane; no refractive or thermal simulation",
+        "dropletGeometry": "instanced hemisphere, alpha specular, no transmission",
+        "renderOrder": [
+          4,
+          5,
+          6
+        ]
+      },
+      "initMs": 791.937,
+      "seekMs": 763.659,
+      "captureMs": 2473.185,
+      "combinedMs": 3236.845,
+      "bytes": 67378,
+      "pageErrors": []
+    }
+  ],
+  "timing": "one cold host sample per mode; no sustained throughput"
+}

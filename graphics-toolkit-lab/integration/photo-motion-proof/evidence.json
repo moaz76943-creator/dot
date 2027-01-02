@@ -1,0 +1,18 @@
+{
+  "status":"INTERNAL_VISUAL_ONLY_HOLD",
+  "illustrative_not_empirical":true,
+  "source_assets":[
+    {"id":"window-before","sha256":"6b1102e1f4f16badca2efab82ce70ca44c611e36dd4a059a38758e9e081ab3ff","size":[1054,1493]},
+    {"id":"window-condensation","sha256":"a0f0b7e07f93b21dee347f2aa72e1e771dd01539ce204c6e2397532417439466","size":[1054,1493]},
+    {"id":"cloth","sha256":"dae6ba604e433cd6b5fcdce5d786fa15ee51de2149caa4647b96c3e59a594a6a","size":[1536,1024],"pix_fmt":"rgba","alpha_max":254,"alpha_gt200_fraction":0.5186,"alpha_gt8_bbox":[47,57,1485,975]}
+  ],
+  "landmark_identity":{"sash_zero_shift_corr":0.9718,"sill_zero_shift_corr":0.99615,"far_glass_mae":11.4497,"whole_image_swap":false},
+  "scene_sha256":"c7adfde07cd0748a63722d2df3c0fa01cd4009d2b30a854e345f48ab62fe9d44",
+  "negative_contact_sha256":"2e3c66760b82361f3ad3c7d05db7948a580b68c9db60400231f212c57ac83997",
+  "corrected_contact_sha256":"055bd6a7a66674725619001ac63986e6d13103e11438bda79fe2f1f4ea0172ea",
+  "video_sha256":"6b478aea8e51007bc762f2888fe463083d9ad75ddf4de323e9dffe9f3c31ddad",
+  "contact_sha256":"d3c9b0b235e8e73ef75d8493af1e8823151cb6e9923449d8600b013b990d624c",
+  "video":{"width":540,"height":960,"native_fps":30,"frames":75,"seconds":2.5,"bytes":452222,"renderer_seconds":3.9,"wall_seconds":6.37,"static_frames_reused":0},
+  "decoded_proxies":{"frames":[0,6,20,40,60,74],"patch_pixels_difference_gt25":[0,115,4453,11501,14981,16190],"upper_cloth_y":[39.41,71.12,146.12,252.59,359.12,433.70],"lower_cloth_y":[39.58,71.12,146.00,252.44,359.02,433.87],"far_right_initial_final_mae_upper":0.03788,"far_right_initial_final_mae_lower":0.04226,"far_right_p95":0,"track_mae_10fps_mean":2.64756,"track_mae_10fps_min":2.35764,"whole_mae_10fps_mean":0.909325,"ffmpeg_freeze_at_least_045s":0},
+  "scope":"Exact source before bitmap locked in both views; upper-only source after patch is bounded SVG mask and cumulative trailing contour derived from actual cloth alpha samples. Identical cloth path, camera and crop. Decoded pixel differences and teal centroid are proxies, not calibrated moisture data or universal motion classification. Actual contact manually viewed. No title, caption, speech, music, human, new generation, full reel, allocation, release or publication. Private assets remain only local; do not copy to public lab."
+}

@@ -1,0 +1,113 @@
+{
+  "status": "TWO_COMPARISON_STILLS_ONLY",
+  "resolution": [
+    1080,
+    960
+  ],
+  "panelResolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "initMs": 935.631,
+  "rows": [
+    {
+      "frame": 0,
+      "seconds": 0,
+      "stats": {
+        "surface": {
+          "mode": "surface",
+          "initial": 620,
+          "counts": [],
+          "contact": {
+            "width": 0.086,
+            "height": 0.126,
+            "y": 0.921,
+            "z": 0.03,
+            "startX": -0.065,
+            "endX": -0.437,
+            "duration": 2,
+            "thickness": 0.007
+          },
+          "glassProxy": "unchanged alpha pane geometry; drops now Fresnel-like alpha/rim and localized specular proxy, not actual refraction",
+          "remaining": 620,
+          "wiped": 0,
+          "at": 0
+        },
+        "cavity": {
+          "mode": "cavity",
+          "initial": 620,
+          "counts": [],
+          "contact": {
+            "width": 0.086,
+            "height": 0.126,
+            "y": 0.921,
+            "z": 0.03,
+            "startX": -0.065,
+            "endX": -0.437,
+            "duration": 2,
+            "thickness": 0.007
+          },
+          "glassProxy": "unchanged alpha pane geometry; drops now Fresnel-like alpha/rim and localized specular proxy, not actual refraction",
+          "remaining": 620,
+          "wiped": 0,
+          "at": 0
+        }
+      },
+      "seekMs": 447.669,
+      "captureMs": 3545.752,
+      "combinedMs": 3993.422,
+      "bytes": 121206
+    },
+    {
+      "frame": 47,
+      "seconds": 1.5666666666666667,
+      "stats": {
+        "surface": {
+          "mode": "surface",
+          "initial": 620,
+          "counts": [],
+          "contact": {
+            "width": 0.086,
+            "height": 0.126,
+            "y": 0.921,
+            "z": 0.03,
+            "startX": -0.065,
+            "endX": -0.437,
+            "duration": 2,
+            "thickness": 0.007
+          },
+          "glassProxy": "unchanged alpha pane geometry; drops now Fresnel-like alpha/rim and localized specular proxy, not actual refraction",
+          "remaining": 367,
+          "wiped": 253,
+          "at": 1.5666666666666667
+        },
+        "cavity": {
+          "mode": "cavity",
+          "initial": 620,
+          "counts": [],
+          "contact": {
+            "width": 0.086,
+            "height": 0.126,
+            "y": 0.921,
+            "z": 0.03,
+            "startX": -0.065,
+            "endX": -0.437,
+            "duration": 2,
+            "thickness": 0.007
+          },
+          "glassProxy": "unchanged alpha pane geometry; drops now Fresnel-like alpha/rim and localized specular proxy, not actual refraction",
+          "remaining": 620,
+          "wiped": 0,
+          "at": 1.5666666666666667
+        }
+      },
+      "seekMs": 55.499,
+      "captureMs": 902.007,
+      "combinedMs": 957.506,
+      "bytes": 111815
+    }
+  ],
+  "pageErrors": [],
+  "timing": "one context, cold first and later capture; no sustained throughput"
+}

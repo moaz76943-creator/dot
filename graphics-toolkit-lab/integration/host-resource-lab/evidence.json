@@ -1,0 +1,128 @@
+{
+  "scope": "READ_ONLY_ACTUAL_RESOURCE_SAMPLE_AND_SYNTHETIC_COMPARISON",
+  "admission_sha256": "b746c90c1bc1cdeea938433923ffbea14adbea84f4d19f939fadb9aeb121cd46",
+  "actual": {
+    "status": "READ_ONLY_HOST_OBSERVATION",
+    "sample": {
+      "observed_ms": 53290507,
+      "max_age_ms": 5000,
+      "limit": {
+        "workers": 2,
+        "cpu": 2,
+        "ram_mib": 1024,
+        "disk_mib": 512
+      },
+      "available": {
+        "workers": 0,
+        "cpu": 0,
+        "ram_mib": 0,
+        "disk_mib": 1312
+      },
+      "reserve": {
+        "workers": 0,
+        "cpu": 1,
+        "ram_mib": 256,
+        "disk_mib": 512
+      }
+    },
+    "observed_cpu": {
+      "slots": 0,
+      "affinity_count": 9
+    },
+    "observed_memory": {
+      "available_mib": 0,
+      "host_available_mib": 4782
+    },
+    "tmp_available_mib": 1312,
+    "workspace_render_allowed": false,
+    "elapsed_ms": 0,
+    "reasons": [
+      "CGROUP_V2_ANCESTORS_UNAVAILABLE"
+    ],
+    "performance_prediction": false,
+    "dispatch_authorized": false,
+    "caller_volume_available_kib_diagnostic": 908,
+    "caller_volume_not_used_for_render_capacity": true
+  },
+  "actual_comparison": {
+    "sample_sha256": "af29bee5cd0cdbfce8ebb019d22900b20f3d3f09a2aaf19cd25fc828ae7f904d",
+    "sample_fresh": true,
+    "resource_budget": {
+      "workers": 0,
+      "cpu": 0,
+      "ram_mib": 0,
+      "disk_mib": 512
+    },
+    "decisions": [
+      {
+        "job": "large-fixture",
+        "content_key": "dc5bbd81057523c1be859daa58f6b0cd576a17d60e3cbe184adcc9ef394aca5a",
+        "decision": "HOLD_RESOURCE_BUDGET",
+        "dispatch_authorized": false
+      },
+      {
+        "job": "small-fixture",
+        "content_key": "d16ad9538d09017089e8f7c55ec09695db2ebe7de89b288a1aa4e23a46c5f447",
+        "decision": "HOLD_RESOURCE_BUDGET",
+        "dispatch_authorized": false
+      }
+    ],
+    "proposed_count": 0,
+    "dispatch_authorized": false,
+    "persisted": false,
+    "scope": "SYNTHETIC_REQUESTS_ONLY"
+  },
+  "synthetic_known_sample": {
+    "observed_ms": 53290507,
+    "max_age_ms": 5000,
+    "limit": {
+      "workers": 2,
+      "cpu": 2,
+      "ram_mib": 1024,
+      "disk_mib": 512
+    },
+    "available": {
+      "workers": 4,
+      "cpu": 8,
+      "ram_mib": 4096,
+      "disk_mib": 4096
+    },
+    "reserve": {
+      "workers": 0,
+      "cpu": 1,
+      "ram_mib": 256,
+      "disk_mib": 512
+    }
+  },
+  "known_comparison": {
+    "sample_sha256": "097abac99726c4247cda0edc11b17623a612e13f75b14fba351b021d7e7a345c",
+    "sample_fresh": true,
+    "resource_budget": {
+      "workers": 2,
+      "cpu": 2,
+      "ram_mib": 1024,
+      "disk_mib": 512
+    },
+    "decisions": [
+      {
+        "job": "large-fixture",
+        "content_key": "dc5bbd81057523c1be859daa58f6b0cd576a17d60e3cbe184adcc9ef394aca5a",
+        "decision": "HOLD_RESOURCE_BUDGET",
+        "dispatch_authorized": false
+      },
+      {
+        "job": "small-fixture",
+        "content_key": "d16ad9538d09017089e8f7c55ec09695db2ebe7de89b288a1aa4e23a46c5f447",
+        "decision": "PROPOSE_RESERVATION_CAS_REQUIRED",
+        "dispatch_authorized": false
+      }
+    ],
+    "proposed_count": 1,
+    "dispatch_authorized": false,
+    "persisted": false,
+    "scope": "SYNTHETIC_REQUESTS_ONLY"
+  },
+  "real_job_dispatched": false,
+  "performance_prediction": false,
+  "production_ready": false
+}

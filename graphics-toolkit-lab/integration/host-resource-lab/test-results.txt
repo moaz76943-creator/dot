@@ -1,0 +1,14 @@
+test_cpu_quota_floor (test_host_sample.HostTests.test_cpu_quota_floor) ... ok
+test_disjoint_affinity_zero (test_host_sample.HostTests.test_disjoint_affinity_zero) ... ok
+test_empty_cpuset_zero (test_host_sample.HostTests.test_empty_cpuset_zero) ... ok
+test_huge_and_malformed (test_host_sample.HostTests.test_huge_and_malformed) ... ok
+test_inconsistent_memory_zero (test_host_sample.HostTests.test_inconsistent_memory_zero) ... ok
+test_missing_ancestors (test_host_sample.HostTests.test_missing_ancestors) ... ok
+test_mount_nested_and_inconsistent (test_host_sample.HostTests.test_mount_nested_and_inconsistent) ... ok
+test_nested_cpu_and_affinity (test_host_sample.HostTests.test_nested_cpu_and_affinity) ... ok
+test_nested_memory (test_host_sample.HostTests.test_nested_memory) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK
