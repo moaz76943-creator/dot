@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 78 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 81 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -747,4 +747,38 @@
 - اختبار مقترح غير منفذ: حركة غطاء وصلة وطبقة نص غير متحركة: 60 إطاراً بمواضع time مضبوطة، طلب عشوائي 0/59/15/0/15 لتطابق قيم المفاتيح والبكسل، مقارنة زمن التأليف والبحث والخطوات مع timeline الحالي، كشف أي كتابة مشتركة على property ونقل خلفية.
 - القرار: HOLD_CORE_ONLY
 - المصادر الرسمية: [official source 1](https://github.com/theatre-js/theatre/blob/main/packages/core/package.json) · [official source 2](https://github.com/theatre-js/theatre/blob/main/README.md) · [official source 3](https://www.theatrejs.com/docs/latest/releases) · [official source 4](https://www.theatrejs.com/docs/latest/api/core)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — التحقق من الحركة المحلية وفصل تحرك الكاميرا
+
+مراجعة وثائق فقط؛ لا ترقية أو تثبيت أو تنفيذ أو تأهيل جديد. المقارنة مع المحرك الحالي إلزامية، والاختبارات المقترحة معلقة.
+
+<a id="pmndrs-react-spring"></a>
+### pmndrs/react-spring — #1403 (29,432 stars)
+- المصدر والإصدار: v10.1.2 latest stable release; beta excluded؛ MIT tag LICENSE; package dependency notices separate.
+- الوظيفة: حركة محلية spring لمفصل أو غطاء وامتصاص ارتداد العنصر بعد توقفه؛ SpringValue.advance(dt) موثق. مرشح اختياري لمقارنة الدالة الزمنية الحالية وليس حل تصادم/فيزياء جسم أو بديل renderer.
+- الحدود: JS/React ecosystem; stateful advance ليس absolute seek، يحتاج reset ثابت وإعادة خطوات محددة أو precompute track bounded. منع RAF الخفي والتكرار خارج clock. CPU/phone/laptop not measured، تداخل كبير مع Anime/GSAP والمحرك الحالي.
+- اختبار مقترح غير منفذ: 60 frames lid travel on fixed plate using known overshoot envelope compared with native spring curve. Run same initial state and fixed dt twice; random seek via precomputed immutable samples must produce same values, no property collision or stop-jump. Measure actual timing/settle/peak, not aesthetics score.
+- القرار: HOLD_OVERLAP_STATEFUL
+- المصادر الرسمية: [official source 1](https://github.com/pmndrs/react-spring/releases/tag/v10.1.2) · [official source 2](https://github.com/pmndrs/react-spring/blob/v10.1.2/LICENSE) · [official source 3](https://www.react-spring.dev/docs/advanced/spring-value) · [official source 4](https://www.react-spring.dev/docs/concepts/controllers-and-springs)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="bkaradzic-bgfx"></a>
+### bkaradzic/bgfx — #2848 (17,789 stars)
+- المصدر والإصدار: master source docs only; no published latest release; exact commit unresolved؛ BSD-2-Clause root/LICENSE; bx/bimg and shader/compiler deps separately.
+- الوظيفة: تجريد graphics backends مفيد في مشروع محرك native جديد للمواد والإضاءة والكاميرا. Noop لا يرندر أي بكسل؛ ليس CPU renderer ولا بديل مباشر عن Three.js/Givemotion. لا حاجة لتغيير المحرك لمجرد شهرة.
+- الحدود: Linux/Windows/macOS/embedded backend support, C++ toolchain and GPU API; CPU software backend unverified, additional runtime not admitted. No SDK, binary or prohibited demo acquisition; no exact pin means HOLD.
+- اختبار مقترح غير منفذ: Only after trusted source pin and CPU backend proven: same 60-frame matte ceramic lid pivot and floor reflection with same mesh/camera/lights, compare visual material fidelity, frame-time/RSS against current CPU renderer; verify actual pixel output, reject no-op and all GPU dependency.
+- القرار: HOLD_NO_CPU_PROOF
+- المصادر الرسمية: [official source 1](https://github.com/bkaradzic/bgfx) · [official source 2](https://github.com/bkaradzic/bgfx/blob/master/LICENSE) · [official source 3](https://github.com/bkaradzic/bgfx/blob/master/docs/overview.rst) · [official source 4](https://github.com/bkaradzic/bgfx/blob/master/include/bgfx/bgfx.h) · [official source 5](https://github.com/bkaradzic/bgfx/releases)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="kornia-kornia"></a>
+### kornia/kornia — #4511 (12,601 stars)
+- المصدر والإصدار: v0.10.0 latest exact release (mask warps)؛ Apache-2.0 tag; model weights/optional deps separately; no models in proposed role.
+- الوظيفة: Warp affine/perspective لطبقة photo matte متحركة، batch-specific transforms أو تدقيق camera registration/alpha edge convention. Reference only against current OpenCV/CSS shader motion. ليس استنساخ 3D من صورة ولا يبرهن الحركة الحقيقية.
+- الحدود: CPU tensor kernels supported but PyTorch≥2.5.1, Python≥3.11, NumPy≥1.21 and kornia_rs≥0.2.0 documented release floor; upstream GPU speed not relevant; upstream release itself reports some CPU benchmarks slower (do not generalize). No installation, models, asset downloads; high runtime/disk cost may defeat purpose.
+- اختبار مقترح غير منفذ: Same original rigid crop, premultiplied alpha and fixed textured plate over 60 frames at 540x960. Compare source pixels, edge leakage, exact transform alignment and p95 latency/RSS with OpenCV + Three shader; test transparent RGB boundary and negative camera-only case. If no improvement keep existing.
+- القرار: HOLD_HEAVY_CPU
+- المصادر الرسمية: [official source 1](https://github.com/kornia/kornia/releases/tag/v0.10.0) · [official source 2](https://github.com/kornia/kornia/blob/v0.10.0/LICENSE) · [official source 3](https://github.com/kornia/kornia/blob/main/README.md) · [official source 4](https://github.com/kornia/kornia/blob/main/pyproject.toml)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
