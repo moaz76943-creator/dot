@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 83 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 87 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -806,3 +806,45 @@
 - القرار: HOLD_ALPHA_DEPENDENCIES_CPU
 - المصادر الرسمية: [official source 1](https://github.com/bulletphysics/bullet4) · [official source 2](https://github.com/bulletphysics/bullet4/blob/main/LICENSE) · [official source 3](https://github.com/bulletphysics/bullet4/blob/main/README.md)
 - الحالة: HOLD؛ صفر اختبار تشغيل جديد، لا درجة رقمية أو إثبات حق أو تكلفة استخدام كاملة.
+
+## مراجعة وثائق إضافية — الحركة الفيزيائية المستقلة والمحاذاة الصوتية
+
+مراجعة وثائق رسمية فقط؛ لا اختبار فعلي ولا اعتماد. الرتب والنجوم من اللقطة المجمدة.
+
+<a id="liabru-matter-js"></a>
+### liabru/matter-js — #2617 · 18,929 stars
+Repository: https://github.com/liabru/matter-js
+Code license: MIT, exact tag 0.20.0: https://github.com/liabru/matter-js/blob/0.20.0/LICENSE
+Official API (0.20.0): https://brm.io/matter-js/docs/classes/Engine.html ; https://brm.io/matter-js/docs/classes/Body.html ; https://brm.io/matter-js/docs/classes/Runner.html
+Function: lightweight JavaScript 2D rigid-body constraints, contact, friction, angular motion; CPU plausible from JS numerical simulation, no performance test. Existing Three.js rendering and photo-layer animation stay unchanged. For genuinely planar household object motion (e.g. a lid or sliding object), bake fixed 60 Hz simulation steps into 30 fps transforms once, then render absolute frame order. Do not rely on display runner, which may make different numbers of updates per display frame. No 3D collisions, deformable cloth, fluid behavior or guarantee of scientific fidelity. Distinct narrower 2D complement to existing reviewed 3D physics engines and bespoke keyframes; avoid porting broad engine for simple two-keyframe action.
+Qualification: pin actual source/dependency closure and sample asset rights; compare 60/120 Hz fixed steps, contact separation, plausible friction and settling, repeat/reordered frame identity (precomputed pose table, not mutable simulation state), same visual camera/lighting A/B against current keyframes, CPU ms/frame and peak memory. No adoption until geometry and native frame proof; do not change existing local motion gate.
+Priority: first practical visual experiment, conditional.
+Arabic: محاكاة حركة وتلامس ثنائية الأبعاد على CPU قبل الرندر؛ مناسبة لبعض الأجسام البسيطة، وليست بديلاً للثلاثي الأبعاد أو السوائل. لم يُختبر التشغيل.
+
+<a id="kaldi-asr-kaldi"></a>
+### kaldi-asr/kaldi — #3423 · 15,521 stars
+Repository: https://github.com/kaldi-asr/kaldi
+Metadata license NOASSERTION preserved; official source COPYING explicitly identifies Apache-2.0 file licenses and other included notices: https://github.com/kaldi-asr/kaldi/blob/master/COPYING (master read; exact immutable artifact still unpinned).
+Official technical docs: https://kaldi-asr.org/doc/hmm.html ; https://kaldi-asr.org/doc/lattices.html ; https://kaldi-asr.org/doc/tools.html ; https://kaldi-asr.org/doc/data_prep.html
+Function: GMM/HMM or neural acoustic pipeline, frame-level transition IDs, phone durations, word-boundary mapping, independent acoustic/graph costs in lattice. Useful reference for external evidence receipt design, unlike a text-only interpolation. Word boundary tool requires phone-position information, or compatible lexicon variant. A trivial equally-spaced training alignment or converted unit posterior is NOT acoustic evidence; positive forced path is not proof words actually spoken. CPU C++ design documented; full compiler/OpenFST/BLAS build, graph, GMM/DNN model and lexicon are substantial and not locally qualified. Separate model/dictionary/training/third-party terms unresolved. No download/build, no free-use approval despite source license.
+Qualification: compare known positive short words, negative omission/repetition/confusable/noise, raw frame transition path and genuine acoustic cost/normalization, exact feature frame offset and shift, independent lexical ASR and blinded annotation, predeclared negative acceptance, timing ≤180 ms only against actual independently annotated bounds. Do not count ali-to-post fabricated unit posteriors as calibrated. Resource and artifact-origin validation before any real execution. Existing lightweight PocketSphinx evaluation is a more bounded path; Kaldi lower-priority reference, not alternate route around an access/safety refusal.
+Arabic: مرجع لمحاذاة صوتية فعلية على مستوى الإطارات والفونيمات؛ متطلبات البناء والنموذج والقاموس والحقوق غير محسومة، ولا يُعتمد الآن.
+
+<a id="paddlepaddle-paddlespeech"></a>
+### PaddlePaddle/PaddleSpeech — #4458 · 12,702 stars
+Repository: https://github.com/PaddlePaddle/PaddleSpeech
+Code Apache-2.0 exact release r1.5.0: https://github.com/PaddlePaddle/PaddleSpeech/blob/r1.5.0/LICENSE ; https://github.com/PaddlePaddle/PaddleSpeech/releases/tag/r1.5.0
+Official pinned English LibriSpeech recipe explicitly documents CTC alignment and CPU path: https://github.com/PaddlePaddle/PaddleSpeech/blob/r1.5.0/examples/librispeech/asr1/README.md
+Function: independent Transformer/Conformer CTC English alignment, not a new narrator; potential diagnostic for Whisper zero-duration tokens. It also documents pretrained archive availability, but exact weights/dependencies/terms SHA, safe serialization and model file format NOT audited. Release notes indicate Paddle 3.0 beta adaptation; substantial runtime/data tooling, compatibility and ordinary CPU latency unknown. The example is a full ASR recipe, not proof of tiny offline word timing or ready-made one-step result. Need explicit token-to-word and feature frame mapping, not infer English boundaries from generic ASR score.
+Qualification: select exactly one authorized English model and freeze source/runtime/tokenizer; inspect weight/training/dictionary notices and static artifact closure before loading. One bounded no-network blind calibration using positive/omitted/confusable/repeated clips and noise; preserve full raw CTC log probabilities, forced path, blank/unknown allocations, actual positive supported token spans; compare independent transcript and annotations, ≤180 ms; measure wall/RSS + no external calls. Existing Kokoro voice policy unchanged, faster-whisper lexical crosscheck remains. Defer if dependency or model rights unresolved.
+Arabic: محاذاة CTC إنجليزية موثقة مع مسار CPU؛ وزن النموذج وتوقيته الحقيقي واستهلاك الذاكرة وتراخيصه لم تُفحص. لا تبديل للصوت.
+
+<a id="speechbrain-speechbrain"></a>
+### speechbrain/speechbrain — #4795 · 12,010 stars
+Repository: https://github.com/speechbrain/speechbrain
+Code Apache-2.0 exact v1.1.2: https://github.com/speechbrain/speechbrain/blob/v1.1.2/LICENSE
+Official versioned integration docs: https://speechbrain.readthedocs.io/en/v1.1.2/API/speechbrain.integrations.alignment.ctc_seg.html
+Function: independent CTC acoustic posterior extraction and text/audio segmentation, including segment score and fixed/automatic sample-to-frame mapping. This enables preserving actual posterior evidence and separating decoding from alignment. API segment confidence is path-specific, not calibrated probability or a word-boundary guarantee; use explicit one-token/one-word segmentation only if supported by a specific model, preserve raw token evidence. PyTorch/ctc-segmentation dependencies and CPU model resource cost unknown, exact English model and weights/training data terms not reviewed. No automatic retrieval via API, no model authorization and no generation use. More promising independent algorithm comparator than same-family Whisper wrappers, but substantially heavier than PocketSphinx.
+Qualification: authorized fixed English CTC artifact only, verify license/hash, dependency/serialization hygiene, CPU offline execution and exact feature stride/offset; compare raw posterior and path on separate annotated examples incl short imperatives and decimal expansions, negative silence, omitted and confusable words, repeated words, score calibration; never credit inserted/blank/interpolated spans. Independent transcript, verified annotations and unchanged 180 ms timing agreement. Measure memory/time and compare against current known-transcript diagnostic; no production admission from documentation.
+Arabic: استخراج احتمالات صوتية ومحاذاة CTC مستقلة؛ الثقة ليست ضماناً للتوقيت، ويلزم اختبار نموذج إنجليزي مرخص وCPU منفصل قبل الاستعمال.
+
