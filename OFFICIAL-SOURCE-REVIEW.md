@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 26 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 27 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -294,4 +294,19 @@
 - اختبار مقترح غير منفذ: مشهد اصطناعي ثابت لا ريلز (سطح مطفي، معدن، زجاج إن لزم، أشكال هندسية bevel بنفس الحجم، shadow contact). A baseline/B material response فقط مع نفس إضاءة/كاميرا/exposure. قارن highlight width/edge contrast/alpha/ground-contact وأربع عينات roughness monotonic، frame time/RSS، وتحكيم بصري أعمى محايد؛ رفض sheen بلا سبب أو عكس roughness، ثم اختبر B مع إضاءة ثانية لقياس الثبات.
 - القرار: P0 تثبيت مبادئ ضمن الموجود مرجعياً، لا أداة إضافية. هذه أول مراجعة focused في الكاتالوج فقط؛ المصدر مستخدم سابقاً. لا ادعاء ناتج جديد.
 - المصادر الرسمية: [official source 1](https://github.com/mrdoob/three.js/releases/tag/r184) · [official source 2](https://github.com/mrdoob/three.js/blob/r184/LICENSE) · [official source 3](https://github.com/mrdoob/three.js/blob/r184/src/materials/MeshStandardMaterial.js) · [official source 4](https://github.com/mrdoob/three.js/blob/r184/src/materials/MeshPhysicalMaterial.js) · [official source 5](https://threejs.org/manual/en/color-management.html)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — مراجع الحركة وتبادل الرسوم ومراجعة الصور وحدود الترخيص
+
+هذه مراجعة الوثائق فقط؛ مراجعة وثائق؛ لا تثبيت أو تشغيل أو اعتماد جديد. Palmier binary الحالي مستبعد صراحة، وباقي الاختبارات المقترحة HOLD.
+
+<a id="motiondivision-motion"></a>
+### motiondivision/motion — #903 (38,079 stars)
+- المصدر والإصدار: v15.1.0 (exact source tag, package manifest)؛ MIT GitHub source tag; Motion+ premium features and dependencies separate.
+- الوظيفة: بديل اختبار لمكتبة الحركة الحالية فقط: Motion animate يدعم عناصر DOM/SVG وكائنات JS وThree في timeline مع التحكم بالتشغيل والزمن، مناسب لمعاينة حركة rigid بدلاً من قطع مفاجئ. لا يضيف محاكاة أو فيزياء حقيقة بذاته. سبق بحثه خارج قائمة focused؛ ليس تثبيتاً جديداً.
+- الحدود: مكتبة JavaScript محلية، WAAPI أو JS backend حسب المسار. لا خدمة أو اشتراك للمكوّن المفتوح، Motion+ منفصل ويستبعد. لا تعتمد على wall clock/callback أو GPU support. الوثيقة الحية ليست اختباراً لـv15.1.0؛ exact tag source موجود، commit/full package hash غير مثبت. لا auto-updates.
+- اختبار مقترح غير منفذ: fixture 60 frame فيه طبقتا صورة وقناع وفاصل 15f، seek 0,59,15,3,15,0 عبر time controls، افحص قيم transform/opacity وpixel digest لكل seek مكرر؛ قارن output وp95 frame time مع Anime/Givemotion. إذا تداخل property-write أو تتغير قيمة لنفس frame أخرج المرشح.
+- القرار: P2 بديل فقط إذا حل مشكلة seek/توقيت غير محلولة بالمسار الحالي. لا تنافس أداة موجودة بلا فرق مثبت؛ no runtime.
+- حقول إثبات مقترحة مستقبلاً (ليست إيصال تنفيذ): upstream_tag, resolved_commit_sha (null until verified), license_path_and_sha256 (not acquired), manifest_sha256, backend=WAAPI_or_JS, fixed_frame_fps, seek_order_and_expected_values, synthetic_fixture_sha256, actual_output_hash (null), runtime_status=unexecuted
+- المصادر الرسمية: [official source 1](https://github.com/motiondivision/motion/blob/v15.1.0/LICENSE.md) · [official source 2](https://github.com/motiondivision/motion/blob/v15.1.0/packages/motion/package.json) · [official source 3](https://motion.dev/docs/animate)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
