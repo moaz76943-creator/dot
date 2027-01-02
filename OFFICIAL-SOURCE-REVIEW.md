@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 68 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 71 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -632,4 +632,38 @@
 - اختبار مقترح غير منفذ: 45s clip اصطناعي من اختبار Video.js بثلاثة chapters ومسار subtitle منفصل، افتح محلياً، انتقل لكل chapter وقارن ffprobe timestamps، افحص بداية/وسط/نهاية subtitle ووضع seek؛ file hash ثابت ولا network. قارن على جهازين لاحقاً إذا مصرح. لا تحويل أو نشر.
 - القرار: P2 اختيار مراجعة GUI للمستخدم، لا تكرار mpv في كل render. إن كان mpv sufficient فلا تضف.
 - المصادر الرسمية: [official source 1](https://github.com/videolan/vlc/blob/3.0.23/COPYING) · [official source 2](https://github.com/videolan/vlc/blob/3.0.23/COPYING.LIB) · [official source 3](https://github.com/videolan/vlc/blob/3.0.23/README) · [official source 4](https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/playback.html) · [official source 5](https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/subtitles.html) · [official source 6](https://mailman.videolan.org/pipermail/www-doc/2026-January/008758.html)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — المواد والواقعية البصرية: مراجع PBR وهندسة وتلوين
+
+هذه مراجعة الوثائق فقط؛ مراجعة مرجع Three.js الموجود ومراجع مشروطة أخرى؛ لا ادعاء تشغيل جديد أو اعتماد أو درجة رقمية، وكل اختبار جديد HOLD حتى تجربة مستقلة.
+
+<a id="tangency-labs-solidcraft"></a>
+### tangency-labs/solidcraft — #1932 (23,946 stars)
+- المصدر والإصدار: v0.80.0؛ MIT OR Apache-2.0 exact tag; separate brand/asset notices per ATTRIBUTION.
+- الوظيفة: CAD parametric للعنصر الجامد من أبعاد صحيحة (bevels/fillets/joints) وتبادل STEP/glTF. قد يزيل شكل لعبة رخيصة بسبب هندسة غير دقيقة. لا حاجة إلى كل أداة CAD: FreeCAD/Sculta موجودة كمرجع أو HOLD، قارن خياراً فقط إذا احتجنا mesh يعجز عنه primitives.
+- الحدود: Desktop Win/Mac/Linux/web؛ وثائق headless CLI وتصدير/snapshot موجودة، Rust/Cargo >=1.100. واجهة web WebGPU أو WebGL2؛ headless geometry لا يثبت headless CPU render. لا GPU/cloud/API لازم للـgeometry الموثقة لكن لا قياس تكلفة بناء/ذاكرة، build كبير محتمل. لا تشغيل MCP، wasm plugin أو command JSON خارجي، ولا استعمال عينات أو HDR دون ترخيصها.
+- اختبار مقترح غير منفذ: fixture أصلي لكتلة مستطيلة منخفضة التعقيد بحدود rounded وفتحة دائرية واحدة غير وظيفية. بعد تصريح واكتمال الأمان فقط: صدّر glTF/STEP، قارن أبعاد/normal/watertight topology وعدد triangles مع primitives الحالية، repeat hash/geometry stats، ثم PBR lighting ثابت من المحرك الموجود. قارن زمن ومنحنى silhouette، reject إذا زادت الكلفة بلا قيمة.
+- القرار: P2/HOLD: بديل هندسة عند حاجة مثبتة، ليس محرك إنتاج ولا مبرر لإعادة محاولة Sculta المرفوضة. لا تنزيل حالياً.
+- المصادر الرسمية: [official source 1](https://github.com/tangency-labs/solidcraft/releases/tag/v0.80.0) · [official source 2](https://github.com/tangency-labs/solidcraft/blob/v0.80.0/LICENSE-MIT) · [official source 3](https://github.com/tangency-labs/solidcraft/blob/v0.80.0/LICENSE-APACHE) · [official source 4](https://github.com/tangency-labs/solidcraft/blob/v0.80.0/ATTRIBUTION.md) · [official source 5](https://github.com/tangency-labs/solidcraft/blob/v0.80.0/README.md) · [official source 6](https://github.com/tangency-labs/solidcraft/blob/v0.80.0/docs/building.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="google-filament"></a>
+### google/filament — #2245 (21,578 stars)
+- المصدر والإصدار: v1.82.0 source review; existing isolated 9-file reference commit 5c17d0061eff010ee986c20237ee2d9d57363766 (not assumed same tag)؛ Apache-2.0 exact code root; example assets/envmaps separate unverified.
+- الوظيفة: وثائق PBR/BRDF/IBL مرجع عملي مستقل للتدرج بين الخشونة والانعكاس وFresnel والمواد والضوء. gltfio loader وmatc للمنظومة نفسها. لدينا أصلاً مرجع Filament معزول لا يتم تنفيذه؛ يمكن استخلاص قواعد فحص لمعدّاتنا الأصلية بدون إدخال runtime.
+- الحدود: المشروع رسمي GPU class OpenGL/Metal/Vulkan/ES؛ ليس CPU-only حتى لو كان mobile efficient. لا تثبيت أو build أو shader أو sample import؛ matc مطابق إصدار runtime إن جرى اختبار مستقل مستقبلاً. لا ترخيص مفترض لكل assets ولا claim أن 9-file quarantine هو كامل Filament أو نفس الإصدار.
+- اختبار مقترح غير منفذ: استخدم المقارنة الاصطناعية الأربعة نفسها على renderer الموجود فقط؛ اختبر استجابة خشونة/زاوية مختلفة مع لون/إضاءة ثابتة، توقع اتجاه specular response من النظرية لا نسخ code. إذا احتجنا محركاً مستقلاً لاحقاً، أولاً عزل وتحقق backend CPU support ثم نفس fixture، لا نشر أو استخدام GPU مؤجر.
+- القرار: P1 مرجع معرفة فقط. لا استبدال، لا تشغيل أو نقل shader quarantine، لا تضخيم عدد الأدوات.
+- المصادر الرسمية: [official source 1](https://github.com/google/filament/releases/tag/v1.82.0) · [official source 2](https://github.com/google/filament/blob/v1.82.0/LICENSE) · [official source 3](https://github.com/google/filament/blob/v1.82.0/README.md) · [official source 4](https://google.github.io/filament/Filament.md.html)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="storytold-lightcraft"></a>
+### storytold/lightcraft — #2903 (17,574 stars)
+- المصدر والإصدار: v0.24.0؛ MIT and Apache-2.0 license files at tag; asset/model/font/demo-image/component rights separately, attribution file not retrieved.
+- الوظيفة: تحرير still غير هدّام scene-referred/RGB float 32bit لعلاج المسطحات المطفية والملمس/الظلال/اللون على مصادر الصور قبل compositing، ليس معالجة فيديو ولا مولد 3D. قد يستخدم كأداة مراجعة grade للعناصر الأصلية وليس توليد texture أو مبالغات unsharp.
+- الحدود: README يصرح CPU fallback وGPU compute؛ وجود CPU mode لا يثبت سرعة واقعية. الأرقام الواردة على Apple M4 Pro ليست CPU-only. Alpha، Rust >=1.95، تقارير OOM أثناء بناء release على 16GB، المستودع يقول بعض اختبارات GPU/الأصول تتخطى عند الغياب، video editing غير منجز. CLI موجود؛ لا فتح مكتبة Pictures أو GUI control port أو auto update/model imports. no telemetry/account وفق README لا ضمان من اختبارنا. لا تشغيل أو استيراد demo/face models/fonts أو صور طرف ثالث.
+- اختبار مقترح غير منفذ: 6 stills اصطناعية 512px (dark metal, matte ceramic, diffuse fabric, gradient, highlight clipping, alpha mask)؛ طبق grade محدود A/B غير مدمر وحفظ bytes الأصل، افحص clipping/halo/ΔE patches/alpha وثبات الناتج من CLI CPU المتوقع. قارن أداة التدرج الحالية أو Darktable؛ لا زيادة build overhead إذا لم تظهر فائدة ملموسة.
+- القرار: P2/HOLD مصدر مرجعي للتلوين فقط؛ لا اعتماد alpha أو GPU claims أو CPU performance قبل قياس.
+- المصادر الرسمية: [official source 1](https://github.com/storytold/lightcraft/releases/tag/v0.24.0) · [official source 2](https://github.com/storytold/lightcraft/blob/v0.24.0/LICENSE-MIT) · [official source 3](https://github.com/storytold/lightcraft/blob/v0.24.0/LICENSE-APACHE) · [official source 4](https://github.com/storytold/lightcraft/blob/v0.24.0/README.md)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
