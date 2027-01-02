@@ -1,0 +1,23 @@
+{
+  "status": "PASS_SYNTHETIC_REVERSIBLE_ONLY",
+  "python": "3.12.16",
+  "rows": 1000,
+  "status_counts": {
+    "PASS": 600,
+    "FAIL": 200,
+    "HOLD": 200
+  },
+  "source_bytes": 676480,
+  "packet_bytes": 140026,
+  "saved_bytes": 536454,
+  "saved_fraction": 0.7930079233680227,
+  "encode_seconds": 0.057700337005371694,
+  "decode_seconds": 0.05696646100113867,
+  "source_sha256": "b8300c1993fbcd63e0da0955d9642e4f7057e4900398111c512d991a775af15e",
+  "restored_sha256": "b8300c1993fbcd63e0da0955d9642e4f7057e4900398111c512d991a775af15e",
+  "packet_sha256": "b73b6453b1e53b32da995d45e5a1644c0108d7728602c16c2ec8a6e87de199ef",
+  "exact_round_trip": true,
+  "second_encode_identical": true,
+  "scope": "1000 original synthetic receipts, not token count nor production performance",
+  "limits": "canonical source bytes, not original whitespace"
+}

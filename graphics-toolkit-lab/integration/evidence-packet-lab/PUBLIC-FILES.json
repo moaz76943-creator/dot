@@ -1,0 +1,34 @@
+{
+  "schema": "dot-public-source-allowlist-v1",
+  "status": "HOLD_PRODUCTION_INTEGRATION",
+  "paths": [
+    {
+      "path": "evidence_packet.py",
+      "sha256": "654b3a7043881deeafb86d5ce01fe7b8b97604344fac73cbd09363e84385a53c"
+    },
+    {
+      "path": "test_evidence_packet.py",
+      "sha256": "5cad1f1482acc5107d2f3ba2d51ce842618475ed0e94a49221073f7327558535"
+    },
+    {
+      "path": "benchmark.py",
+      "sha256": "a23486a10ec66392d703d76e7e30ffe6bc60b4dfee1c38dd59a7351a9a5301bd"
+    },
+    {
+      "path": "BENCHMARK.json",
+      "sha256": "f19b870f969113058eea5adafc9fef6530aa45ae2794c9aa934c0dcb7dabf000"
+    },
+    {
+      "path": "MEASURED-PROOF.json",
+      "sha256": "b8b99fe5e6bc17bf4de9cb6e2c3afe6189331d9f2aeb16878fa48c713f1b0558"
+    },
+    {
+      "path": "README.md",
+      "sha256": "24b4c9273438c3411c98e1cd622e69c8ede9fcfc29a82d0da471e191dab11fdc"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "fa298986f87510a8a16a545c0374b6cb077ad77df5b53a58ab421c944971710e"
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "classification": "SYNTHETIC_ONLY_CANDIDATE_RETRIEVAL",
+  "topics": 108,
+  "positive_queries": 15,
+  "negative_queries": 5,
+  "candidate_at5": {
+    "micro_precision_at5": 0.6,
+    "micro_recall_at5": 1.0,
+    "top1_positive_hits": 15,
+    "tp": 15,
+    "fp": 10,
+    "fn": 0,
+    "rows": [
+      {
+        "query": "oven heat loss when door opens",
+        "expected": "S-oven-loss",
+        "returned": [
+          "S-oven-loss",
+          "S-window",
+          "S-oven-preheat"
+        ],
+        "hit": true
+      },
+      {
+        "query": "oven preheating before baking",
+        "expected": "S-oven-preheat",
+        "returned": [
+          "S-oven-preheat",
+          "S-oven-loss"
+        ],
+        "hit": true
+      },
+      {
+        "query": "P trap water seal blocks drain odours",
+        "expected": "C029",
+        "returned": [
+          "C029"
+        ],
+        "hit": true
+      },
+      {
+        "query": "dryer moisture sensor ends cycle",
+        "expected": "S-dryer-sensor",
+        "returned": [
+          "S-dryer-sensor"
+        ],
+        "hit": true
+      },
+      {
+        "query": "washing machine wet towel vibration",
+        "expected": "S-washer-vibration",
+        "returned": [
+          "S-washer-vibration"
+        ],
+        "hit": true
+      },
+      {
+        "query": "vacuum bag towel storage",
+        "expected": "S-storage",
+        "returned": [
+          "S-storage"
+        ],
+        "hit": true
+      },
+      {
+        "query": "clean towels with washing detergent",
+        "expected": "S-cleaning",
+        "returned": [
+          "S-cleaning",
+          "S-washer-vibration"
+        ],
+        "hit": true
+      },
+      {
+        "query": "كيف تمنع المياه روائح شبكة الصرف",
+        "expected": "C029",
+        "returned": [
+          "C029",
+          "S-dry-trap"
+        ],
+        "hit": true
+      },
+      {
+        "query": "تسخين الفرن مسبقاً قبل الخبز",
+        "expected": "S-oven-preheat",
+        "returned": [
+          "S-oven-preheat"
+        ],
+        "hit": true
+      },
+      {
+        "query": "تخزين المناشف بكيس الهواء",
+        "expected": "S-storage",
+        "returned": [
+          "S-storage",
+          "S-cleaning"
+        ],
+        "hit": true
+      },
+      {
+        "query": "إِنسِداد الأنابيب بدهون الطّبخ",
+        "expected": "S-grease",
+        "returned": [
+          "S-grease"
+        ],
+        "hit": true
+      },
+      {
+        "query": "cooking grease clogs pipe",
+        "expected": "S-grease",
+        "returned": [
+          "S-grease"
+        ],
+        "hit": true
+      },
+      {
+        "query": "window insulation reduces heat loss",
+        "expected": "S-window",
+        "returned": [
+          "S-window",
+          "S-oven-loss"
+        ],
+        "hit": true
+      },
+      {
+        "query": "induction pan magnetic bottom",
+        "expected": "S-pan",
+        "returned": [
+          "S-pan"
+        ],
+        "hit": true
+      },
+      {
+        "query": "dry floor drain smells",
+        "expected": "S-dry-trap",
+        "returned": [
+          "S-dry-trap"
+        ],
+        "hit": true
+      },
+      {
+        "query": "oven temperature calibration",
+        "expected": null,
+        "returned": [
+          "S-oven-preheat"
+        ],
+        "hit": false
+      },
+      {
+        "query": "drain cover cleaning",
+        "expected": null,
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "towel storage drying rack",
+        "expected": null,
+        "returned": [
+          "S-storage",
+          "S-dryer-sensor"
+        ],
+        "hit": false
+      },
+      {
+        "query": "recycling glass bottles",
+        "expected": null,
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "frigorifico congelacion",
+        "expected": null,
+        "returned": [],
+        "hit": false
+      }
+    ]
+  },
+  "normalized_exact_at5": {
+    "micro_precision_at5": 1.0,
+    "micro_recall_at5": 0.3333333333333333,
+    "top1_positive_hits": 5,
+    "tp": 5,
+    "fp": 0,
+    "fn": 10,
+    "rows": [
+      {
+        "query": "oven heat loss when door opens",
+        "expected": "S-oven-loss",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "oven preheating before baking",
+        "expected": "S-oven-preheat",
+        "returned": [
+          "S-oven-preheat"
+        ],
+        "hit": true
+      },
+      {
+        "query": "P trap water seal blocks drain odours",
+        "expected": "C029",
+        "returned": [
+          "C029"
+        ],
+        "hit": true
+      },
+      {
+        "query": "dryer moisture sensor ends cycle",
+        "expected": "S-dryer-sensor",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "washing machine wet towel vibration",
+        "expected": "S-washer-vibration",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "vacuum bag towel storage",
+        "expected": "S-storage",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "clean towels with washing detergent",
+        "expected": "S-cleaning",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "كيف تمنع المياه روائح شبكة الصرف",
+        "expected": "C029",
+        "returned": [
+          "C029"
+        ],
+        "hit": true
+      },
+      {
+        "query": "تسخين الفرن مسبقاً قبل الخبز",
+        "expected": "S-oven-preheat",
+        "returned": [
+          "S-oven-preheat"
+        ],
+        "hit": true
+      },
+      {
+        "query": "تخزين المناشف بكيس الهواء",
+        "expected": "S-storage",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "إِنسِداد الأنابيب بدهون الطّبخ",
+        "expected": "S-grease",
+        "returned": [
+          "S-grease"
+        ],
+        "hit": true
+      },
+      {
+        "query": "cooking grease clogs pipe",
+        "expected": "S-grease",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "window insulation reduces heat loss",
+        "expected": "S-window",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "induction pan magnetic bottom",
+        "expected": "S-pan",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "dry floor drain smells",
+        "expected": "S-dry-trap",
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "oven temperature calibration",
+        "expected": null,
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "drain cover cleaning",
+        "expected": null,
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "towel storage drying rack",
+        "expected": null,
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "recycling glass bottles",
+        "expected": null,
+        "returned": [],
+        "hit": false
+      },
+      {
+        "query": "frigorifico congelacion",
+        "expected": null,
+        "returned": [],
+        "hit": false
+      }
+    ]
+  },
+  "candidate_timing": {
+    "batch_queries": 20,
+    "repeats": 5,
+    "observed_ms": [
+      6.315211,
+      11.607785,
+      12.364335,
+      4.923348,
+      4.734364
+    ],
+    "median_ms_per_query": 0.31576055
+  },
+  "exact_timing": {
+    "batch_queries": 20,
+    "repeats": 5,
+    "observed_ms": [
+      0.346741,
+      0.281263,
+      0.29729,
+      0.295902,
+      0.309492
+    ],
+    "median_ms_per_query": 0.0148645
+  },
+  "source_sha256": {
+    "topic_candidates.py": "b6ae8e9dd343b66636b693962c3e03a127289c8ba922afc66a82db7da67287a2",
+    "test_topic_candidates.py": "df6653b80a65bd52875b2eafad7c626a1c430e38f6f26ab3d770a8c4063c2b48",
+    "benchmark.py": "38f1176bb7c89e46a4a78e82bfe95df63c76ed85b317088ecf0f6dca3c0b03d7"
+  },
+  "limitations": "Hand-designed synthetic aliases/queries, small correlated corpus, mostly easy unrelated distractors, no private state or real semantic label set. Precision counts every returned alternative candidate as false when not same concept. No production confidence, automatic decisions, multilingual translation or observed time saved."
+}

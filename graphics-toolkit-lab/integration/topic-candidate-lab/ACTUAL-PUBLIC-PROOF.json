@@ -1,0 +1,71 @@
+{
+  "scope": "five manually written queries against 119 public allocation entries (108 assignments + 11 holds), exact source index, not production duplicate decision or objective label set; no private Muse status known.",
+  "public_source": "https://github.com/moaz76943-creator/dot/blob/5e78f51a8851f723c7ca23572a35cebc38cbac23/studio/dot-reproduction/script-queue/TOPIC-ALLOCATION.json",
+  "source_sha256": "615a3e43edee1ef8e9733c6da1c382abd6b04078c1138671d5bcfc153b0c42a8",
+  "verified_assignments": 108,
+  "verified_holds": 11,
+  "elapsed_s": 0.002044786000624299,
+  "queries": [
+    {
+      "case": "C029-known-paraphrase",
+      "query": "منع روائح شبكة الصرف بالمياه",
+      "expected": "C029",
+      "stable_id": null,
+      "candidate_ids": [
+        "C029"
+      ],
+      "exact_ids": [],
+      "expected_in_top5": true,
+      "source_status": "HOLD_PRIVATE_IN_FLIGHT_UNKNOWN"
+    },
+    {
+      "case": "C029-id",
+      "query": "موضوع مصارف منزلي",
+      "expected": "C029",
+      "stable_id": "C029",
+      "candidate_ids": [
+        "C029"
+      ],
+      "exact_ids": [
+        "C029"
+      ],
+      "expected_in_top5": true,
+      "source_status": "HOLD_PRIVATE_IN_FLIGHT_UNKNOWN"
+    },
+    {
+      "case": "C012-near",
+      "query": "تفوق المضخة الحرارية في ظروف محددة",
+      "expected": "C012",
+      "stable_id": null,
+      "candidate_ids": [
+        "C012"
+      ],
+      "exact_ids": [],
+      "expected_in_top5": true,
+      "source_status": "HOLD_PRIVATE_IN_FLIGHT_UNKNOWN"
+    },
+    {
+      "case": "C015-near",
+      "query": "مروحة السقف لا تبرد الغرفة الفارغة",
+      "expected": "C015",
+      "stable_id": null,
+      "candidate_ids": [
+        "C015"
+      ],
+      "exact_ids": [],
+      "expected_in_top5": true,
+      "source_status": "HOLD_PRIVATE_IN_FLIGHT_UNKNOWN"
+    },
+    {
+      "case": "different",
+      "query": "كيف أصنع إطار صورة خشبي",
+      "expected": null,
+      "stable_id": null,
+      "candidate_ids": [],
+      "exact_ids": [],
+      "expected_in_top5": null,
+      "source_status": "HOLD_PRIVATE_IN_FLIGHT_UNKNOWN"
+    }
+  ],
+  "status": "HOLD_PRIVATE_IN_FLIGHT_UNKNOWN; CANDIDATES_ONLY"
+}

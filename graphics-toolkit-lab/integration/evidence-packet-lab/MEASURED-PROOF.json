@@ -1,0 +1,37 @@
+{
+  "schema": "dot-evidence-real-public-selection-v1",
+  "status": "PASS_SELECTED_ACTUAL_PUBLIC_ROWS_ONLY",
+  "production_status": "HOLD_NOT_INTEGRATED",
+  "python": "3.12.16",
+  "source_public_path": "integration/release-clean-proof/4048eb7-proof.json",
+  "source_file_sha256": "fecf204faeb132a12051708d31850e7b2aa97cd5097ff3e0e2f3d42ec71b6c29",
+  "source_commit_recorded_in_proof": "4048eb7cc344a6ff20d375453e04e06bc367cb86",
+  "source_file_bytes": 27358,
+  "selection": "default.checks and native.checks only; every original row and field retained in original order, adding explicit phase field. Not the entire proof.",
+  "phase_counts": {
+    "default": 109,
+    "native": 110
+  },
+  "status_counts": {
+    "PASS": 219
+  },
+  "selected_rows": 219,
+  "selected_canonical_bytes": 18311,
+  "packet_bytes": 5724,
+  "saved_bytes": 12587,
+  "saved_fraction": 0.6874010157828627,
+  "encode_seconds": 0.0024241080027422868,
+  "decode_seconds": 0.0026888190041063353,
+  "selected_canonical_sha256": "6beba98d4af4c65edb16f89d69f7dcb930d41902ec0d93e36eb1cd04b3c16970",
+  "restored_canonical_sha256": "6beba98d4af4c65edb16f89d69f7dcb930d41902ec0d93e36eb1cd04b3c16970",
+  "packet_sha256": "d8e8bd209fb5e2ccf720b39bc1fd087ba56df8921492448241773024ce224629",
+  "exact_round_trip": true,
+  "source_unchanged": true,
+  "second_encode_identical": true,
+  "limitations": [
+    "actual previously recorded public checks, not freshly executed checks",
+    "subset, not whole file or authoritative replacement",
+    "byte count only, not tokens or renderer speed",
+    "no source data or raw packed packet distributed here"
+  ]
+}
