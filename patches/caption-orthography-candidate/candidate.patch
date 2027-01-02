@@ -1,0 +1,78 @@
+--- a/engine/spoken_tokens.py
++++ b/engine/spoken_tokens.py
+@@ -1,12 +1,14 @@
+ """Conservative ASR orthography equivalence; never substitute a spoken number.
+ 
++Right apostrophe U+2019 equals ASCII U+0027 for comparison only.
++An isolated literal decimal is a single atom, never a spoken expansion.
+ Only an isolated, single digit and its exact ordinary English cardinal spelling
+-are treated alike. Multi-digit numbers, decimals, numeric dates/ratios/ranges,
++are treated alike. Multi-digit number values and decimal values are not converted; numeric dates/ratios/ranges,
+ ordinals, and all other words remain untouched.
+ """
+ import re
+ 
+-TOKEN = re.compile(r"[a-z0-9]+(?:'[a-z]+)?")
++TOKEN = re.compile(r"(?<![a-z0-9.])(?:[0-9]+\.[0-9]+)(?![a-z0-9]|\.[0-9])|[a-z0-9]+(?:['’][a-z]+)?", re.I)
+ DIGITS = dict(zip("0123456789", "zero one two three four five six seven eight nine".split()))
+ 
+ 
+@@ -14,7 +16,7 @@
+     text = value.lower()
+     out = []
+     for m in TOKEN.finditer(text):
+-        token = m.group()
++        token = m.group().replace("’", "'")
+         a, b = m.span()
+         paired_before = a >= 2 and text[a-1] in ".,:/-" and text[a-2].isdigit()
+         paired_after = b+1 < len(text) and text[b] in ".,:/-" and text[b+1].isdigit()
+--- a/engine/caption_ass.py
++++ b/engine/caption_ass.py
+@@ -3,7 +3,7 @@
+ import argparse,json,math,re
+ from pathlib import Path
+ from fontTools.ttLib import TTFont
+-from engine.spoken_tokens import spoken_tokens
++from engine.spoken_tokens import spoken_tokens, TOKEN
+ FONT=Path(__file__).resolve().parents[1]/'assets/fonts/Montserrat_700Bold.ttf'
+ SIZE=94
+ WIDTH=840  # 80..1000, with conservative extra margin for outlines/kerning
+@@ -60,10 +60,17 @@
+ def script_boundaries(rows,script):
+     # The synthesised sentence punctuation comes from the exact script, not
+     # punctuation guessed by ASR. ASR still supplies every clock boundary.
+-    tokens=list(re.finditer(r"[a-z0-9]+(?:'[a-z]+)?",script,re.I));cursor=0
++    tokens=list(TOKEN.finditer(script));cursor=0
+     for row in rows:
+         n=len(normal(row['word']))
+         if not n or cursor+n>len(tokens):raise ValueError('invalid script token alignment')
++        # One literal decimal must bind to exactly one positively timed ASR row.
++        # Spelled/split forms require independently verified author-ledger evidence;
++        # this candidate does not implement or implicitly accept that path.
++        source_atoms = [m.group() for m in tokens[cursor:cursor+n]]
++        if any(re.fullmatch(r'[0-9]+\.[0-9]+', atom) for atom in source_atoms):
++            if n!=1 or not re.fullmatch(r'[0-9]+\.[0-9]+[,.:;!?]*',row['word']):
++                raise ValueError('decimal requires one independently observed literal atom')
+         end=tokens[cursor+n-1].end()
+         following=script[end:tokens[cursor+n].start()] if cursor+n<len(tokens) else script[end:]
+         row['sentence_end']=bool(re.search(r'[.!?](?:["\']*)\s*$' if cursor+n==len(tokens) else r'[.!?](?:["\']*)\s+',following))
+@@ -121,6 +128,19 @@
+ """
+ def build(asr,script,measure):
+     words=word_rows(asr)
++    # Do not reinterpret ambiguous chained/suffixed numeric punctuation as
++    # standalone decimal atoms; leave other numeric forms unchanged.
++    for value in (script, ' '.join(w['word'] for w in words)):
++        decimals={(m.start(),m.end()) for m in TOKEN.finditer(value)
++                  if re.fullmatch(r'[0-9]+\.[0-9]+',m.group())}
++        for m in re.finditer(r'(?=([0-9]+\.[0-9]+))',value):
++            a,b=m.span(1)
++            # Ignore interior starts of a multi-digit integer's same match.
++            if a>0 and value[a-1].isdigit():continue
++            if ((a,b) not in decimals or
++                (a and value[a-1] in '+-') or
++                (b<len(value) and value[b] in '%+-/')):
++                raise ValueError('unsupported or ambiguous decimal spelling')
+     spoken=normal(' '.join(w['word'] for w in words));expected=normal(script)
+     if spoken!=expected:raise ValueError('ASR words differ from script; no invented alignment')
+     words=script_boundaries(words,script)

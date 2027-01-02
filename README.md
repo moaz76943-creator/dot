@@ -25,3 +25,7 @@ Optional original source modules for flexible reel editing and studio work. Choo
 | `core/macro-stage-lab` | Parameterized continuous backdrop geometry for a Three.js scene | `node --test cyclorama.test.mjs` |
 
 Run tests in each module's directory. Python modules are local-only; feature visibility, motion rehearsal, recurrence, spatial-motion, matte-leakage caption-outline and matched-state advice require a separately trusted NumPy installation. Other Python modules use the standard library. The studio geometry helper is dependency-free JavaScript and is intended for a separately verified renderer. No model API, publishing or package installation is performed by these tools. Read each module's limitations; synthetic tests are not proof of production quality or compatibility with an external editor. Retain original source and data, review real output independently, and keep credentials outside the repository.
+
+## Separate source-only patch candidate
+
+See `patches/caption-orthography-candidate` for a narrow, non-deployed caption tokenizer patch, exact baseline/candidate source and self-contained synthetic test scripts. It has a separate pinned dependency/font contract; the generic module test total excludes it. No local production files, runtime logs, or user media are included.
