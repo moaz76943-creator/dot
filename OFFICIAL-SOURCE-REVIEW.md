@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 74 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 78 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -703,4 +703,48 @@
 - القرار: EXCLUDE_CURRENT_BINARY لا يدخل مجموعة الأدوات، توثيق license trap فقط. لا اختيار حتى source/OS/terms المناسبة منفصلة وبحاجة فعلية.
 - حقول إثبات مقترحة مستقبلاً (ليست إيصال تنفيذ): source_tag_evaluated, historical_source_ref=last-gpl-source, binary_proprietary=true, matching_source_published=false, OS=macOS26_arm64, artifact_sha256=null, decision=EXCLUDE_CURRENT_BINARY, no_install=true
 - المصادر الرسمية: [official source 1](https://github.com/palmier-io/palmier-pro/releases/tag/v1.1.0) · [official source 2](https://github.com/palmier-io/palmier-pro/blob/v1.1.0/LICENSE) · [official source 3](https://github.com/palmier-io/palmier-pro/blob/v1.1.0/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — مراجع الحركة المحلية والفصل الدقيق والتوقيت
+
+هذه مراجعة الوثائق فقط؛ مراجعة الوثائق فقط؛ لا تثبيت أو تشغيل أو اعتماد. الاختبارات المقترحة HOLD؛ نطاق الأشياء المنزلية الآمنة حصراً واستبعاد كل وحدات أو ميزات غير مناسبة.
+
+<a id="facebookresearch-detectron2"></a>
+### facebookresearch/detectron2 — #1033 (35,050 stars)
+- المصدر والإصدار: v0.6 official latest listed release; exact release tag, full SHA not checked؛ Apache-2.0 code; Model Zoo v0.6 weights CC BY-SA 3.0 (attribution/share-alike); separate dataset/weight-specific audit mandatory.
+- الوظيفة: Instance segmentation لإنتاج matte مرشحة لجسم منفصل يمكن تحريكه فوق خلفية ثابتة، وليس matte دقيقة hair/fine edge ولا محرك تغيير موضعي. استخدام offline للمصدر فقط بعد الترخيص؛ geometry/occlusion/reconstruction عبر محركنا الحالي، OpenCV/mask hand-authored baseline أفضل إذا لم توجد فائدة.
+- الحدود: توثيق INSTALL يدعم inference CPU لمعظم النماذج لا training؛ PyTorch/C++/torchvision legacy dependency compatibility وRAM/latency غير مقاسة، وأرقام Model Zoo على V100 لا تقارن بلابتوب. Model weights بصيغة pickle، لا تحميل أو تنفيذ أو تثبيت؛ يمنع افتراض الثقة بالوزن حتى تدقيق artifact/serialization.
+- اختبار مقترح غير منفذ: 10 صور أصلية لأشياء منزلية صلبة منفصلة و2 negative overlap؛ matte يدوي موثوق كمرجع مقابل الأدوات الموجودة. قِس IoU وboundary F وpixels تسرب على خلفية متباينة بعد نقل الجسم، median/p95 CPU/RSS؛ لا فيديو كامل ولا full-frame AI، فقط فصل أولي مع QA. توقف إذا لم تتفوق أو تعذر ترخيص/احتواء الوزن.
+- القرار: HOLD_WEIGHTS_AND_CPU
+- المصادر الرسمية: [official source 1](https://github.com/facebookresearch/detectron2/releases) · [official source 2](https://github.com/facebookresearch/detectron2) · [official source 3](https://github.com/facebookresearch/detectron2/blob/main/INSTALL.md) · [official source 4](https://github.com/facebookresearch/detectron2/blob/v0.6/MODEL_ZOO.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="img2threejs-img2threejs"></a>
+### img2threejs/img2threejs — #1861 (24,491 stars)
+- المصدر والإصدار: v2.6.1, release short commit 48067c2 (full SHA not verified)؛ Apache-2.0 source at v2.6.1; dependencies, plugins, asset rights separate.
+- الوظيفة: إعادة بناء جسم صلب من صورة مصرح بها إلى نموذج Three قابل للتحرير مع نقاط دوران وأجزاء مستقلة. مفيد لدوران غطاء أو فتح مفصل فعلي في عمق حقيقي؛ ليس تحريكاً للصورة نفسها ولا استخراج شبكة مطابقاً للواقع. آلية مراحل الفحص والتصحيح مفيدة كمرجع للمحرك الحالي.
+- الحدود: Node≥18، Python≥3.10، Git ووكيل خارجي حسب التوثيق؛ مسار procedural-generic دون plugins ممكن نظرياً، لكنه لا يعني صفر توكن أو جودة مطابقة، CPU/WebGL غير مقاس. لا تثبيت للـ skill أو تشغيل تعليماته؛ استبعاد كل plug-ins ومزايا المؤثرات غير الملائمة، أي cloud/provider أو موارد غير مرخصة.
+- اختبار مقترح غير منفذ: صورة أصلية لعلبة تخزين بمفصل مستدير واحد: إنشاء جسمين مستقلين وpivot مناسب دون texture من الصورة الخارجية. قارن نموذجنا Three اليدوي مع مخرجات المرشح: silhouette IoU في 3 زوايا، خطأ محور المفصل، عدم تشوه الجسم، 60 إطاراً مع حركة غطاء ثابتة الكاميرا، زمن البناء/RSS/وقت الوكيل. لا نعلن مطابقة خفية من صورة واحدة.
+- القرار: HOLD_REFERENCE_ONLY
+- المصادر الرسمية: [official source 1](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.1) · [official source 2](https://github.com/img2threejs/img2threejs/blob/v2.6.1/LICENSE)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="adobe-webplatform-snap-svg"></a>
+### adobe-webplatform/Snap.svg — #3934 (13,997 stars)
+- المصدر والإصدار: 0.5.1 in upstream master package.json; no release, tag inaccessible, exact commit unverified؛ Apache-2.0 code; retain NOTICE for third-party Eve and demo components; no demo assets.
+- الوظيفة: أداة SVG متخصصة في تحريك opacity/mask/clip ونقاط المسار داخل طبقة واحدة. مفيدة لتحريك ماتّة تكشف ماء أو فتحة، دون تكبير صورة كاملة. لا حاجة إلى engine جديد: Givemotion/Three/GSAP يمكنها استهلاك matte vector إذا ثبتت قابلية seek؛ Paper/SVG الحالي يغطي كثيراً من الوظائف.
+- الحدود: JS/DOM/SVG في متصفح، لا GPU requirement مثبت ولا وقت رندر فعلي. قديمة، README يذكر PhantomJS للاختبارات؛ لا تشغيل legacy tooling، لا SVG خارجي أو تحميل Ajax. Element.animate يعتمد الزمن فلا يُستخدم مباشرة في deterministic export؛ تعيين attr من frame index فقط بعد اختبار.
+- اختبار مقترح غير منفذ: اختبار matte أصلية ذات مسار Bezier مستمر: تحريك حد مقنع أمام texture ثابتة 60 إطاراً؛ مقارنة SVG/Givemotion الحالي. افحص alpha edge leakage خارج المنطقة صفر، continuity وتطابق seek عشوائي، عدم حركة الخلفية، p95 wall-time/RSS؛ إذا لا تفوق واضح اتركها مرجعاً فقط.
+- القرار: HOLD_OVERLAP_LEGACY
+- المصادر الرسمية: [official source 1](https://github.com/adobe-webplatform/Snap.svg/blob/master/package.json) · [official source 2](https://github.com/adobe-webplatform/Snap.svg/blob/master/LICENSE) · [official source 3](https://github.com/adobe-webplatform/Snap.svg/blob/master/NOTICE) · [official source 4](https://snapsvg.io/docs/) · [official source 5](https://github.com/adobe-webplatform/Snap.svg/releases)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="theatre-js-theatre"></a>
+### theatre-js/theatre — #4139 (13,501 stars)
+- المصدر والإصدار: 0.7.0 official package manifest and documented release; GitHub tags inaccessible, artifact SHA unknown؛ @theatre/core Apache-2.0; @theatre/studio AGPL-3.0 excluded from product; extension rights separately.
+- الوظيفة: تحكّم frame-seek مستقل في مفصل جسم، إزاحة عنصر محلي، مفاتيح شكل أو شفافية عن طريق state JSON وsequence.position. يمكن اختبار core فقط على Three أو SVG بدل ازدواج clocks؛ لا يخلق مادة أو نموذجاً أو حركة واقعية آلياً.
+- الحدود: المكتبة JS وتطبيقها على Three؛ لا قياس CPU هاتفي/لابتوب. وثائق v0.7.0 قديمة (2023)، وr155 حد موثق لـ r3f لا ضمان r184. لا studio ولا extensions أو asset CDN؛ لا تثبيت. فائدته فقط عند تجاوز تحكم Anime/GSAP/Givemotion الحالي أو تبسيط التأليف، وإلا تكرار.
+- اختبار مقترح غير منفذ: حركة غطاء وصلة وطبقة نص غير متحركة: 60 إطاراً بمواضع time مضبوطة، طلب عشوائي 0/59/15/0/15 لتطابق قيم المفاتيح والبكسل، مقارنة زمن التأليف والبحث والخطوات مع timeline الحالي، كشف أي كتابة مشتركة على property ونقل خلفية.
+- القرار: HOLD_CORE_ONLY
+- المصادر الرسمية: [official source 1](https://github.com/theatre-js/theatre/blob/main/packages/core/package.json) · [official source 2](https://github.com/theatre-js/theatre/blob/main/README.md) · [official source 3](https://www.theatrejs.com/docs/latest/releases) · [official source 4](https://www.theatrejs.com/docs/latest/api/core)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
