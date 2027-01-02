@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 66 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 68 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -608,4 +608,28 @@
 - اختبار مقترح غير منفذ: إذا طلب المستخدم لاحقاً تجربة مصرح بها: 4 صور اصطناعية لهاتف اختبار دون بيانات شخصية: PNG بalpha، شبكة خطوط، JPEG بEXIF وهمي، WebP. قص 256/512 ونسخة حذف EXIF فقط، تحقق الأبعاد/opacity/ICC إذا وجد وSHA للـmaster لم يتغير، قارن Sharp/FFmpeg؛ اختبر offline دون network.
 - القرار: P2 مفيد كأداة يدويّة للمستخدم على هاتف، لا جزء من خط الإنتاج أو أداة لتعديل الصور الأصلية. لا AI model ضمن نطاق.
 - المصادر الرسمية: [official source 1](https://github.com/T8RIN/ImageToolbox/releases/tag/4.3.1) · [official source 2](https://github.com/T8RIN/ImageToolbox/blob/4.3.1/LICENSE) · [official source 3](https://github.com/T8RIN/ImageToolbox/blob/4.3.1/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — إمكانات مراجعة الفيديو الطويل مستقبلاً فقط
+
+هذه مراجعة الوثائق فقط؛ جميع الأدوات الجديدة HOLD حتى اختبار معزول مستقل، بلا تثبيت أو تشغيل أو درجة رقمية.
+
+<a id="chidiwilliams-buzz"></a>
+### chidiwilliams/buzz — #1954 (23,767 stars)
+- المصدر والإصدار: v1.4.5; candidate whisper tiny.en model from OpenAI v20250625 (not downloaded or verified in Buzz build)؛ MIT exact tagged Buzz source; official OpenAI Whisper code and weights MIT at tag; optional third-party model/conversion/plugin/artifact rights separate.
+- الوظيفة: واجهة desktop للمراجعة النصية طويلة نسبياً: بحث داخل transcript، playback ومعدّل السرعة، تصدير TXT/SRT/VTT؛ مفيد لمراجع بشري بدلاً من تكرار ASR في المصنع. لا يضيف forced alignment منفصلاً ولا يحل decimal/timing وحده.
+- الحدود: المؤلف يوثق offline transcribe ومشغلات متعددة Windows/macOS/Linux، Python3.12/FFmpeg لمسار PyPI، CPU performance غير مثبت. Windows artifact غير موقّع وفق README، لا تجاوز تنبيه أمن ولا تثبيت تلقائي. لا mic أو YouTube أو watch folder/plugins/AI summary أو HF remote model. MIT للـWhisper الأصلي لا يعمم إلى بقية موديلات Buzz. checksum/weights pins لم تفحص.
+- اختبار مقترح غير منفذ: مقطع مملوك اصطناعي 45 ثانية مقسم إلى 3 فقرات مع decimal وصمت، فقط محلي CPU إذا وافق لاحقاً على source artifact؛ transcript viewer/search ينقل للمقطع الصحيح، SRT/VTT يطابق golden transcript/timestamp monotonic/duration، قارن WER وأثر false segments مع Whisper الحالي، وقت/RSS؛ لا رفع أو إرسال نص.
+- القرار: P2 لمراجعة بشرية مستقبلية؛ لا تكرار ASR production، لا تشغيل حالي ولا retry لملفات held.
+- المصادر الرسمية: [official source 1](https://github.com/chidiwilliams/buzz/releases/tag/v1.4.5) · [official source 2](https://github.com/chidiwilliams/buzz/blob/v1.4.5/LICENSE) · [official source 3](https://github.com/chidiwilliams/buzz/blob/v1.4.5/README.md) · [official source 4](https://github.com/openai/whisper/blob/v20250625/README.md) · [official source 5](https://github.com/openai/whisper/blob/main/LICENSE)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="videolan-vlc"></a>
+### videolan/vlc — #2299 (21,045 stars)
+- المصدر والإصدار: 3.0.23 desktop source tag (not claimed newest; Android app version independent)؛ GPL-2.0 COPYING + LGPL-2.1 COPYING.LIB at tag; packages/plugins/mobile components separately.
+- الوظيفة: مراجعة يدوية مستقلة لتشغيل ملف محلي طويل، الفصول/bookmarks ومسارات subtitles، وتشخيص مشكلة container أو اختيار track مرئية للمستخدم. مكمل QA وليس مقياساً آلياً جديداً، يوجد mpv سابقاً.
+- الحدود: مشغل مستقل مجاني على desktop، مصدر tags متاح؛ صفحات videolan.org الرئيسية لم تفتح بهذه الأداة، لكن دليل desktop3.0 الرسمي وmirror وrelease announcement مفتوحة. ليس ضمان كل codec/device، لا ادعاء نسخة Android أو تكافؤ الفصول على الهاتف قبل تحقق. لا streaming/telemetry، لا فتح URLs، لا مشاركة ملفات فعلية. GPL/LGPL لا دمج مكتبات بلا مراجعة.
+- اختبار مقترح غير منفذ: 45s clip اصطناعي من اختبار Video.js بثلاثة chapters ومسار subtitle منفصل، افتح محلياً، انتقل لكل chapter وقارن ffprobe timestamps، افحص بداية/وسط/نهاية subtitle ووضع seek؛ file hash ثابت ولا network. قارن على جهازين لاحقاً إذا مصرح. لا تحويل أو نشر.
+- القرار: P2 اختيار مراجعة GUI للمستخدم، لا تكرار mpv في كل render. إن كان mpv sufficient فلا تضف.
+- المصادر الرسمية: [official source 1](https://github.com/videolan/vlc/blob/3.0.23/COPYING) · [official source 2](https://github.com/videolan/vlc/blob/3.0.23/COPYING.LIB) · [official source 3](https://github.com/videolan/vlc/blob/3.0.23/README) · [official source 4](https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/playback.html) · [official source 5](https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/subtitles.html) · [official source 6](https://mailman.videolan.org/pipermail/www-doc/2026-January/008758.html)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
