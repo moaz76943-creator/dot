@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 21 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 22 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -229,3 +229,17 @@
 - الإصدار والترخيص والمصادر: **v0.20.0**, 19 Nov 2026, short 9c88ff7؛ [release](https://github.com/restic/restic/releases/tag/v0.20.0) · [BSD2 at tag](https://github.com/restic/restic/blob/v0.20.0/LICENSE) · [local backup scope](https://github.com/restic/restic) · [check docs](https://github.com/restic/restic/blob/master/doc/man/restic-check.1) · [restore docs](https://github.com/restic/restic/blob/master/doc/050_restore.rst).
 - اختبار مقترح: A/B after approval: synthetic 8MB fixture, three versions with duplicates and one changed byte, isolated encrypted local store on intended other disk, restore each into empty fresh dir, compare entire explicit SHA256 manifest and file mode, read-data check, byte-usage/time vs tar snapshots. Reject if any missing/mismatched files; no delete original or actual secrets. No claim of current backup or storage capacity.
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+## مراجعة وثائق إضافية — فهرسة الوسائط، التشخيص والطباعة
+
+هذه مراجعة الوثائق فقط؛ جميع الأدوات الجديدة HOLD حتى اختبار معزول مستقل، بلا تثبيت أو تشغيل أو درجة رقمية.
+
+<a id="9001-copyparty"></a>
+### 9001/copyparty — #604 (47,824 stars)
+- المصدر والإصدار: v1.20.29؛ MIT root source tag; optional dependencies separately licensed.
+- الوظيفة: واجهة بحث وتصغيرات للوسائط وdedup واستعراض metadata لمجلد archive محدود. ليس سجل اعتماد أو نشر، ولا يحل hash manifest الموجود.
+- الحدود: Python محلي، optional deps؛ CPU ومساحة indexing غير مقاسة. خادم شبكة يحتوي uploads/hooks/metadata parsers يمكنها تشغيل أوامر؛ HOLD أي إطلاق، لا مشاركة مجلدات حقيقية، لا plugins/hooks/رفع/إزالة/تعريض للإنترنت، ولا فتح منفذ في هذه الجولة. استضافة ذاتية لا تعني تخزين مجاني.
+- اختبار مقترح غير منفذ: إذا وافق لاحقاً على fixture معزول read-only/loopback: 12 ملفات مولدة مع 2 byte duplicates وبحث tags؛ تطابق exact SHA ledger، منع طلب خارج جذر fixture، لا outbound أو تعديل، وقارن مساحة وفائدة مع manifest الحالي.
+- القرار: P2/HOLD أقل أولوية، يفضل أولاً catalog JSON المحلي ولا يضاف إن فشل عزل الشبكة أو لم يقلل وقت البحث.
+- المصادر الرسمية: [official source 1](https://github.com/9001/copyparty/releases/tag/v1.20.29) · [official source 2](https://github.com/9001/copyparty/blob/v1.20.29/LICENSE) · [official source 3](https://github.com/9001/copyparty/blob/v1.20.29/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
