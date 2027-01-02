@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 81 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 83 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -782,3 +782,27 @@
 - القرار: HOLD_HEAVY_CPU
 - المصادر الرسمية: [official source 1](https://github.com/kornia/kornia/releases/tag/v0.10.0) · [official source 2](https://github.com/kornia/kornia/blob/v0.10.0/LICENSE) · [official source 3](https://github.com/kornia/kornia/blob/main/README.md) · [official source 4](https://github.com/kornia/kornia/blob/main/pyproject.toml)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — شبكات الخامة والحركة المستقلة والقيود الفيزيائية
+
+مراجعة وثائق رسمية فقط، وليست تدقيق مصدر أو اختبار تشغيل. جميع المقارنات المقترحة مشروطة، ولا تثبيت أو تغيير محرك أو رندر. الرتب والنجوم من اللقطة المجمدة.
+
+<a id="pmndrs-react-three-fiber"></a>
+### pmndrs/react-three-fiber — #1044 (34,871 stars)
+- المصدر والإصدار: master package lists 9.8.1; v9 pairs with React19 per upstream; v10 alpha excluded, exact tag/commit not checked.؛ MIT source; React, Three, loaders, examples and model assets reviewed separately.
+- الوظيفة: Declarative scene/component reuse, manual frame-loop control and render-loop hooks around Three objects; useful separation of part transforms and shared geometry.
+- CPU والحدود: Three renderer backend retained; wrapper adds scheduling/component overhead, not a CPU performance proof. No extra realism beyond equivalent Three scene; remounting/GC and reactive updates in hot loop may add cost; do not replace existing direct Three render without real reuse gain.
+- اختبار مقترح غير منفذ: Proposed: same two-part hinged storage box instantiated in 3 camera scenes, shared immutable geometry, manual advance at absolute 60 frame slots; compare transforms/pixels, setup time and p95/RSS vs direct Three.
+- القرار: HOLD_OVERLAP_WITH_DIRECT_THREE
+- المصادر الرسمية: [official source 1](https://github.com/pmndrs/react-three-fiber/blob/master/LICENSE) · [official source 2](https://github.com/pmndrs/react-three-fiber/blob/master/packages/fiber/package.json) · [official source 3](https://github.com/pmndrs/react-three-fiber/blob/master/docs/getting-started/introduction.mdx) · [official source 4](https://r3f.docs.pmnd.rs/api/hooks) · [official source 5](https://r3f.docs.pmnd.rs/advanced/pitfalls) · [official source 6](https://r3f.docs.pmnd.rs/api/additional-exports)
+- الحالة: HOLD؛ صفر اختبار تشغيل جديد، لا درجة رقمية أو إثبات حق أو تكلفة استخدام كاملة.
+
+<a id="bulletphysics-bullet4"></a>
+### bulletphysics/bullet4 — #3585 (15,051 stars)
+- المصدر والإصدار: README main explicitly says early 4.0.0-alpha, exact commit not checked.؛ Apache-2.0 main LICENSE, upstream says mixed Zlib/ported algorithms and separate asset/dependency licenses; LICENSES directory not accessible via search open so full closure HOLD.
+- الوظيفة: Numerical rigid body contacts, hinge/slider joints and deformable FEM/cloth are directly relevant to safe household-object product action.
+- CPU والحدود: Upstream documents multithreaded CPU-only build and CPU deterministic switch (CMake>=3.24, C++17); default build needs CUDA. No local build or throughput observed. Alpha API change risk; native build overhead; no measured correctness/speed, no bundled demos/remote asset fetch, no robotics/learning modules or unsafe applications. Existing analytic constraints are lower cost for simple fixed hinges.
+- اختبار مقترح غير منفذ: Proposed only after trust+licensing/CPU budget: synthetic passive rounded box slider with one benign hinge, 60-frame exact fixed timestep repeat with bounded penetration and joint limits; compare analytic constraints, CPU wall/RSS, repeat state hash; no actual real-world safety inference.
+- القرار: HOLD_ALPHA_DEPENDENCIES_CPU
+- المصادر الرسمية: [official source 1](https://github.com/bulletphysics/bullet4) · [official source 2](https://github.com/bulletphysics/bullet4/blob/main/LICENSE) · [official source 3](https://github.com/bulletphysics/bullet4/blob/main/README.md)
+- الحالة: HOLD؛ صفر اختبار تشغيل جديد، لا درجة رقمية أو إثبات حق أو تكلفة استخدام كاملة.
