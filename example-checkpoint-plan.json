@@ -1,0 +1,93 @@
+{
+  "schema": "checkpoint-jobs-v1",
+  "jobs": [
+    {
+      "key": "466eed97ac02883634ff5d1fef7454cae9b375adf42dc654f3e9689f7991dda0",
+      "identity": {
+        "schema": "segment-job-v1",
+        "episode_id": "synthetic-episode",
+        "timeline_sha256": "f98447173f562f1996584b5cf3b85357de55adcbc0f953246a31377e3875dd1c",
+        "shot": {
+          "id": "intro",
+          "asset": "synthetic",
+          "source_in": 450,
+          "source_out": 900,
+          "timeline_in": 0,
+          "timeline_out": 450,
+          "chapter": "chapter-one"
+        },
+        "fps": {
+          "num": 15,
+          "den": 1
+        },
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "proxy_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "source_frames": 1350,
+        "license": "CC0-1.0",
+        "provenance": "original_synthetic",
+        "runtime_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "encoder_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    },
+    {
+      "key": "8f3d700cbefbb7d98a39527a2f3c258894276778449880ddc8794b7d33ba0e58",
+      "identity": {
+        "schema": "segment-job-v1",
+        "episode_id": "synthetic-episode",
+        "timeline_sha256": "f98447173f562f1996584b5cf3b85357de55adcbc0f953246a31377e3875dd1c",
+        "shot": {
+          "id": "context",
+          "asset": "synthetic",
+          "source_in": 0,
+          "source_out": 450,
+          "timeline_in": 450,
+          "timeline_out": 900,
+          "chapter": "chapter-one"
+        },
+        "fps": {
+          "num": 15,
+          "den": 1
+        },
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "proxy_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "source_frames": 1350,
+        "license": "CC0-1.0",
+        "provenance": "original_synthetic",
+        "runtime_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "encoder_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    },
+    {
+      "key": "897289663e15e769df07bfb0a3c3c9247b027ac88c7baca875faf3f00afffee7",
+      "identity": {
+        "schema": "segment-job-v1",
+        "episode_id": "synthetic-episode",
+        "timeline_sha256": "f98447173f562f1996584b5cf3b85357de55adcbc0f953246a31377e3875dd1c",
+        "shot": {
+          "id": "closing",
+          "asset": "synthetic",
+          "source_in": 900,
+          "source_out": 1350,
+          "timeline_in": 900,
+          "timeline_out": 1350,
+          "chapter": "chapter-two"
+        },
+        "fps": {
+          "num": 15,
+          "den": 1
+        },
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "proxy_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "source_frames": 1350,
+        "license": "CC0-1.0",
+        "provenance": "original_synthetic",
+        "runtime_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "encoder_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    }
+  ],
+  "timeline_sha256": "f98447173f562f1996584b5cf3b85357de55adcbc0f953246a31377e3875dd1c",
+  "declared_plan_only": true,
+  "source_runtime_verified": false,
+  "production_ready": false
+}

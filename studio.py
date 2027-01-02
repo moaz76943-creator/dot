@@ -2,6 +2,7 @@
 import hashlib,json,sys,shutil,time
 from pathlib import Path
 from clock import validate
+from checkpoint import checkpoint_plan
 import media
 
 ROOT=Path(__file__).resolve().parent
@@ -92,9 +93,10 @@ def repair_fixture():
 def main():
     try:
         if sys.argv[1:]==['plan']:result=validate(_load(sys.stdin.buffer.read(MAX_JSON+1)))
+        elif sys.argv[1:]==['checkpoint-plan']:result=checkpoint_plan(_load(sys.stdin.buffer.read(MAX_JSON+1)))
         elif sys.argv[1:]==['fixture']:result=run_fixture()
         elif sys.argv[1:]==['repair-fixture']:result=repair_fixture()
-        else:raise ValueError('usage: studio.py plan | fixture | repair-fixture')
+        else:raise ValueError('usage: studio.py plan | checkpoint-plan | fixture | repair-fixture')
         print(json.dumps(result,indent=2));return 0
     except (ValueError,TypeError,UnicodeError,RecursionError,OSError,RuntimeError) as e:
         # No source payload or local input paths echoed; preserve existing fixture.

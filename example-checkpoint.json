@@ -1,0 +1,63 @@
+{
+  "schema": "checkpoint-plan-v1",
+  "episode": {
+    "schema": "long-episode-v1",
+    "episode_id": "synthetic-episode",
+    "fps": {
+      "num": 15,
+      "den": 1
+    },
+    "assets": [
+      {
+        "id": "synthetic",
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "proxy_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "frames": 1350,
+        "fps": {
+          "num": 15,
+          "den": 1
+        },
+        "license": "CC0-1.0",
+        "source_provenance": "original_synthetic"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "chapter-one",
+        "shots": [
+          {
+            "id": "intro",
+            "asset": "synthetic",
+            "source_in": 450,
+            "source_out": 900,
+            "timeline_in": 0,
+            "timeline_out": 450
+          },
+          {
+            "id": "context",
+            "asset": "synthetic",
+            "source_in": 0,
+            "source_out": 450,
+            "timeline_in": 450,
+            "timeline_out": 900
+          }
+        ]
+      },
+      {
+        "id": "chapter-two",
+        "shots": [
+          {
+            "id": "closing",
+            "asset": "synthetic",
+            "source_in": 900,
+            "source_out": 1350,
+            "timeline_in": 900,
+            "timeline_out": 1350
+          }
+        ]
+      }
+    ]
+  },
+  "runtime_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "encoder_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+}
