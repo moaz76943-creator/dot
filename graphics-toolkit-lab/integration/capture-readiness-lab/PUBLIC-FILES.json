@@ -1,0 +1,22 @@
+{
+  "schema": "dot-public-source-allowlist-v1",
+  "paths": [
+    {
+      "path": "capture-readiness.mjs",
+      "sha256": "f09645ec32fac67d7a58c95a2f9e29067f04b90a8392c52fb21bbb6de54d066d"
+    },
+    {
+      "path": "test-capture-readiness.mjs",
+      "sha256": "b3fbbb1ccc613340b7a8b86e0614bb8061a2eecb773347368edd043eaf846bf5"
+    },
+    {
+      "path": "README.md",
+      "sha256": "068bc1dbc82f65ae13c46e32dcb727424e882c9e5f8fd0469fb275eb30c5679d"
+    },
+    {
+      "path": "NATIVE-PROOF.json",
+      "sha256": "b283339a8faceae6e3cae1a4b437f7139665a21d9767e9465af06cbda517e277"
+    }
+  ],
+  "status": "HOLD_RENDERER_INTEGRATION"
+}

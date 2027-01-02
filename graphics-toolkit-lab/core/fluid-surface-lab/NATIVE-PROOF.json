@@ -1,0 +1,125 @@
+{
+  "status": "NATIVE_MATCHED_STILLS_TECHNICAL_BENEFIT_ONLY",
+  "production_approved": false,
+  "visual_media_included": false,
+  "native_video_rendered": false,
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "requested_frame": 30,
+  "pins": {
+    "renderer_sha256": "a4b72dd23aaa703a06412cb0c4463cb0fbdef131db449e839eb20ff5b13542a4",
+    "chrome_sha256": "f06ec3478dea3e803728d3a59a92c1eef9d190f5667aec7b7d76dcd29abb1468",
+    "surface_sha256": "b4f2fe9206c26e40aadbeb6449b6e0a41de515b57f1864d8ab2294c0ace4490c",
+    "guard_sha256": "f09645ec32fac67d7a58c95a2f9e29067f04b90a8392c52fb21bbb6de54d066d"
+  },
+  "comparison_scope": "Same camera, scene, lighting, material, footprint/mesh topology and requested mean surface height. A flat top; B geometric meniscus and inlet ripple with actual normals. Two isolated cold-context captures; no retakes.",
+  "rows": [
+    {
+      "variant": "A",
+      "png_sha256": "1ee92f5328b3547e9915cf2f4e56901f8d3292410315926c767d9d918876e05d",
+      "png_bytes": 11092,
+      "decoded_rgb_sha256": "b54768b7df631cf7c273d2deb62a19d02d14a0a71a134a0650ae6298731b134f",
+      "state": {
+        "status": "STATE_CHECK_PASS",
+        "frame": 30,
+        "fps": 30,
+        "revision": 2
+      },
+      "draw": {
+        "variant": "A",
+        "frame": 30,
+        "meanHeight": 0.41999998688697815,
+        "volume": 1.4111999559402464,
+        "meanError": -1.3113021835042815e-08,
+        "minHeight": 0.41999998688697815,
+        "maxHeight": 0.41999998688697815,
+        "normalHorizontalMax": 0,
+        "normalHorizontalMean": 0,
+        "vertices": 4225,
+        "triangles": 8192,
+        "drawRGBA": [
+          45,
+          72,
+          75,
+          255
+        ]
+      },
+      "init_ms": 2426.166337,
+      "guarded_capture_ms": 311.7798939999998,
+      "page_error_count": 0
+    },
+    {
+      "variant": "B",
+      "png_sha256": "3e98bf1fa031a7e069228f2a06367dbe5330ab212a0cad8ce9ff7e67438b14dd",
+      "png_bytes": 78135,
+      "decoded_rgb_sha256": "cc226e072a43f3a2c15898cff3c0b2443128c44050556a3155ae23e786479ce2",
+      "state": {
+        "status": "STATE_CHECK_PASS",
+        "frame": 30,
+        "fps": 30,
+        "revision": 2
+      },
+      "draw": {
+        "variant": "B",
+        "frame": 30,
+        "meanHeight": 0.4199999994307291,
+        "volume": 1.4111999980872496,
+        "meanError": -5.692709081905889e-10,
+        "minHeight": 0.38464078307151794,
+        "maxHeight": 0.4429999887943268,
+        "normalHorizontalMax": 0.5545038796067362,
+        "normalHorizontalMean": 0.19591584175622093,
+        "vertices": 4225,
+        "triangles": 8192,
+        "drawRGBA": [
+          74,
+          94,
+          98,
+          255
+        ]
+      },
+      "init_ms": 2259.2321840000004,
+      "guarded_capture_ms": 347.3121030000002,
+      "page_error_count": 0
+    }
+  ],
+  "decoded_comparison": {
+    "roi_polygon": [
+      [
+        194,
+        249
+      ],
+      [
+        488,
+        310
+      ],
+      [
+        337,
+        622
+      ],
+      [
+        75,
+        564
+      ]
+    ],
+    "water_roi_pixels": 95192,
+    "water_roi_diff_mae": 5.443521164243494,
+    "water_roi_changed_pixels_gt10_max_channel_fraction": 0.20191822842255652,
+    "water_roi_luma_gt100_pixels_A": 0,
+    "water_roi_luma_gt100_pixels_B": 334,
+    "water_roi_luma_p99_A": 66.4764,
+    "water_roi_luma_p99_B": 92.1772,
+    "upper_static_background_roi_mae": 0.0
+  },
+  "visual_observation": "A appears flat and opaque-looking. B shows distinct concentric reflective highlights and a modest visible edge/waterline change in the same basin. B is locally more water-like, but the basin remains stylized and ring appearance exaggerated.",
+  "limitations": [
+    "Geometry-based illustrative waves, not fluid simulation or empirical measurement.",
+    "Approximate dielectric alpha blend, not actual refraction/absorption or water volume.",
+    "Manually selected common inset ROI; threshold and p99 indicate luminance variation, not physical reflection accuracy or photorealism.",
+    "Cold-context timings not steady state renderer throughput or full-reel speed.",
+    "No video, cultural reel, production readiness or publication claim. No user/output media, local paths or account IDs included."
+  ]
+}

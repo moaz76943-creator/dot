@@ -1,0 +1,79 @@
+{
+  "schema": "dot-capture-readiness-native-proof-v1",
+  "status": "PASS_SYNTHETIC_NATIVE_ADAPTER_ONLY",
+  "production_status": "HOLD_NOT_INTEGRATED",
+  "hdr_status": "HOLD_NOT_RETESTED",
+  "environment": {
+    "browser": "Chromium 141.0.7390.0",
+    "node": "24.24.0",
+    "renderer": "Givemotion existing pinned render.js",
+    "renderer_sha256": "a4b72dd23aaa703a06412cb0c4463cb0fbdef131db449e839eb20ff5b13542a4",
+    "guard_sha256": "f09645ec32fac67d7a58c95a2f9e29067f04b90a8392c52fb21bbb6de54d066d",
+    "width": 540,
+    "height": 960,
+    "fps": 30
+  },
+  "scope": "One native WebGL context, exactly two PNG captures, original synthetic shader. Post-draw commit via drawArrays, finish, readPixels; independent FFmpeg/ffprobe exact pixel test. No production media or private assets. No repeat render. Timing is illustrative, not throughput.",
+  "initialization_ms": 486.88325,
+  "shots": [
+    {
+      "requested_frame": 15,
+      "observed_frame": 15,
+      "revision": 2,
+      "guard_status": "STATE_CHECK_PASS",
+      "guard_elapsed_ms": 141.95187499999997,
+      "png_bytes": 3608,
+      "png_sha256": "46b6eb7a007abdf437d49f3271f365e58e0012a25cfb7c3e9e0255b5a423920f",
+      "webgl_draw_witness": {
+        "frame": 15,
+        "x": 160,
+        "rgba": [
+          130,
+          190,
+          220,
+          255
+        ]
+      },
+      "decoded_pixel_sha256": "6b4ce34fb40d483bbf66720ed87126663c4c243b649c9f7b08abd8debd4c1bac",
+      "pixel_errors": 0,
+      "pixel_count": 518400
+    },
+    {
+      "requested_frame": 59,
+      "observed_frame": 59,
+      "revision": 3,
+      "guard_status": "STATE_CHECK_PASS",
+      "guard_elapsed_ms": 90.03265699999997,
+      "png_bytes": 3610,
+      "png_sha256": "2af05f576f191eec1470fc3a0186b56405830e321932f5eb549bab34335f2bcc",
+      "webgl_draw_witness": {
+        "frame": 59,
+        "x": 424,
+        "rgba": [
+          218,
+          190,
+          220,
+          255
+        ]
+      },
+      "decoded_pixel_sha256": "efeff972ac6c5f5b20fc2c918990de18894ecd64411bd1367b2c29b96ef76117",
+      "pixel_errors": 0,
+      "pixel_count": 518400
+    }
+  ],
+  "changed_pixels": 36000,
+  "changed_fraction": 0.06944444444444445,
+  "source_proof_sha256": {
+    "scene.html": "e8dec14d3cc5f1afd080c3abe7d09b925f4bb577bac87bb303554523740451f1",
+    "proof.mjs": "c150702119c6350ec1fcb66013ed1cf97e1d147a3738f885cf27ba969b1cbb08",
+    "verify-pixels.py": "ef09b0bc3530c2d9eca90e1b96f3f74f4089592db1bfd44ce4f4349fed576d32",
+    "output/receipt.json": "1a617d2ae13303cc4151ba5666177d76bae8d6a35718b23dba810347c48a8919",
+    "output/pixel-receipt.json": "e214ede007aa56fabc69ed04e7a1b65e653552c5c102403513646d5b3bd22e40"
+  },
+  "limitations": [
+    "Source proof hashes are identifiers, not distributed native proof files.",
+    "Synthetic scene only; HDR mismatched frame not reclassified.",
+    "Actual pixel proof verifies this particular scene, not arbitrary scene truth or all production frames.",
+    "No production integration, release, publication, or claimed speedup."
+  ]
+}
