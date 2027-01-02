@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 40 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 46 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -357,4 +357,50 @@
 - الوظيفة والمقارنة: أداة استخراج لوحة ألوان من region ثابت، CPU sampling/quantization في browser وNode، إصدار 3.5 يقدم region extraction وOKLCH ويوقف worker القديم اختلاف اللوحة؛ Node decoding قد يتطلب Sharp peer dependency. فائدتها فحص continuity من منظور لون الجسم والسطح، لا تصحيح لوني آلي ولا إثبات جودة أو دقة اللون؛ لا remote input، لا camera تغير. يوجد color/light presets عند Dot؛ الأفضل الاستفادة من بيانات العينة، لا استبدالها.
 - الإصدار والترخيص والمصادر: **v3.5.0**، 02 Aug، short ff26aa9، [release](https://github.com/lokesh/color-thief/releases/tag/v3.5.0) · [MIT at tag](https://github.com/lokesh/color-thief/blob/v3.5.0/LICENSE) · [official README](https://github.com/lokesh/color-thief) · [package metadata](https://github.com/lokesh/color-thief/blob/master/package.json).
 - اختبار مقترح: اختبار: أربع synthetic frames ذات patch جسم ثابت في crop مطابق، واحدة تغير الإضاءة بشكل مقصود وواحدة تغير تدرج الخلفية فقط. قارن 5 swatches وΔE تقريبية مع baseline exact region hist/means؛ توقع اكتشاف تغير الجسم لا التنبيه للخلفية، حالة wrong ROI تبقى UNKNOWN. قس وقت CPU/RSS، ولا تستخدم auto-grade إذا تغير المنظور. فرق لوحة الألوان وحده ليس دليل لونية خاطئة.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+## مراجعة وثائق إضافية — وظائف وسائط محددة
+
+الإصدارات أدناه وسوم موثقة أو نسخة معلنة، وليست بصمات مصدر ثابتة. لا تشغيل أو تأهيل أو درجة جودة؛ الاختبارات المقترحة ليست نتائج.
+
+<a id="svg-svgo"></a>
+### svg/svgo — #2064 (22,899 stars)
+- الوظيفة والمقارنة: Node CPU optimizer لأقنعة SVG/clipping paths المستخدمة في reveal أو lens framing، ليس رسم جديداً، ولا flat diagrams. v4 يحافظ على viewBox افتراضياً و4.1 يقوي XML parser وremoveScripts. ليس sanitizer، لا arbitrary config.mjs/plugins/JS أو SVG خارجي؛ IDs/clipPath/gradient/fill-rule قد تتغير إذا اختصرت بلا تدقيق. trusted bounded source فقط، preset محلي معروف. هاتف أخف من صغر بيانات mask لا رندر.
+- الإصدار والترخيص والمصادر: **4.1.0**، 24 Aug (year not shown in release excerpt)، short 5765cbe؛ [release](https://github.com/svg/svgo/releases/tag/v4.1.0) · [MIT at tag](https://github.com/svg/svgo/blob/v4.1.0/LICENSE) · [repo](https://github.com/svg/svgo) · [v4 migration](https://github.com/svg/svgo/blob/main/docs/06-migrations/01-migration-from-v3-to-v4.mdx).
+- اختبار مقترح: A/B: قناع متعدد الثقوب وlayered clipping + 3 transform positions fixed. افحص IDs المراجع/crop وraster alpha coverage مقابل الأصل، no >1/255 alpha difference بعيداً عن edge و≤0.5px boundary movement عند 1080 scale (عتبات مقترحة)، byte count ووقت/RSS. لا تشغيل adversarial scripts. إذا تغير الشكل reject.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="google-deepmind-mujoco"></a>
+### google-deepmind/mujoco — #2531 (19,509 stars)
+- الوظيفة والمقارنة: Contact/joint/tendon constrained dynamics لجهاز ميكانيكي عادي، لا تغيير تصوير Three. CPU native stepping مدعوم، mujoco-core split headless ممكن؛ NumPy/runtime native binary يجب إقفاله والتحقق من الإشعارات. 4.2 يضيف احتكاك tendons وupstream يقول تسريع ~1.4x لبعض CPU stepping لا اختبار Dot. لا تحميل أمثلة/نماذج أو XML مجهول ولا GPU/MJX/Studio. يتداخل مع Jolt/Rapier و2D original؛ مجرد معادلة تحليلية قد تكفي لحركة محددة.
+- الإصدار والترخيص والمصادر: **4.2.0**، 16 Dec 2026، short de0e1b2، [release](https://github.com/google-deepmind/mujoco/releases/tag/4.2.0) · [Apache2 at tag](https://github.com/google-deepmind/mujoco/blob/4.2.0/LICENSE) · [official repo](https://github.com/google-deepmind/mujoco) · [4.x architecture](https://github.com/google-deepmind/mujoco/discussions/3773).
+- اختبار مقترح: A/B: مفصلة صندوق + كرة على سطح داخل حيز بسيط، declarative model أصلي، fixed CPU dt=1/240s و2s فقط، sample30fps كل 8 steps؛ reset full state وإعادة نفس frame. قارن analytic/original pose/contact/max penetration، stability وCPU/RSS ثلاثة تشغيلات؛ لا تدّع أن حركة صحيحة بصرياً تثبت الفيزياء. HOLD. الهاتف يعرض transform receipt أو ملف preview فقط.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="mojs-mojs"></a>
+### mojs/mojs — #2599 (19,029 stars)
+- الوظيفة والمقارنة: DOM/SVG motion modules burst/swirl/stagger، احتمال motivated mechanical cue لا confetti/flat visual أو fake physics. موجود بالمكتبة، overlap Anime/Pixi/original particle timeline. Browser JS CPU محتمل لكن raster وexact seek غير مثبتين. لا CDN أو timeline editor/extension/automatic ticks؛ ضرورة deterministic remap native frame وإعادة الحالة. docs timeline ليست إثبات seek مطلق.
+- الإصدار والترخيص والمصادر: **@mojs/core 1.7.1**، 06 Oct (year not shown in release excerpt)، short 16a8d81؛ [release](https://github.com/mojs/mojs/releases/tag/v1.7.1) · [MIT at tag](https://github.com/mojs/mojs/blob/v1.7.1/LICENSE.md) · [official repo](https://github.com/mojs/mojs).
+- اختبار مقترح: A/B 15 frames latch recoil وحركتان متتاليتان، f0..14 ثم f14,0,7,14؛ قارن property/actual pixel hash على نفس backend، no property collision/drift، visible payoff before frame15 وphone-scale readability. CPU p95/bundle bytes vs existing original. فقط عند measurable gain/no extra tick. لا رندر هاتف.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="paveldogreat-webgl-fluid-simulation"></a>
+### PavelDoGreat/WebGL-Fluid-Simulation — #3004 (17,179 stars)
+- الوظيفة والمقارنة: مفيد لفهم دوامات الصبغة وفصل advection/diffusion/vorticity عن bloom/rays. المصدر يظهر دقة dye 128–1024 ودقة sim 32–256، random splats وGUI مع روابط خارجية وanalytics event calls. ليس deterministic renderer معزولاً جاهزاً ولا CPU benchmark. WebGL يعتمد عادة GPU، software WebGL غير مثبت على لابتوب؛ يعمل على mobile بحسب الوصف، لا دليل قدرة هاتفنا. لا تنسخ الصفحة أو تنفذها؛ استخلص المفهوم في original fluid-lab، بلا telemetry، زمن عرض native30 ثابت/seeded. ليست محاكاة 3D أو قياس تدفق/حجم أو ضمان حفظ الكتلة.
+- الإصدار والترخيص والمصادر: **لا release رسمي**؛ master source، commit pin الكامل تعذر من أداة البحث، HOLD على اقتناء runtime. [Project](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) · [MIT License](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation/blob/master/LICENSE) · [releases](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation/releases) · [script source](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation/blob/master/script.js).
+- اختبار مقترح: A/B: نبضة صبغة ثابتة بحوض مغلق 64² simulation/256² display، ونفث مفاهيمي باتجاه حاجز. 30 إطاراً فقط بعد تصريح مستقل، نفس الألوان والإضاءة/270×480؛ قارن موقع centroid/انتشار/عدم خروج الحيز، 3 تشغيلات من بداية ثابتة مع hash على نفس backend أو tolerance مسبق، first-.5s visible action، CPU wall/RSS. إن كان المطلوب splash حقيقي أو سطح شفاف 3D فهي texture 2D فقط. الأفضل تحسين الحقل الأصلي بأدلة من المصدر، دون إضافة runtime.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="josdejong-mathjs"></a>
+### josdejong/mathjs — #3567 (15,118 stars)
+- الوظيفة والمقارنة: Exact units/bounded vectors/numeric matrix operations لفحص physical-motion/camera contract ومراجعة الإسقاط، ليس physics engine. Node/browser CPU، selective import محتمل وfootprint غير مقاس، pin dependencies/notices. لا arbitrary expression parser أو evaluate/config من manifest أو dynamic function/import. advisory يشير لخطر arbitrary JS تم إصلاحه في 15.2، ليس إثبات general parser safety. native Math يكفي كثيراً.
+- الإصدار والترخيص والمصادر: **15.3.0**, 23 Nov 2026 per [official history](https://mathjs.org/history.html)، لا GitHub releases، npm tarball وcommit غير مضبوطين. [repository license](https://github.com/josdejong/mathjs) Apache2 وLGPL2.1+ ported CSparse؛ [package metadata](https://github.com/josdejong/mathjs/blob/develop/package.json) · [parser security](https://mathjs.org/docs/expressions/security.html) · [patched advisory 15.2.0](https://github.com/josdejong/mathjs/security/advisories/GHSA-29qv-4j9f-fjw5).
+- اختبار مقترح: A/B 16 typed unit pairs (cm/m,ms/s,rad/deg,incompatible unit reject)، camera projection fixed 4×4 numerical transform، compare expected result/error finite and stable vs independent baseline بلا parsing user strings، time/RSS. إذا stdlib يكفي لا تبعية، يمكن تطبيق مبدأ unit-validation أصلي.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="colmap-colmap"></a>
+### colmap/colmap — #4091 (13,604 stars)
+- الوظيفة والمقارنة: Sparse multi-view camera estimate/lens pose من صور نفس الجسم الثابت بعدد من الزوايا، framing/registration حين focal geometry مجهول. ليست صورة واحدة إلى 3D دقيق ولا depth hallucination. CPU SIFT/matching/sparse SfM موثق، native package ثقيل وCPU RAM للصور الكبيرة، dense reconstruction requires CUDA. لا datasets/ML weights/unknown images، فقط صور مصدر واحد مصرح. HOLD للموارد.
+- الإصدار والترخيص والمصادر: **4.2.1** stable code release، 29 Sep 2026، short bd1fcf6؛ [release](https://github.com/colmap/colmap/releases/tag/4.2.1) · [BSD3 COPYING](https://github.com/colmap/colmap/blob/4.2.1/COPYING.txt) · [official FAQ CPU path](https://colmap.github.io/faq.html) · [tutorial](https://colmap.github.io/tutorial).
+- اختبار مقترح: A/B لاحق: 6 own known-pose rendered stills ≤640 px لجسم صلب، independent ground truth transforms/focal lengths. Classical CPU sparse tracks فقط، registered views/reprojection error/scale-aligned pose error، negative pure rotation أو incompatible geometry، compare original rig-projection/homography baseline. حد مقترح 1–2 دقيقة وRAM cap بعد measured admission، لا dense ولا ادعاء استرداد geometry. الهاتف يرى diagnostics جاهزة.
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
