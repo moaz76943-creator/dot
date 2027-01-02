@@ -1,0 +1,180 @@
+{
+  "schema": "reference-style-review-v1",
+  "frames": 90,
+  "fps": 30,
+  "style": {
+    "profile": "photo_director_reference",
+    "variation_authorized": false,
+    "variation_note": "",
+    "canvas": [
+      1080,
+      1920
+    ],
+    "asset_fit": "contain",
+    "title_px": 78,
+    "title_top": 80,
+    "label_px": 49,
+    "badge_px": 40,
+    "note_px": 34,
+    "word_caption_px": 94,
+    "label_dynamic_below_title": true,
+    "layer_state_reset": true
+  },
+  "assets": [
+    {
+      "id": "asset",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "origin": "original_photo",
+      "rights_declared": true,
+      "subject": "Synthetic object"
+    }
+  ],
+  "shots": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 60,
+      "role": "hook",
+      "context": "detail",
+      "asset_ids": [
+        "asset"
+      ],
+      "action": "local_translation",
+      "action_start": 0,
+      "action_end": 60,
+      "subject_roi": [
+        180,
+        600,
+        900,
+        1100
+      ],
+      "protected_roi": [
+        180,
+        600,
+        900,
+        1100
+      ],
+      "visible_result": "Visible local change",
+      "title_rect": [
+        50,
+        80,
+        1030,
+        260
+      ],
+      "label_rect": [
+        90,
+        300,
+        990,
+        370
+      ],
+      "caption_rect": [
+        80,
+        1280,
+        1000,
+        1560
+      ],
+      "evidence": {
+        "state": "planned",
+        "artifact_sha256": null,
+        "first_frame": 0,
+        "last_frame": 59,
+        "relative_actor_motion_observed": false,
+        "protected_region_preserved": false,
+        "observation": "Await actual decoded visual review",
+        "first_visible_change_frame": null
+      }
+    },
+    {
+      "id": "payoff",
+      "start_frame": 60,
+      "end_frame": 90,
+      "role": "payoff",
+      "context": "room",
+      "asset_ids": [
+        "asset"
+      ],
+      "action": "static_context",
+      "action_start": 60,
+      "action_end": 90,
+      "subject_roi": [
+        180,
+        600,
+        900,
+        1100
+      ],
+      "protected_roi": [
+        180,
+        600,
+        900,
+        1100
+      ],
+      "visible_result": "Visible local change",
+      "title_rect": [
+        50,
+        80,
+        1030,
+        260
+      ],
+      "label_rect": [
+        90,
+        300,
+        990,
+        370
+      ],
+      "caption_rect": [
+        80,
+        1280,
+        1000,
+        1560
+      ],
+      "evidence": {
+        "state": "planned",
+        "artifact_sha256": null,
+        "first_frame": 60,
+        "last_frame": 89,
+        "relative_actor_motion_observed": false,
+        "protected_region_preserved": false,
+        "observation": "Await actual decoded visual review",
+        "first_visible_change_frame": null
+      }
+    }
+  ],
+  "transition_observations": [
+    {
+      "from_shot": "hook",
+      "to_shot": "payoff",
+      "kind": "cut",
+      "duration_frames": 0,
+      "decoded_reviewed": false,
+      "no_unintended_layer": false,
+      "observation": "Await actual decoded transition review"
+    }
+  ],
+  "feedback": {
+    "state": "unresolved",
+    "summary": "Review the real owner feedback before sending",
+    "response": "Await corrective evidence"
+  },
+  "review": {
+    "reviewer_kind": "none",
+    "reviewed_candidate_sha256": null,
+    "observations": {
+      "readable_title": "unknown",
+      "label_clear_of_title": "unknown",
+      "caption_clear_of_subject": "unknown",
+      "no_baked_text": "unknown",
+      "correct_layer_order": "unknown",
+      "context_variety": "unknown",
+      "meaningful_hook": "unknown",
+      "visible_payoff": "unknown",
+      "natural_transitions": "unknown",
+      "no_camera_only_as_action": "unknown",
+      "no_unwanted_content": "unknown",
+      "sound_reviewed": "unknown",
+      "no_forbidden_music": "unknown",
+      "owner_feedback_addressed": "unknown"
+    },
+    "qualitative_decision": "not_reviewed",
+    "owner_signoff": "pending"
+  }
+}
