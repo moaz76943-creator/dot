@@ -15,27 +15,29 @@
     "KNOWN_REVIEW_ONLY": 61
   },
   "actual_verified_free_use_count": 0,
-  "focused_official_docs_reviewed": 0,
+  "focused_official_docs_reviewed": 21,
   "data_files": [
     {
       "path": "data/repos-1001-2000.json",
       "rows": 1000,
-      "sha256": "bc8da8c5c63e2574a1590d115225c594fdb2cfd5cb9cda44a47fbb07a039232f"
+      "sha256": "d7b935ffda7ebc905864a7dc5c3297aee6d827829b901be01ba275861924fc5e"
     },
     {
       "path": "data/repos-2001-3000.json",
       "rows": 1000,
-      "sha256": "d24e901cd3f783550a069df104c7f8f83d3c1b5f8229d268f99beda3b582f1ee"
+      "sha256": "c4a5d5a0582bbe06d19ce2714001b14b12add563bae83fd10c1c7eba830aa579"
     },
     {
       "path": "data/repos-3001-4000.json",
       "rows": 1000,
-      "sha256": "c7a8b93dee3677e6091f0232093a2d1cb0ffe95734e580743f845e00fb699051"
+      "sha256": "d6b20d7a4bf3b906f0b8ab1551f5debef8accdaea12855a0bfbc388ad92e21bc"
     },
     {
       "path": "data/repos-4001-5000.json",
       "rows": 1000,
-      "sha256": "746bd45b910edd3df30b2054d3cab90ae642faeba712dcdd9d39d1025cc681f0"
+      "sha256": "61436365bf4d3c0ca1fcda4f4c08f0c1f5cd37d65d6537a0401d75737c245c71"
     }
-  ]
+  ],
+  "focused_docs_reviewed_known_comparators": 2,
+  "focused_docs_reviewed_runtime_hold": 21
 }
