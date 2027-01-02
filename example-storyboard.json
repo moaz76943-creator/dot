@@ -1,0 +1,207 @@
+{
+  "schema": "long-storyboard-v1",
+  "editorial": {
+    "schema": "long-editorial-v1",
+    "audio_clock": {
+      "schema": "long-audio-clock-v1",
+      "episode": {
+        "schema": "long-episode-v1",
+        "episode_id": "synthetic-episode",
+        "fps": {
+          "num": 15,
+          "den": 1
+        },
+        "assets": [
+          {
+            "id": "synthetic",
+            "source_sha256": "de27cf415e5b531be048db87954d9af4a5d65ff9c6e11b777c6d408ee2a48a31",
+            "proxy_sha256": "4c1b6474871cc8e7db2175172aaae2ab1a33ec52f3ba50edb0b0247901fafcb1",
+            "frames": 1350,
+            "fps": {
+              "num": 15,
+              "den": 1
+            },
+            "license": "CC0-1.0",
+            "source_provenance": "original_synthetic"
+          }
+        ],
+        "chapters": [
+          {
+            "id": "chapter-one",
+            "shots": [
+              {
+                "id": "intro",
+                "asset": "synthetic",
+                "source_in": 450,
+                "source_out": 900,
+                "timeline_in": 0,
+                "timeline_out": 450
+              },
+              {
+                "id": "context",
+                "asset": "synthetic",
+                "source_in": 0,
+                "source_out": 450,
+                "timeline_in": 450,
+                "timeline_out": 900
+              }
+            ]
+          },
+          {
+            "id": "chapter-two",
+            "shots": [
+              {
+                "id": "closing",
+                "asset": "synthetic",
+                "source_in": 900,
+                "source_out": 1350,
+                "timeline_in": 900,
+                "timeline_out": 1350
+              }
+            ]
+          }
+        ]
+      },
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    "sources": [],
+    "claims": [],
+    "asset_rights": [
+      {
+        "id": "synthetic",
+        "asset_sha256": "de27cf415e5b531be048db87954d9af4a5d65ff9c6e11b777c6d408ee2a48a31",
+        "rights_evidence_sha256": "9ae438088919845c058052244705bb084ccde179848b20f12f82315362378ef9",
+        "license": "CC0-1.0",
+        "origin": "original_synthetic",
+        "attribution": "Original synthetic fixture",
+        "commercial_use_declared": true
+      }
+    ],
+    "shot_notes": [
+      {
+        "id": "intro",
+        "claim_ids": [],
+        "visual_intent": "Synthetic geometry marker",
+        "visual_role": "synthetic"
+      },
+      {
+        "id": "context",
+        "claim_ids": [],
+        "visual_intent": "Synthetic geometry marker",
+        "visual_role": "synthetic"
+      },
+      {
+        "id": "closing",
+        "claim_ids": [],
+        "visual_intent": "Synthetic geometry marker",
+        "visual_role": "synthetic"
+      }
+    ],
+    "cues": [
+      {
+        "id": "one",
+        "shot_id": "intro",
+        "start_sample": 0,
+        "end_sample": 48000,
+        "text": "Synthetic chapter marker",
+        "kind": "synthetic_label"
+      },
+      {
+        "id": "two",
+        "shot_id": "closing",
+        "start_sample": 2880000,
+        "end_sample": 2928000,
+        "text": "Synthetic next chapter",
+        "kind": "synthetic_label"
+      }
+    ],
+    "layout": {
+      "title": "Synthetic timing demonstration",
+      "thumbnail_title": "Clock test",
+      "canvas": [
+        320,
+        180
+      ],
+      "safe_rect": [
+        10,
+        10,
+        310,
+        170
+      ],
+      "title_rect": [
+        20,
+        15,
+        150,
+        50
+      ],
+      "subject_rect": [
+        160,
+        60,
+        300,
+        160
+      ],
+      "thumbnail_asset_id": "synthetic"
+    }
+  },
+  "shot_reviews": [
+    {
+      "id": "intro",
+      "role": "hook",
+      "context": "Synthetic geometric marker",
+      "action_kind": "local_translation",
+      "action_start": 0,
+      "action_end": 450,
+      "visible_result": "Planned moving marker, not a verified observation",
+      "observation": {
+        "state": "planned",
+        "artifact_sha256": null,
+        "first_frame": null,
+        "last_frame": null,
+        "first_visible_change_frame": null,
+        "relative_actor_motion_observed": false,
+        "subject_preserved": false,
+        "note": "Await actual decoded inspection"
+      }
+    },
+    {
+      "id": "context",
+      "role": "context",
+      "context": "Synthetic geometric marker",
+      "action_kind": "local_translation",
+      "action_start": 450,
+      "action_end": 900,
+      "visible_result": "Planned moving marker, not a verified observation",
+      "observation": {
+        "state": "planned",
+        "artifact_sha256": null,
+        "first_frame": null,
+        "last_frame": null,
+        "first_visible_change_frame": null,
+        "relative_actor_motion_observed": false,
+        "subject_preserved": false,
+        "note": "Await actual decoded inspection"
+      }
+    },
+    {
+      "id": "closing",
+      "role": "context",
+      "context": "Synthetic geometric marker",
+      "action_kind": "local_translation",
+      "action_start": 900,
+      "action_end": 1350,
+      "visible_result": "Planned moving marker, not a verified observation",
+      "observation": {
+        "state": "planned",
+        "artifact_sha256": null,
+        "first_frame": null,
+        "last_frame": null,
+        "first_visible_change_frame": null,
+        "relative_actor_motion_observed": false,
+        "subject_preserved": false,
+        "note": "Await actual decoded inspection"
+      }
+    }
+  ],
+  "chapter_proxies": []
+}

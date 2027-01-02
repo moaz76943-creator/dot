@@ -80,3 +80,20 @@ Cue bounds use absolute rational sample offsets inherited from the V1.3 episode 
 **العربية:** الإصدار يفصل الحقائق عن عرضها البصري؛ يسجل لكل ادعاء مصدرًا مرجعيًا مصرحًا ولكل أصل بصمة وترخيصًا وإثبات حقوق مُعلنًا. يتأكد من أن التعليقات داخل اللقطات على ساعة العينات، ويمنع التداخل بين عنوان الصورة المصغرة والجسم وفق المستطيلات المعلنة. لا يقرأ المصادر من الإنترنت ولا يثبت صحة الخبر أو الترخيص أو شكل الصورة الفعلي. يمكن التخطيط والمراجعة بالهاتف ثم معالجة الفيديو على CPU عند توفر بيئة مثبتة. تمت تجربة ملف اصطناعي موجود، لا فيديو جديد ولا صوت بشري. عند اختلاف ملف التخطيط تتغير هوية الحزمة، ولا يتم استبدال الحزمة السابقة أو قبول ملف تالف.
 
 Regression and mutation tests: `python -B -m unittest -q test_studio.py test_checkpoint.py test_audio_clock.py test_editorial.py` (67 tests locally).
+
+## V1.5 — Offline storyboard / phone review index | فهرس مراجعة اللقطات بالهاتف
+
+New source-only entry points:
+```sh
+python -B studio.py storyboard-plan < example-storyboard.json > review.json
+python -B studio.py storyboard-html < example-storyboard.json > review.html
+```
+The input wraps the V1.4 editorial contract rather than creating a second timeline. It must cover each existing shot exactly once and bind the source IN/OUT, rational FPS, absolute frame and chapter/sample offsets, declared source SHA/rights, referenced factual claims, and purpose/context. A planned local action is distinguished from camera-only or static context. Decoded-review declarations require observed frame bounds, earliest visible relative motion frame and candidate digest; unreviewed records cannot assert successful motion. The index does **not** itself see the pixels or verify reviewer identity. Keep actual independent audio/visual/physical/factual review gates intact.
+
+The responsive static HTML has no scripts, remote fonts, external links, user-provided raw markup, or embedded video. It is a small portable plan/review aid for a phone or ordinary CPU laptop, not a mobile rendering engine. Two clocks are shown: exact rational frame-time/sample offsets, and display timestamps floored to milliseconds. All unverified evidence remains visibly open. The only possible links are exact `artifacts/<chapter-id>.mp4` links for declared chapter-specific proxies; caller must provide independently admitted bytes matching SHA/size and a declared prior admission receipt, and place the artifact at the indicated local relative path. The standard CLI admits no media bytes and therefore shows no proxy links. There is no arbitrary path traversal, network, automatic file discovery or program execution. Byte identity does not certify media decoding, clock or authority of the receipt. Programmatic callers use `review_index(raw, admitted_proxy_bytes)` or `render_phone_html(raw, admitted_proxy_bytes)` after real independent proxy admission. The aggregate 8MB in-memory link-admission cap is a conservative fixture/review limit, not a maximum episode duration.
+
+The included example HTML/JSON is generated from the **synthetic** 90-second storyboard manifest, with all observations pending, no proxy files linked and no true narration. Actual local validation compared its 1350 frame/4,320,000 sample/two chapter clocks to the exact existing private V1.4 synthetic receipt; no video or audio rerender, no new media decoding, no actual phone playback or visual acceptance. Private comparison receipt excluded from source package. The technical proof establishes consistency only, not artistic performance or production readiness.
+
+**العربية:** فهرس بسيط للمراجعة من الهاتف: الفصول واللقطات وتوقيت كل لقطة بالضبط، مصادر المعلومات وحقوق الأصول وحركة الجسم المتوقعة أو المرصودة. الحركة الفعلية منفصلة عن تحريك الكاميرا، وأي لقطة بلا دليل تبقى معلقة. صفحة HTML محلية من دون سكربتات أو روابط خارجية؛ الروابط الداخلية لا تظهر إلا لأصول فصل تم قبول بصمتها مسبقًا. لا يدعي هذا الإصدار تشغيل الهاتف أو مشاهدة الفيديو الفعلي أو النشر.
+
+Regression tests: `python -B -m unittest -q test_studio.py test_checkpoint.py test_audio_clock.py test_editorial.py test_storyboard.py` — 87 tests locally.
