@@ -4,11 +4,12 @@ A standalone design and quality-planning toolkit for ordinary laptops and CPU CI
 
 - [Arabic guide](core/README_AR.md) and [English guide](core/README.md): project/host capability profile, test planning and per-project asset budget.
 - [Initial app tools catalog](catalog/CATALOG.json): 65 unique candidates with roles, public source, dated stars, license metadata, limitations and proposed acceptance tests; actual tool installation/runtime has not been verified. See [Arabic catalog guide](catalog/README-AR.md).
+- [Localization audit](localization/README.md) ([Arabic guide](localization/README_AR.md)): bounded JSON/ARB structural consistency, explicitly HOLD unsupported complex ICU and RTL visual review.
 - [Examples](core/example-profile.json) and [asset example](core/example-assets.json): synthetic inputs.
 
 ## Local verification (Python standard library)
 
-From `core/`: `python -B -m unittest discover -v`; `python -B advisor.py < example-profile.json`; `python -B asset_budget.py < example-assets.json`. A valid plan is not a passed release. Build, accessibility, localization, device, offline assets, dependencies/rights, security, rollback and release evidence must be verified for the actual project separately. iOS build/distribution needs supported Apple tooling; a phone alone is not a verified release environment.
+From `core/`: `python -B -m unittest discover -v`; `python -B advisor.py < example-profile.json`; `python -B asset_budget.py < example-assets.json`. From `localization/`, run `python -B -m unittest -v test_localization_audit.py` and `python -B localization_audit.py < example-input.json`. A valid plan is not a passed release. Build, accessibility, localization, device, offline assets, dependencies/rights, security, rollback and release evidence must be verified for the actual project separately. iOS build/distribution needs supported Apple tooling; a phone alone is not a verified release environment.
 
 ## Growth
 

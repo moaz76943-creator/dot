@@ -1,0 +1,75 @@
+{
+  "schema": "localization-audit-v1",
+  "base_locale": "en",
+  "required_locales": [
+    "en",
+    "de",
+    "ar"
+  ],
+  "fallback": {
+    "de": "en",
+    "ar": "en"
+  },
+  "catalogs": {
+    "en": {
+      "@@locale": "en",
+      "greeting": "Hello {name}",
+      "count": "Count: {count, number}",
+      "literal": "Write '{x}' and don''t forget.",
+      "@greeting": {
+        "placeholders": {
+          "name": {
+            "type": "String"
+          }
+        }
+      },
+      "@count": {
+        "placeholders": {
+          "count": {
+            "type": "int"
+          }
+        }
+      }
+    },
+    "de": {
+      "@@locale": "de",
+      "greeting": "Hallo {name}",
+      "count": "Anzahl: {count, number}",
+      "literal": "Schreibe '{x}'.",
+      "@greeting": {
+        "placeholders": {
+          "name": {
+            "type": "String"
+          }
+        }
+      },
+      "@count": {
+        "placeholders": {
+          "count": {
+            "type": "int"
+          }
+        }
+      }
+    },
+    "ar": {
+      "@@locale": "ar",
+      "greeting": "مرحباً {name}",
+      "count": "العدد: {count, number}",
+      "literal": "اكتب '{x}'.",
+      "@greeting": {
+        "placeholders": {
+          "name": {
+            "type": "String"
+          }
+        }
+      },
+      "@count": {
+        "placeholders": {
+          "count": {
+            "type": "int"
+          }
+        }
+      }
+    }
+  }
+}

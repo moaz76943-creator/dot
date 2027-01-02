@@ -1,0 +1,44 @@
+{
+  "schema": "localization-audit-result-v1",
+  "status": "HOLD",
+  "locales": [
+    {
+      "locale": "ar",
+      "status": "HOLD",
+      "fallback_chain": [
+        "en"
+      ],
+      "rtl_layout_verified": false,
+      "missing_keys": [],
+      "extra_keys": [],
+      "issues": [
+        "RTL layout/visual review unsupported"
+      ]
+    },
+    {
+      "locale": "de",
+      "status": "INVENTORY_CONSISTENT_UNVERIFIED",
+      "fallback_chain": [
+        "en"
+      ],
+      "rtl_layout_verified": false,
+      "missing_keys": [],
+      "extra_keys": [],
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "status": "INVENTORY_CONSISTENT_UNVERIFIED",
+      "fallback_chain": [],
+      "rtl_layout_verified": false,
+      "missing_keys": [],
+      "extra_keys": [],
+      "issues": []
+    }
+  ],
+  "translation_quality_verified": false,
+  "compiled_icu_verified": false,
+  "device_layout_verified": false,
+  "production_ready": false,
+  "executed": false
+}
