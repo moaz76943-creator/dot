@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 46 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 49 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -403,4 +403,29 @@
 - الوظيفة والمقارنة: Sparse multi-view camera estimate/lens pose من صور نفس الجسم الثابت بعدد من الزوايا، framing/registration حين focal geometry مجهول. ليست صورة واحدة إلى 3D دقيق ولا depth hallucination. CPU SIFT/matching/sparse SfM موثق، native package ثقيل وCPU RAM للصور الكبيرة، dense reconstruction requires CUDA. لا datasets/ML weights/unknown images، فقط صور مصدر واحد مصرح. HOLD للموارد.
 - الإصدار والترخيص والمصادر: **4.2.1** stable code release، 29 Sep 2026، short bd1fcf6؛ [release](https://github.com/colmap/colmap/releases/tag/4.2.1) · [BSD3 COPYING](https://github.com/colmap/colmap/blob/4.2.1/COPYING.txt) · [official FAQ CPU path](https://colmap.github.io/faq.html) · [tutorial](https://colmap.github.io/tutorial).
 - اختبار مقترح: A/B لاحق: 6 own known-pose rendered stills ≤640 px لجسم صلب، independent ground truth transforms/focal lengths. Classical CPU sparse tracks فقط، registered views/reprojection error/scale-aligned pose error، negative pure rotation أو incompatible geometry، compare original rig-projection/homography baseline. حد مقترح 1–2 دقيقة وRAM cap بعد measured admission، لا dense ولا ادعاء استرداد geometry. الهاتف يرى diagnostics جاهزة.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+## مراجعة وثائق إضافية — وظائف وسائط وتطوير محددة
+
+الإصدارات أدناه وسوم موثقة أو نسخة معلنة، وليست بصمات مصدر ثابتة. لا تشغيل أو تأهيل أو درجة جودة؛ الاختبارات المقترحة ليست نتائج.
+
+<a id="m-bain-whisperx"></a>
+### m-bain/whisperX — #1584 (27,349 stars)
+- الوظيفة والمقارنة: Forced alignment phoneme models may improve boundary errors where our current single-ASR timing is weak. CPU option documented; heavy PyTorch/torchaudio/CT2/Transformers and language-specific model dependencies, licensing separate. No diarization: single male voice only and diarization needs HF access token; no token/download or cloud. Current README warns dictionary-absent characters (numbers/symbols) may lack timings; exact stable behaviour needs test rather than blind interpolation. Avoid pre-release 3.8.7rc1. Existing library overlap; no alternate full ASR installation without value.
+- الإصدار والترخيص والمصادر: **v3.8.6 stable**, 25 May (year not displayed in official excerpt)، short 3ccc17b، [release](https://github.com/m-bain/whisperX/releases/tag/v3.8.6) · [BSD2 at tag](https://github.com/m-bain/whisperX/blob/v3.8.6/LICENSE) · [official README](https://github.com/m-bain/whisperX) · [alignment explanation](https://github.com/m-bain/whisperX/blob/main/README.md).
+- اختبار مقترح: A/B: same three clips with manually checked word timing, English-only local pinned alignment model audited separately. Compare to faster-whisper current + clean measured boundaries; reject fabricated alignment, missing words, swapped decimal units, any >180ms if current gate requires tighter, record slowdown/RSS. No GPU vendor 70x claims extrapolated. If only timing improves but transcript incompatible preserve HOLD.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="audacity-audacity"></a>
+### audacity/audacity — #2522 (19,538 stars)
+- الوظيفة والمقارنة: Current source license GPL3, individual source components/license notice separate (older manual references GPL2, do not confuse with pinned tag). External desktop CPU audio waveform, hand-marked labels and transient review; independent human listening crosscheck if robotic pronunciation/foley transition defects. No cloud sharing, recording, network, AI/music plugins, third-party effects or stream capture. Export labels as text documented older manual; version4 migrated many features, confirm exact functionality locally rather than claim guaranteed. Existing FFmpeg/SoX/loudnorm remain authoritative; no new audio processing authority. Ordinary laptop GUI only; mobile final listening.
+- الإصدار والترخيص والمصادر: **4.0.2 stable**, 02 Nov (year not shown in excerpt)، short 7472497؛ [release](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) · [license at tag](https://github.com/audacity/audacity/blob/Audacity-4.0.2/LICENSE.txt) · [manual label export](https://manual.audacityteam.org/man/file_menu_export_other.html).
+- اختبار مقترح: A/B: copy a 20s speech+physical Foley fixture with 2 known cut defects and one 0.5s silence. Reviewer label intervals, check against actual sample indexes and ffmpeg silencedetect/loudness reports; export WAV audition copy only, same sample count/clock/no clipping; compare time to local waveform/ASR route. Reject unless defects recognized, annotation exact and source unchanged. No automatic final mix or replacement.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="treeverse-dvc"></a>
+### treeverse/dvc — #3278 (16,084 stars)
+- الوظيفة والمقارنة: Data versioning/content cache for local source/assets, less duplication when experiment changes small asset set. Does not replace original SHA256 CAS/segment checkpoints or resource ledger. Latest release requires dvc-data>=3.18.5 rejecting path traversal in directory entries/object IDs; security patch not general proof. Heavy Python ecosystem; no dvc install hooks, arbitrary pipeline commands/repro, remotes, push/pull/fetch/import sync or SCM credentials. Existing stable cache already exact, use only if explicit missing feature in rollback of approved asset sets.
+- الإصدار والترخيص والمصادر: **3.68.0**, 25 Dec، short 27b2d7f، [immutable release](https://github.com/treeverse/dvc/releases/tag/3.68.0) · [Apache2 at tag](https://github.com/treeverse/dvc/blob/3.68.0/LICENSE) · [cache behavior docs](https://github.com/treeverse/dvc.org/blob/main/content/docs/user-guide/upgrade.md) · [hook caution official](https://github.com/treeverse/dvc.org/blob/main/content/docs/command-reference/install.md).
+- اختبار مقترح: A/B on synthetic single-writer local fixture only, 2 version dirs with common bytes and changed file, intentionally missing cache blob handled as HOLD, recover into new scratch path not active directory; compare exact SHA256/mode manifests even if internal DVC hash differs, verify no public/private source leakage, actual additional storage/time vs existing CAS. If no improvement, deprioritize. Do not execute workflow YAML or restore over original; no remote.
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
