@@ -1,0 +1,80 @@
+{
+  "status": "REVIEW_ONLY_HOLD",
+  "raw_verified": true,
+  "frames": 60,
+  "size": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "silent": true,
+  "raw_sha256": "1bbfc284e72ef44c6add954cd1ec7da4de6559acbdd069415b3b4e8dfa6fb332",
+  "raw_bytes": 237990,
+  "elapsed_seconds": 8.64,
+  "qa_elapsed_seconds": 1.323,
+  "qa_exit": 1,
+  "qa": {
+    "pass": false,
+    "metrics": {
+      "pulse": {
+        "duration_s": 2.0,
+        "pulses": 3,
+        "pulse_times_s": [
+          0.5,
+          1.0,
+          1.5
+        ],
+        "longest_gap_s": 0.5,
+        "longest_gap_window_s": [
+          1.5,
+          2.0
+        ],
+        "mean_diff": 12.33,
+        "defects": [
+          "too short to judge pulse: 2.0s"
+        ],
+        "pass": false
+      },
+      "motion": {
+        "duration_s": 2.0,
+        "flashes_total": 0,
+        "worst_flashes_per_s": 0,
+        "stutter_cycles": 0,
+        "stutter_windows": [],
+        "defects": [],
+        "pass": true
+      },
+      "freeze": {
+        "windows": 12,
+        "max_ssim": 0.810833,
+        "threshold": 0.992,
+        "lag_s": 0.8,
+        "freeze_windows": [],
+        "pass": true
+      },
+      "blank": {
+        "frames": 60,
+        "blank_frames": [],
+        "pass": true
+      }
+    },
+    "scope": "decoded audition only; not final or creative approval",
+    "cadence": {
+      "pass": true,
+      "nominal_fps": "30",
+      "avg_fps": "30",
+      "required_fps": "30",
+      "scope": "Cadence metadata only. Render preview at intended native FPS; never upsample a low-FPS preview to pass."
+    },
+    "seconds": 0.7
+  },
+  "release_ready": false,
+  "publish": false,
+  "scope": "Earlier development revision of local CLI; exact native renderer and demo source unchanged. After render, removed two unused external service routes, included exact owner rules, hardened asset/duration and stage input checks. Final source and CLI plan/doctor verified separately, no additional render.",
+  "demo_source_sha256": "cd4669e0b00eb6b764f0f151076127105a8b1dc026b3d6f6ac3991275748ea20",
+  "runtime": "Chromium 141.0.7390.0; Node v24.24.0; FFmpeg 7.1.6-0+deb13u1; actual existing pinned cache, 6 files verified",
+  "native_log_sha256": "1c798e42f1eb6af073ce9f73ae9f594f833d7454326218a8d63a6f6c2196bdb2",
+  "existing_visual_qa_receipt_sha256": "149a5d5d69866c9e14987f54f07a8e44156f4247b057ff15d769ea7b04defaf6",
+  "actual_claude_cli_tested": false,
+  "source_media_distributed": false
+}

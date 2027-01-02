@@ -1,0 +1,2 @@
+# Provenance
+Exact source file SHA256, Git blob and originating commit are in SOURCE-LOCK.json. Origins are the owner's previously public Dot live-engine and graphics V24 source. Owner project materials and new wrapper are not assigned a new blanket license here. Vendor licenses retained: Givemotion MIT (LICENSE/THIRD_PARTY_NOTICES), Three.js MIT (graphics/vendor/sources/three/LICENSE), Montserrat SIL OFL-1.1 and Givemotion font OFL notices. External tools/models retain their licenses, not bundled. No right to publish private assets.

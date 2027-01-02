@@ -1,0 +1,1 @@
+{"permissions":{"deny":["Read(./.env*)","Read(./.runtime/**)","Read(./.claude/settings.local.json)","Bash(git push:*)","Bash(gh:*)","Bash(curl:*)","Bash(wget:*)"],"ask":["Bash","Edit","Write"]}}

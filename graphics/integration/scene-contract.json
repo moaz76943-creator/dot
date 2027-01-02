@@ -1,0 +1,14 @@
+{
+  "contract_version": "0.1",
+  "fps": 30,
+  "output": {"width": 1080, "height": 1920, "codec": "h264", "pix_fmt": "yuv420p", "crf": 18},
+  "profiles": ["macro_3d", "mechanism_reveal", "comparison_3d", "mixed_app_ui", "kinetic_editorial", "product_reveal"],
+  "required_shot_fields": ["id", "profile", "start_frame", "end_frame", "asset_ids", "visual_action", "visible_result", "camera_track", "renderer"],
+  "renderer_routes": {
+    "primary": {"scene": "three", "capture": "givemotion", "assembly": "ffmpeg_raw_or_guarded_segment", "status": "development; tested local fragments"},
+    "alternative": {"scene": "hyperframes", "status": "HOLD until isolated A/B and license/runtime proof"}
+  },
+  "source_rules": ["actual source and license for each asset", "no unknown UI in app promotion", "no misleading physical simulation", "exact start/end frame clock", "no secret values", "no network in render job"],
+  "quality": {"motion_stutter_max": 3, "worst_flashes_per_second_max": 3, "max_ssim_hold_seconds": 0.8, "ssim_threshold": 0.992, "caption_font_px": 94, "caption_safe_y": [1280, 1620], "audio_lufs_target": -14, "audio_lufs_tolerance": 0.5, "encoded_true_peak_max": -1, "max_silence_s": 0.45, "music": false},
+  "release_policy": "No publication from toolkit; local benchmark only. Apply current owner content, duration, CTA, licensing and creative review rules to each actual reel."
+}

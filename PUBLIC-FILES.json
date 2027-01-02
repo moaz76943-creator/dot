@@ -1,0 +1,1113 @@
+{
+  "schema": "claude-reels-studio-public-source-v1",
+  "status": "REVIEW_ONLY_NO_REMOTE",
+  "files": [
+    {
+      "path": ".claude/agents/reel-planner.md",
+      "bytes": 323,
+      "sha256": "92117b13712a4b8ca9b54684d58abb6f0e068eb49ae4f2df41b71293a5b9bbf7"
+    },
+    {
+      "path": ".claude/agents/reel-verifier.md",
+      "bytes": 336,
+      "sha256": "95ea8c252458040277aa3c57a1f2e3e9c51365eae5cde60024ad9626a3877b13"
+    },
+    {
+      "path": ".claude/settings.json",
+      "bytes": 195,
+      "sha256": "7ebb3c30313624c5bc02b7485a2bdce47a40042b3fb410821a3138ca2a464380"
+    },
+    {
+      "path": ".claude/skills/reel-plan/SKILL.md",
+      "bytes": 403,
+      "sha256": "c947c777a365d366acef232b17c4aa6a63652773762f2038eb114fe5504a10cb"
+    },
+    {
+      "path": ".claude/skills/reel-preview/SKILL.md",
+      "bytes": 414,
+      "sha256": "342ac21df72c47459ac97b98eb4bfe212e5ca831453ac33c2caa0374af3fdfa1"
+    },
+    {
+      "path": ".claude/skills/reel-review/SKILL.md",
+      "bytes": 395,
+      "sha256": "d03dc0b40b91fe2389eb05c0c08771aab483c32d9eeb8701c305fb05f943a95f"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 464,
+      "sha256": "e9e8edb7800a13eafac7abf28ce940f2cc85bd24b55b4274975f716560bcfb29"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 2549,
+      "sha256": "3a4fae07c0545f7d05a3685a08b2f6c60c404e202351f577fbd6ed2374d3befd"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 540,
+      "sha256": "0eeb0511e78fb6fbeeb51f53581f2d1f6b25b10f710a3b47dd0ac69dae6881a7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3013,
+      "sha256": "a68b0feb1a9129acefcc94226155c6105769ff006c0ee4bc99a066816e0bfd9c"
+    },
+    {
+      "path": "SOURCE-LOCK.json",
+      "bytes": 93158,
+      "sha256": "59af8d3d4ff8bb94809a0a493f50be420aac7eb5ac1e8ab28e496ce1c888ba34"
+    },
+    {
+      "path": "docs/RESUME.md",
+      "bytes": 842,
+      "sha256": "278921a79f7f805d0522952ca239683358faf0cea750c09ba4215c7f7a98e569"
+    },
+    {
+      "path": "docs/RUNTIME.md",
+      "bytes": 2583,
+      "sha256": "bd1990f2ff0a7b0a8ff57ed66572171ee2cd742e66132103c520cab9b9c552e9"
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "bytes": 7170,
+      "sha256": "c9e039aa7abd9d23176ad7f26d46fcb6b974f4382cc3395a6abc4bc67277e8e8"
+    },
+    {
+      "path": "engine_snapshot/assets/fonts/Montserrat_700Bold.ttf",
+      "bytes": 335788,
+      "sha256": "7fa93d7daa5c2f881a6727229c211782de6b76008fbd6346b3d7664e8fc83f43"
+    },
+    {
+      "path": "engine_snapshot/assets/fonts/OFL.txt",
+      "bytes": 4400,
+      "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+    },
+    {
+      "path": "engine_snapshot/config/kokoro_native.json",
+      "bytes": 876,
+      "sha256": "477a3b31c8996ad4282f3e3bb6f65ba514a61d94e819efb2b8dde7a262f95213"
+    },
+    {
+      "path": "engine_snapshot/config/owner_rules.json",
+      "bytes": 1087,
+      "sha256": "3d1fe42c283c47a0aaf5036195760941671bee776eb74c25ead0d2263ab013f8"
+    },
+    {
+      "path": "engine_snapshot/engine/audio_builder.py",
+      "bytes": 5714,
+      "sha256": "e0a8991a9d46fa662491542fda02ba2e99762f0400c647193b556bc088e37722"
+    },
+    {
+      "path": "engine_snapshot/engine/batch.py",
+      "bytes": 6599,
+      "sha256": "1c4e965cc02a684f671c64a6fe99b21a032143e36f56093bf2f6d40b3cef094e"
+    },
+    {
+      "path": "engine_snapshot/engine/caption_ass.py",
+      "bytes": 7547,
+      "sha256": "69a87a6e7af1f4285604cda7b8f5a3f9bfa719fbd4b923b08c99a8c6acca21d2"
+    },
+    {
+      "path": "engine_snapshot/engine/caption_region_proposals.py",
+      "bytes": 3335,
+      "sha256": "9a0b5a17c1556f4eaf3fa9ed9cac2a7f1a64477277261a312330f1211cbaa814"
+    },
+    {
+      "path": "engine_snapshot/engine/caption_regions.py",
+      "bytes": 2670,
+      "sha256": "efba4f23eeb5f2344e35979a522721587272b9c4cb00734853e67f607a31a16c"
+    },
+    {
+      "path": "engine_snapshot/engine/evidence.py",
+      "bytes": 2164,
+      "sha256": "3ad9d04f62b546d67bc528d1fa6d429dd33f6dc1cd3c86fae32df0509ac93b60"
+    },
+    {
+      "path": "engine_snapshot/engine/kokoro_native.py",
+      "bytes": 2339,
+      "sha256": "ac11af922e17160e173a7a888efde22810670a5b60b5a22a5a450dbb8b78105a"
+    },
+    {
+      "path": "engine_snapshot/engine/mobile_review.py",
+      "bytes": 3725,
+      "sha256": "40978a86bd0e58dbf9d752eef454486cd1b3cf6b9a52bcaf83c6b3ab6f046318"
+    },
+    {
+      "path": "engine_snapshot/engine/mux_clock.py",
+      "bytes": 2072,
+      "sha256": "9c05f1d871d7ef55f5e9acd5c28aaf673b20eb02448ac3ec2afff36a36ee15e2"
+    },
+    {
+      "path": "engine_snapshot/engine/realign.py",
+      "bytes": 1919,
+      "sha256": "dde879e27ad6e67e8861c15533700f53f2c93d41af44d1d5a548d58eb643454b"
+    },
+    {
+      "path": "engine_snapshot/engine/repair_targets.py",
+      "bytes": 2190,
+      "sha256": "16e0a1ca89e8d3647bb1617aa0f63510216d6069647478113d98dc20fe70bf94"
+    },
+    {
+      "path": "engine_snapshot/engine/review_export.py",
+      "bytes": 6378,
+      "sha256": "2aa3595299451c2bc2519fa10c8b8ffb1f713797e28e90e6c5ffadc24b322a22"
+    },
+    {
+      "path": "engine_snapshot/engine/segment_repair.py",
+      "bytes": 4065,
+      "sha256": "22df925aff8410aa1c5ca5af398f90e6a79402feb84c8ca7449b90a14e98bb3d"
+    },
+    {
+      "path": "engine_snapshot/engine/spoken_tokens.py",
+      "bytes": 904,
+      "sha256": "00eedf155fdc96d1a9eebe860be567a044f87c5317294388f4e90a1e2b3b4b99"
+    },
+    {
+      "path": "engine_snapshot/engine/stage_recipe.py",
+      "bytes": 2698,
+      "sha256": "003c4df8b0ca66d7315b3daff433120ba3cf973253462398be0e7a76b5d00e23"
+    },
+    {
+      "path": "engine_snapshot/original_recipe_studio.py",
+      "bytes": 8653,
+      "sha256": "6e70b4054c08f8c7df46bcdf34422bcdfe45a2f87be7706c37c6dcc3f29c5668"
+    },
+    {
+      "path": "engine_snapshot/qa/analyze_reel.py",
+      "bytes": 2602,
+      "sha256": "3359fd90ec70971d168ff7d8c1257224d43cfef07094406536410e975dbea71d"
+    },
+    {
+      "path": "engine_snapshot/qa/beat_plan.py",
+      "bytes": 6288,
+      "sha256": "5c16a6f3302f6b7da9ac659a7c18268f2670bde3c3b07383f01d90c8b8a8fc1d"
+    },
+    {
+      "path": "engine_snapshot/qa/blank_frame_guard.py",
+      "bytes": 1310,
+      "sha256": "246dec34201cb93c933a5b212388738e7cadfcb0e482a65de8d24c3d84630f04"
+    },
+    {
+      "path": "engine_snapshot/qa/caption_pixel_audit.py",
+      "bytes": 2705,
+      "sha256": "bc09fd9c65c6324cf2da46523918f603c95c617b4a3db8c12934644c78ad77b4"
+    },
+    {
+      "path": "engine_snapshot/qa/cut_guard.py",
+      "bytes": 2941,
+      "sha256": "423006078932ecb2d7cc09dd6395b5f26ed6d4b6e8678955f76409b15b7da50c"
+    },
+    {
+      "path": "engine_snapshot/qa/deliver_guard.py",
+      "bytes": 6123,
+      "sha256": "baaecd5e78cc3ea24863ccea91724a27bf2ca5cf2bdf599c50600672d001ce1c"
+    },
+    {
+      "path": "engine_snapshot/qa/frame_identity_gate.py",
+      "bytes": 1435,
+      "sha256": "b0e8126b6b498897ea01ae1bb058de2237d961e50332f61375c5f331e5e2cc7e"
+    },
+    {
+      "path": "engine_snapshot/qa/hook_review_gate.py",
+      "bytes": 2701,
+      "sha256": "74881639da2be8d9d2f4537f54541f8b052d7dbbf655e5a5d946629b1359f2ad"
+    },
+    {
+      "path": "engine_snapshot/qa/lesson_stage_ocr.py",
+      "bytes": 3274,
+      "sha256": "6051cc1a0f5ecf86398f487a585f2f3b65e77dd3b44af79f5b192875fa4829ef"
+    },
+    {
+      "path": "engine_snapshot/qa/motion_guard.py",
+      "bytes": 3418,
+      "sha256": "0cfb6601600d48935a588b99e7568a03d0ba18a1390bab3adbdd95009828ae26"
+    },
+    {
+      "path": "engine_snapshot/qa/muse_inbox_gate.py",
+      "bytes": 3250,
+      "sha256": "220c6204e883a25f54041f6f105783b0e31ea6c1b90abfe7a3afbcfeba8dcc33"
+    },
+    {
+      "path": "engine_snapshot/qa/overlay_contrast_advisory.py",
+      "bytes": 2326,
+      "sha256": "0841a5ea9f2a8626c5c878c5136c90efba0752beb6b1b96520193fcd14a47934"
+    },
+    {
+      "path": "engine_snapshot/qa/owner_clarity_gate.py",
+      "bytes": 1687,
+      "sha256": "2848918d2c9665b129c3f9b407b1a45550c5965fc78b98cb7cc31139084c13a5"
+    },
+    {
+      "path": "engine_snapshot/qa/preview_gate.py",
+      "bytes": 3977,
+      "sha256": "bddf902190e15ea991c93162770708513cfbcd1022f817f75f82ab1c644634a6"
+    },
+    {
+      "path": "engine_snapshot/qa/relevance_hook_gate.py",
+      "bytes": 3169,
+      "sha256": "5ecf1f9228c97008dc322036e088db52f9d989fa536349f1e1b04d1379a29f64"
+    },
+    {
+      "path": "engine_snapshot/qa/repeated_composition_advisory.py",
+      "bytes": 2660,
+      "sha256": "8ab9eb91d6cefa07cc3241d881a8368d15f1b02be44e704cdefe6e75367fd5f7"
+    },
+    {
+      "path": "engine_snapshot/qa/review_asr.py",
+      "bytes": 4724,
+      "sha256": "b18a033507aa8c04095554ca082b9c8e7774abed784f92ce4ce5e1e70e3f8f07"
+    },
+    {
+      "path": "engine_snapshot/qa/runtime_gate.py",
+      "bytes": 1263,
+      "sha256": "babc1a715c2894aab5f0b49a21c1e8b098ec6e29c2d04da338dff46c09b42aac"
+    },
+    {
+      "path": "engine_snapshot/qa/scene_pulse.py",
+      "bytes": 3174,
+      "sha256": "657df7b1c734e109299d5c94dfe9b49f4368c5321da15f048ae9d3cae558e17b"
+    },
+    {
+      "path": "engine_snapshot/qa/shared_decode.py",
+      "bytes": 2216,
+      "sha256": "45ba401848b952dd0186f1912d4923f9d70e595a4226816b752edd4c2658accd"
+    },
+    {
+      "path": "engine_snapshot/qa/shot_edge_guard.py",
+      "bytes": 3686,
+      "sha256": "0b8be3e0e3a44f6318e16163e1bd8c36e23aab285a6cd247b7d1e5115178e3da"
+    },
+    {
+      "path": "engine_snapshot/qa/shot_list_guard.py",
+      "bytes": 3419,
+      "sha256": "57f30317307400c5a1e1ac1f0dc4139b85d19acc97e86e0ac07f3a407dce31ef"
+    },
+    {
+      "path": "engine_snapshot/qa/shot_variety_guard.py",
+      "bytes": 4731,
+      "sha256": "81b5aa47211bbf7bf50a842fe4c0cdef5c33e6fe90102eedc737db58732527c1"
+    },
+    {
+      "path": "engine_snapshot/qa/ssim_guard.py",
+      "bytes": 1475,
+      "sha256": "20107ea57d606011d1c571317131062771180c8ce5f19c8895a1773e1ac8dc1b"
+    },
+    {
+      "path": "engine_snapshot/qa/studio_hero_guard.py",
+      "bytes": 1686,
+      "sha256": "19d4d6ca33ce933225da0a802d9087803a2bd273b714d8a654ec98a5f6331cdd"
+    },
+    {
+      "path": "engine_snapshot/qa/transition_probe.py",
+      "bytes": 2085,
+      "sha256": "3350508d485d00be84bbe0794ef39e8f5060380ee7625c7df0b75d9b90f07102"
+    },
+    {
+      "path": "engine_snapshot/qa/visual_story_guard.py",
+      "bytes": 2245,
+      "sha256": "4bfd6dd10d2a2d5656782c7125b7c880ca3f90fc6d20c0cd66b2441a9952eba8"
+    },
+    {
+      "path": "engine_snapshot/requirements-qa.txt",
+      "bytes": 45,
+      "sha256": "a44c93c985b2b2274d3f16cc330bc290990a8ba23ea39a79cd883dadc83c24eb"
+    },
+    {
+      "path": "engine_snapshot/scripts/motion_library.html",
+      "bytes": 4994,
+      "sha256": "522f3a501849b6f250d2b76250be7d556983a3e5912e3cad39a5378ef8b6e4e6"
+    },
+    {
+      "path": "engine_snapshot/studio.py",
+      "bytes": 8555,
+      "sha256": "85cee66ec3a1fdd92c6fbe3ab8d705d55f976c0b0193b6b56cef2f72598a5cc4"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/AGENTS.md",
+      "bytes": 6333,
+      "sha256": "bcb7b2ed206fafa1ec226cb6a2bb4b3aadedf7fc75688fac7bd29602772d5252"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/LICENSE",
+      "bytes": 1102,
+      "sha256": "91d0eb38aa927bff466dbb5b1280fd9ec03d9033aa71a9cfd9e883cf4358d9d8"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/README.md",
+      "bytes": 41982,
+      "sha256": "ef4e2172d9f426090b56f9fd6cb61f24a3b0a5367e84673b73619aefab7f04e0"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/SECURITY.md",
+      "bytes": 3153,
+      "sha256": "874dee8ce9ecca321158e8f2bed168c4ad8a75ab77deee31f9b7860584a459c2"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/THIRD_PARTY_NOTICES.md",
+      "bytes": 2892,
+      "sha256": "0eec0f8de790806290c6700b59d3a1a62c6cd9e882d8f3005cdb56e7acf97606"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/bar-chart.html",
+      "bytes": 5609,
+      "sha256": "2512965995342b29f54998b7d8e7577aec3fe1e06f5710e260793a00b41c559d"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/browser-window.html",
+      "bytes": 4964,
+      "sha256": "3f4d011156a2bbdd2fe52166a7d3b07d449f9a0941f98b7a6fa21e1c801526ff"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/callout.html",
+      "bytes": 4224,
+      "sha256": "9aedb0ad1ed11e5e9409094b783da112cc0f6b430bb9874245ce2ca91838ea60"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/captions.html",
+      "bytes": 7884,
+      "sha256": "39c5d055c03732b352a99fffe52890c304c15c85bb4ed3e03bc81172e16ed0d3"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/checklist.html",
+      "bytes": 2355,
+      "sha256": "3472093e0c3adfa3f53f66472f6b6a97f56727dd308d598a72fc7eec10aa28c5"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/code-window.html",
+      "bytes": 10161,
+      "sha256": "e0f7582bc18fc5026beea1a8cb8fafdf3cd927c9210c31afdb3ac7ac961dc304"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/compare.html",
+      "bytes": 2663,
+      "sha256": "17bd8819d78954b2a899ad70796bf8815b143db6778efb0f884b17012b942915"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/cursor.html",
+      "bytes": 12619,
+      "sha256": "8b20f102ed7b90ab1061e888b0c3986c3e9e458d967246f700306087e94ec330"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/end-card.html",
+      "bytes": 2515,
+      "sha256": "914801dffc6943df5c487a10898acab48299d3fa44ffd747e07f63db99005dd8"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/gradient-bg.html",
+      "bytes": 3017,
+      "sha256": "9eda5d81e99cfd1f60b413a1477f4146e353cbf6b8c6e0e33f7fbdb6931078b5"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/grid-bg.html",
+      "bytes": 1940,
+      "sha256": "65e50386bfc6ef3f06a2b05065a082430359fea51b15fdbfb0cac3e76cb0ba77"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/highlight.html",
+      "bytes": 1227,
+      "sha256": "d2b598ef5ff5d444e7d198d73d65d5f7191356fe29d7914c63f3753d4cba7475"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/line-chart.html",
+      "bytes": 3950,
+      "sha256": "b8d017a48269701b7c1f0147aef36a44ecfe7ba180ec68bcee38a132301f7f11"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/logo-reveal.html",
+      "bytes": 2531,
+      "sha256": "0a4100f55b3022010e9cf2a0598e26cf2345027813add3c22d0482941fbbc558"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/lottie.html",
+      "bytes": 2761,
+      "sha256": "c65d545eccb906a4d6836d92b6c5305642d669a122eee2c32eb74d2df1fba492"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/lower-third.html",
+      "bytes": 1619,
+      "sha256": "401d72be24b2fa455eedff02a8eee3cab424844b0185b8df6219d55d854e216b"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/phone.html",
+      "bytes": 1545,
+      "sha256": "c2cc9df2e14bee032ed74c52ac4252da0e8596e6d0311b21645f7e8d4a7f96b0"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/quote.html",
+      "bytes": 1475,
+      "sha256": "3fcb75e7ecefdff901233c1b053add8a9deb892b4c197a7f10be4e110a7f892d"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/stat.html",
+      "bytes": 1983,
+      "sha256": "2e165929c179335bd3d80aeccaff30e4f674de82bda822e5f436832ca644c901"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/steps.html",
+      "bytes": 2872,
+      "sha256": "8a98eee9604d0a3e0380270e60086e3405398d3bb1e0694a6354ff09ff41aa35"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/title-card.html",
+      "bytes": 1917,
+      "sha256": "da6cc3e1ab118b6010b519727fe8352d550410ce4aecae1cdceece6650bf796e"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/blocks/word-pop.html",
+      "bytes": 2169,
+      "sha256": "f86bb85a8f7e851aa5ec8b8813e87c5db3f32bd24cd56c4ae39851e9c9bb2472"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/bench/index.html",
+      "bytes": 1265,
+      "sha256": "5fbdd0473ac2c1c1a8324218553d84c3a342f8cf3d223b9290ed6e485c83b6a0"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/data-story/data.json",
+      "bytes": 252,
+      "sha256": "75d9384e02acca12e8a63f02b21c53338609bb93bb77762fd86897b75ee9fbe2"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/data-story/index.html",
+      "bytes": 23305,
+      "sha256": "79b3b1f7694226c47385aefe477ab9266edcc2b86d5d403c04c71661c1f5a78a"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/data-story/other.json",
+      "bytes": 569,
+      "sha256": "c66cc56a32c831532ab12dfb12a49ee5e49ff8c2294e5366b31281fe5585a474"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/generative/index.html",
+      "bytes": 2608,
+      "sha256": "628e97df96d5ab270e8429454289fe721f7ac9c9cc522b404966d8c41032ad37"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/made-by-agents/README.md",
+      "bytes": 465,
+      "sha256": "3741874a11178e944bcddd17c402117edab33ad948298ebbc6a6fe9c94486417"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/made-by-agents/photosynthesis/blocks/checklist.html",
+      "bytes": 2355,
+      "sha256": "3472093e0c3adfa3f53f66472f6b6a97f56727dd308d598a72fc7eec10aa28c5"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/made-by-agents/photosynthesis/blocks/end-card.html",
+      "bytes": 1980,
+      "sha256": "c6da891fde3dfff92c0ccbfe7806d19927dc5f69d052a8ba9900226e779f6c43"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/made-by-agents/photosynthesis/blocks/gradient-bg.html",
+      "bytes": 2898,
+      "sha256": "4eab1dcb07d904b85706a20b4d464d6651cb750332f24af2379a15a89000d69b"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/made-by-agents/photosynthesis/blocks/steps.html",
+      "bytes": 2872,
+      "sha256": "8a98eee9604d0a3e0380270e60086e3405398d3bb1e0694a6354ff09ff41aa35"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/made-by-agents/photosynthesis/blocks/title-card.html",
+      "bytes": 1917,
+      "sha256": "da6cc3e1ab118b6010b519727fe8352d550410ce4aecae1cdceece6650bf796e"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/made-by-agents/photosynthesis/index.html",
+      "bytes": 12479,
+      "sha256": "c84843f334ac44642bd33ae451bcf266d32511b35e31c1a18b7381ffd05ea02d"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/examples/personalized/index.html",
+      "bytes": 1894,
+      "sha256": "c26fabf5a906b73c5866f2c3b94e82f4a81108eeb84182712a103e9ebe6bfcfe"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/llms.txt",
+      "bytes": 4235,
+      "sha256": "0b339835a0957c028c3aa28108b3f7c4a183913e58bef9af73315e1ba3055061"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/package.json",
+      "bytes": 2065,
+      "sha256": "143edd4680cac940c4d1c236bef32174c3c5b398e5d449553199662f3b8e6589"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/SKILL.md",
+      "bytes": 14995,
+      "sha256": "2e2be055a3b1aa16698a826f35b69d828c3d7b01b83bf996caf3c1377b688b2d"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/api.md",
+      "bytes": 7107,
+      "sha256": "c67bbcf924a47570151806c41992bcb41b3de938bdff87716cc2c7d43fd162f6"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/camera.md",
+      "bytes": 13368,
+      "sha256": "6e14a6a8863737b0081d2533c93e07a73a574cb31567362b8810e652b78b2dd5"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/charts.md",
+      "bytes": 12072,
+      "sha256": "0267bd432ebe73ac5ccba48cf0ceecf1346256f50f5ab8e3de83bd13d1f9c30a"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/check-codes.md",
+      "bytes": 20329,
+      "sha256": "0ca779aa1233323358a0daa47d98ef53312b4ed971219c6dae61ef07b44fa81f"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/data-templates.md",
+      "bytes": 9083,
+      "sha256": "35611fbbe275fdec82c7ccc0338994e9e33992830e79529b319170b88a470c7c"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/diagrams.md",
+      "bytes": 12446,
+      "sha256": "4810ab3f5bfcab1020e232ab8f4ef412db1bf410e65679e0f4a08b3be64abae7"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/direction.md",
+      "bytes": 4288,
+      "sha256": "082e84acac57ec5823bb836587238c8f7ce63435c43be0a5ebd161fee46fcba4"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/genres/code-explainer.md",
+      "bytes": 1806,
+      "sha256": "bd20b62a85fd4b0872548a38601971023a0d64292cc1c48c9c2830303d160c40"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/genres/data-story.md",
+      "bytes": 2061,
+      "sha256": "bd96988bfc65ecb15d9c0b07440a3823ffb96e57a368956410292532e5ef616a"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/genres/explainer.md",
+      "bytes": 2166,
+      "sha256": "1d618983102ea36d24a5f9e21a63d14003fb2728cadc47ba16c4278982694d75"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/genres/hand-drawn.md",
+      "bytes": 2070,
+      "sha256": "9b3e6d9562f496461b40c0460960216beb469b548ac0c74829455dac3994d81b"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/genres/logo-sting.md",
+      "bytes": 1692,
+      "sha256": "c219fef860a94dd20ceb6d27a97f4dc01e64c04fac4e47d3bebc6c4aca994e1f"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/genres/promo.md",
+      "bytes": 1711,
+      "sha256": "8532b05a09dce6f03a013650275add750e30ed0cfd60acd65f03a16258c53117"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/genres/ui-demo.md",
+      "bytes": 1962,
+      "sha256": "ae52a513c6abf16def44042191e2ec3780fd48c55c4b5f5ab4b015665d388409"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/genres/vertical.md",
+      "bytes": 2559,
+      "sha256": "3b4f343a34c4378efb56ea0d681cd9e55d7d4c8b73b5ea9bd2d5399fcbb27ed9"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/genres/year-recap.md",
+      "bytes": 1782,
+      "sha256": "1e1995c58733c64115e1b9607566bc285671253f9b6a74a60d1eb150da8523ef"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/javascript.md",
+      "bytes": 9261,
+      "sha256": "07d698cae1d7fdbd660edec1233efd3098e0276a9e0100cf04caea389e33b634"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/media-audio.md",
+      "bytes": 8369,
+      "sha256": "4c935ec4acb0be421f8063bc016c19c0a010f3eadbd45b95d9b700ebe4774469"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/motion-design.md",
+      "bytes": 22858,
+      "sha256": "290b79460233cfb19d93409d25576f699e2587310139e58aeed82f5f9de60bbc"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/output.md",
+      "bytes": 9929,
+      "sha256": "85fc1c5129bf22fc0f4b9c09883737488007a55b1785237565b8c8b8fd678694"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/review.md",
+      "bytes": 9582,
+      "sha256": "bd393cd279b2c915a750c7092afa43feec3ca3dc8bceaa3b5203d53cf05b31fe"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/styles.md",
+      "bytes": 10616,
+      "sha256": "e63fdb52a8eeb87f61822875706cbf8f2976ff513b1e3eb73e6b9e6967053835"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/backgrounds-and-ambient.md",
+      "bytes": 7872,
+      "sha256": "28aa1670c8d9ecc82a5fb95185c65b2db70c2a5bc745003fc884db468bf69309"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/camera-moves.md",
+      "bytes": 8117,
+      "sha256": "fe19d0a198f5380132fb9c0ecb42947da77e56c69716cc760bfe79ea9634db22"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/captions-vertical.md",
+      "bytes": 8313,
+      "sha256": "e783def0281e29723ee8e4270ce9451a08647d4f764ecfbfe534402cfda26cd2"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/code-on-screen.md",
+      "bytes": 11144,
+      "sha256": "7fb03099e00646038241732857bbeb5225f8982c136a92a79bb14f8f6319ac79"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/hand-drawn.md",
+      "bytes": 7753,
+      "sha256": "b798095c0965de7bd9261776facf0602ef0f560729206f4c32bd45f2846f17ba"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/impacts-and-energy.md",
+      "bytes": 10133,
+      "sha256": "2daa41ccc4fba19f0dbb5fe400c7fe1b2d19caf2c61b3626b30aba3f96273c75"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/kinetic-type.md",
+      "bytes": 8627,
+      "sha256": "ed70de6947062b09171c164091418a934ac42316fb81789d34ed097c844e4969"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/light-and-depth.md",
+      "bytes": 9458,
+      "sha256": "284f33b35eb48ae6307d35d918edfed5d8b78f521fdfcd46ff37ed9121b187e0"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/logo-reveal.md",
+      "bytes": 8411,
+      "sha256": "0b0f99e0b79625aaf23960881633e2b9524fb014ef54cc53f6eb6be76de4075b"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/numbers-and-charts.md",
+      "bytes": 9086,
+      "sha256": "edb65c1e572555cd91f01f7b808ee8f098619d986675b8feb4c72d99e1b2a154"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/paths-and-maps.md",
+      "bytes": 9488,
+      "sha256": "9e8433b30a755d7cba6c663bb18f5eb9f627a5dd867a6e67ef29ba96adb0590e"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/scene-transitions.md",
+      "bytes": 7644,
+      "sha256": "d3efcd77c38a7860023e8f3f2d8abf571a700ca499d6dfc160efc07b50c8f2a0"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/shapes-and-motion-graphics.md",
+      "bytes": 9041,
+      "sha256": "e9b8127c6c979a8382cad8bc55d2bd42c38067b5bf38806cd4023fc550d1fb3a"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/text-reveals.md",
+      "bytes": 8824,
+      "sha256": "25cff26611bc1a25616a1497bf8f489ca75c3181116d361566828627464bb88f"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/techniques/ui-demo.md",
+      "bytes": 11545,
+      "sha256": "83a80318ac164d37ac113bdc00c526b3a90c3cadc5f81b5abb06b6678e6a9876"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/skills/givemotion/references/timeline.md",
+      "bytes": 11416,
+      "sha256": "ef052c8a4c5c380fb36168162009c2d14acd09f42c1c7c69312bfbc79c7848d8"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/analyze.js",
+      "bytes": 96234,
+      "sha256": "d25c71b5f587d3c9bb44e14b7419c1229067bb7d919a552a6311327e5cd88eb6"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/api.js",
+      "bytes": 1376,
+      "sha256": "24d4cb39228de5f9189d6e669e1a7a4862a936b934912bb1cb6b59f5a3d224f6"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/args.js",
+      "bytes": 2545,
+      "sha256": "752d9f120f1f5fedd750e01c5fb0196f1dda175202374584dc9c8ea88df14b7a"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/audio-cli.js",
+      "bytes": 4290,
+      "sha256": "80c543f2efc1c13c73e448797b082d78c2fff7586e7524da723d585f0e490d75"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/bench.js",
+      "bytes": 9929,
+      "sha256": "a4c60e8a26434d0a65c1ee38a7a38442cfb762aab476a12502f7356dccfba054"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/browser.js",
+      "bytes": 29448,
+      "sha256": "f241d72b4ca8c7d07e318f3f228eaf8edee862c24df49b52b3c3f837877add43"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/bundle.js",
+      "bytes": 5130,
+      "sha256": "81716acf4871e3b102f7430e60a2ea90cff06724861c1bee950d11e9f8c96f41"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/cdp.js",
+      "bytes": 4409,
+      "sha256": "ab5406a1a8c56757342f2597c102e03046f906f4d452592f6d696ebff963779d"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/check.js",
+      "bytes": 178470,
+      "sha256": "5b128212b2e853aa81005f6cc816e8f31498641506546fe9587160aa4b416577"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/cli.js",
+      "bytes": 47952,
+      "sha256": "35e915543059ed2238635a537d30ce3e93f57142ee01adf0dd6ae629bd94b957"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/dev.js",
+      "bytes": 1201,
+      "sha256": "5cf2c93b19b59a2cafd31ddac275da444500098a3ccb0399b4dd2ca4e0be2c71"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/ffmpeg.js",
+      "bytes": 23037,
+      "sha256": "03fa3309ec63208ae51903f67c3dee0563f28c321ef292f32ed94a3bac4de4e5"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/machine.js",
+      "bytes": 9840,
+      "sha256": "d650093cdac252e3cc4e2c7b953fa10c9ad0b9bfab1fe5cf19e054760d401d6b"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/parts.js",
+      "bytes": 25159,
+      "sha256": "d6af9e7b4b8eb56565b6c446a334816d4c4f4c2b9670ff1b43bfe188e15c7292"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/player/gm-player.js",
+      "bytes": 10168,
+      "sha256": "57ab5d2869beb0b2e1a83df64113aa7195bfe6172fbf85933946dd7979f7b7b5"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/render.js",
+      "bytes": 65107,
+      "sha256": "a4b72dd23aaa703a06412cb0c4463cb0fbdef131db449e839eb20ff5b13542a4"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/review.js",
+      "bytes": 13362,
+      "sha256": "aadad43fb0e4879e292e9b7ae8209322652d39ecdf31ac075d90627b825e3f50"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/audio.js",
+      "bytes": 18321,
+      "sha256": "5c7efd0da13dfb0676673b6cea3bb1eeefda2f76c75f774e139105837b79ac44"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/chart.js",
+      "bytes": 43475,
+      "sha256": "748bbc403b2d8ee3645890adfa3a751e870b5bc74d566db7f9ace6b126678356"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/BebasNeue-OFL.txt",
+      "bytes": 4391,
+      "sha256": "66c436339f7490c1a99e4f6a7b8aef5c176676edfd071a31638e7d54c1b0aeda"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/Caveat-OFL.txt",
+      "bytes": 4384,
+      "sha256": "163a2b400e16916ad3196296c946c526d0efce6baf22a2164269ffc62fb9f671"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/Inter-OFL.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/JetBrainsMono-OFL.txt",
+      "bytes": 4524,
+      "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/Nunito-OFL.txt",
+      "bytes": 4385,
+      "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/PlayfairDisplay-OFL.txt",
+      "bytes": 4630,
+      "sha256": "c052aafd2a71e90bcee6e69f475029d430a10d548c08ffcae350171f0e9668b1"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/SpaceGrotesk-OFL.txt",
+      "bytes": 4401,
+      "sha256": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/bebas-neue-latin-400-normal.woff2",
+      "bytes": 13768,
+      "sha256": "a7c90c89240c134f7fdd33d40c000ec90b79d675ea53e8cc5a6d423c073de412"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/bebas-neue-latin-ext-400-normal.woff2",
+      "bytes": 8928,
+      "sha256": "16c95ce45a2922f52551d38d565d14c92cf257b8f219c89613407d81fdd21a39"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/caveat-latin-ext-wght-normal.woff2",
+      "bytes": 29472,
+      "sha256": "f626b95c1efa95cf6b7c9b043d3bbe8862b6abbe5f55a082102f33f7de2fd4f9"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/caveat-latin-wght-normal.woff2",
+      "bytes": 74932,
+      "sha256": "891951df5e8b5b0f0bc760d31375405e795c666b5add70437de12d4a6482b33f"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/inter-latin-ext-wght-italic.woff2",
+      "bytes": 91900,
+      "sha256": "71254244ccb1ec21e14db3480fef6f6826d1136dc4aca1c7d3ca7ce31294fcce"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/inter-latin-ext-wght-normal.woff2",
+      "bytes": 85068,
+      "sha256": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/inter-latin-wght-italic.woff2",
+      "bytes": 51832,
+      "sha256": "7291b5970da2237441273c03b424a504b70b18f09791473fab99687dcc314720"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/inter-latin-wght-normal.woff2",
+      "bytes": 48256,
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/jetbrains-mono-latin-ext-wght-italic.woff2",
+      "bytes": 16520,
+      "sha256": "60652c78382d7e5021ce4c3ed8985fc41d8f3d1b1a3bedcec2a44ed8979fe5eb"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/jetbrains-mono-latin-ext-wght-normal.woff2",
+      "bytes": 15196,
+      "sha256": "79bfdab9ba467e26eea4122e6f2567e188dd8a09a8c730d501fc487c4ab99c6e"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/jetbrains-mono-latin-wght-italic.woff2",
+      "bytes": 42964,
+      "sha256": "a8afa085e9ca5e53434e2ee918ba6b65c7dd4dda56509976b36591478c99d62e"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/jetbrains-mono-latin-wght-normal.woff2",
+      "bytes": 40404,
+      "sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/nunito-latin-ext-wght-normal.woff2",
+      "bytes": 35588,
+      "sha256": "2c8d792869818ecb253a46bc3c63c7013df7aac2f69291c3c85e5cdc94160960"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/nunito-latin-wght-normal.woff2",
+      "bytes": 39128,
+      "sha256": "ba344451eab25b217a165363b1982048a5e5830a0daf36577973955a04cac793"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/playfair-display-latin-ext-wght-italic.woff2",
+      "bytes": 23380,
+      "sha256": "b9dff4aec6d8ef27af595330c808c455fcc3ff46881642aa6028ed4e27a96f89"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/playfair-display-latin-ext-wght-normal.woff2",
+      "bytes": 21140,
+      "sha256": "42898ad49a6b23f32b109243e1df596edf831015ed685f429e4dafbb181d599d"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/playfair-display-latin-wght-italic.woff2",
+      "bytes": 38804,
+      "sha256": "54af24bd0f911f0fd7399d5445ea2023ff501d6a69f2d728f1213072f977ab14"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/playfair-display-latin-wght-normal.woff2",
+      "bytes": 38404,
+      "sha256": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/space-grotesk-latin-ext-wght-normal.woff2",
+      "bytes": 18940,
+      "sha256": "952dddb45d2f96f71cbf3b7f510b24379afc3c89ea02fcf89d377b45d62c0166"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/fonts/space-grotesk-latin-wght-normal.woff2",
+      "bytes": 22288,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/motion.js",
+      "bytes": 196355,
+      "sha256": "5444985db367d13075161e02102aa25aed85bc0017e6395f936b64b6f22721db"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/preset.css",
+      "bytes": 13499,
+      "sha256": "bc574b605ae8f12402211343d316124a20163858e261c8a81fec4060bc8f734e"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/runtime.js",
+      "bytes": 143356,
+      "sha256": "994f0733c0390cf8b9742ff174305a585f93ae9d0f100ebb8e81d455435df211"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/runtime/sketch.js",
+      "bytes": 88118,
+      "sha256": "2e24dea51773a3f4495e95dfaa35eea778888a53c03780c248c36458dbc76cc2"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/server.js",
+      "bytes": 31322,
+      "sha256": "2f5012674be9014a7db27a2380af788a3ccdf7770ae1099bbbd01261af4fced4"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/studio/index.html",
+      "bytes": 13275,
+      "sha256": "8e33c5495ee9431e60d1afb72306aee979746ee3939df66cf23a55b159d52681"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/types/api.d.ts",
+      "bytes": 15444,
+      "sha256": "0e10a12418d0b11beb5fc6cc99ac1537b5aac15912cee04228f24b19419d1cb6"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/src/words.js",
+      "bytes": 4973,
+      "sha256": "871d461248f3d50478d43d34859109f14054330ea391dab79a69387f81fec399"
+    },
+    {
+      "path": "engine_snapshot/tools/givemotion/package/templates/starter/index.html",
+      "bytes": 3815,
+      "sha256": "8a38bf18d595344703fab1abf8360289c5953576bcb1cf025fec8d5c379733d0"
+    },
+    {
+      "path": "engine_snapshot/tools/renderer-runtime/run.sh",
+      "bytes": 1867,
+      "sha256": "487ac5aa25b773e5426a8fa1307876c8949b30de8afd09b0ead807909b2abf8c"
+    },
+    {
+      "path": "engine_snapshot/tools/renderer-runtime/sha256sums.txt",
+      "bytes": 488,
+      "sha256": "4d9d35d0f41a01d4799ce7a8f9d0614827bb1c806c395d5cd1f4124a7ba196ea"
+    },
+    {
+      "path": "evidence/NATIVE-DEMO-PROOF.json",
+      "bytes": 2444,
+      "sha256": "d20d4b5c8bc56b9c148527fc7bf625c3057cfae5acec7f8738b1c0c1508c39c6"
+    },
+    {
+      "path": "fixtures/demo-plan.json",
+      "bytes": 506,
+      "sha256": "d9921fb07baa5ccca9f8ee69b98a541e359b703d6f2285ca99be24f21cf6a756"
+    },
+    {
+      "path": "fixtures/demo.html",
+      "bytes": 1350,
+      "sha256": "cd4669e0b00eb6b764f0f151076127105a8b1dc026b3d6f6ac3991275748ea20"
+    },
+    {
+      "path": "graphics/core/src/studio.mjs",
+      "bytes": 5003,
+      "sha256": "654bb5c11b2dcb619edee076a4bec68d5b02946f6e2c06205af2872b80d07d22"
+    },
+    {
+      "path": "graphics/core/src/timing.mjs",
+      "bytes": 1803,
+      "sha256": "bf51ea3b25db5e366fc9459238250bd316f20f2414226c1b6b72c28f64992fb4"
+    },
+    {
+      "path": "graphics/integration/scene-contract.json",
+      "bytes": 1395,
+      "sha256": "b3f37571b9850ac8b4ef8fd852d8587aaef16efae11ba6430e8ad4e6f2c1d34a"
+    },
+    {
+      "path": "graphics/vendor/sources/three/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "graphics/vendor/sources/three/build/three.core.js",
+      "bytes": 1427497,
+      "sha256": "368dc78835287709a48939e8eb9a7a61d0732098bdf916e56840d458aae9ccf3"
+    },
+    {
+      "path": "graphics/vendor/sources/three/build/three.module.js",
+      "bytes": 648961,
+      "sha256": "61134198639a10885daf893fb29669ca26386e2a4cde76e8399f51e329f741f2"
+    },
+    {
+      "path": "studio.py",
+      "bytes": 11859,
+      "sha256": "aabeaa9ae718a985c4ea3c3058bd26f5c0cb4258d5442494940175a02ca3d245"
+    },
+    {
+      "path": "studio/assets/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studio/jobs/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studio/projects/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studio/raw/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studio/reference/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studio/rejected/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studio/review/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_studio.py",
+      "bytes": 2781,
+      "sha256": "648e18934a0bd719444b64a7c8920cb5e5d2dfee7b9abc9b6cab26652926fc1f"
+    },
+    {
+      "path": "tools/align_local.py",
+      "bytes": 1205,
+      "sha256": "52d10a97430da1e23924988515bbfaeab9f034c6155d4794c0bfab8af6ce1b5b"
+    }
+  ],
+  "total_bytes": 5135231,
+  "scope": "All staged public-safe source files except this self-index. No generated media, model binaries, credentials or local project inputs."
+}

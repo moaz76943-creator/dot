@@ -1,0 +1,11 @@
+<!doctype html><html data-width="1080" data-height="1920" data-duration="2" data-fps="30"><head><meta charset="utf-8"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#172738}canvas{display:block;width:100%;height:100%}</style></head><body><canvas></canvas><script type="module">
+import {T,studio,roundedBox,mesh,ring} from './core/src/studio.mjs';
+const s=studio(document.querySelector('canvas'),{environmentSize:64});
+const base=mesh(s.scene,roundedBox(2.7,.2,1.65,.08),new T.MeshStandardMaterial({color:0x263c49,roughness:.7}),[0,-.73,0]);
+const mat=new T.MeshStandardMaterial({color:0xd3a568,metalness:.65,roughness:.3});
+const disk=mesh(s.scene,ring(.83,.36,.34,48),mat,[-.62,0,0]);disk.rotation.x=Math.PI/2;
+const smaller=mesh(s.scene,ring(.50,.22,.30,48),new T.MeshStandardMaterial({color:0x94b7bf,metalness:.75,roughness:.35}),[.65,.10,.18]);smaller.rotation.x=Math.PI/2;
+s.camera.position.set(1.8,2.8,5.9);s.camera.lookAt(0,-.05,0);
+function draw(t){const f=Math.round(t*30),u=Math.min(59,Math.max(0,f))/59;disk.position.x=-.80+1.45*u;disk.position.y=.03+.46*Math.sin(u*Math.PI);disk.rotation.z=u*2.6;smaller.position.x=.75-.48*u;smaller.rotation.z=-u*3; s.render();}
+if(!window.gm?.onFrame)throw Error('frame callback unavailable');window.gm.onFrame(draw);draw(0);window.SCENE_READY=true;
+</script></body></html>

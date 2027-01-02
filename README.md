@@ -1,2 +1,31 @@
-# DOT — Cultural reels studio
-A standalone, review-only, CPU-oriented reproducible visual and audio pipeline. Start with [studio/dot-reproduction/START-HERE-AR.md](studio/dot-reproduction/START-HERE-AR.md). The 100 culturally focused scripts are drafts requiring individual source and visual review; no language lessons. See approved-reels/2026-12-31 for the owner-reviewed archive when populated. Owner approval is not platform release approval. No music; no direct publishing or scheduling. Independent release gates remain mandatory.
+# Claude Code Reels Studio | استوديو الريلز للابتوب
+Compact independent source-only studio using verified Dot code. Dot remains primary (70%); this secondary track (30%) operates without Claude Code, simply with local CLI. No automated publication or paid provider.
+
+## Start
+1. Read docs/RUNTIME.md. Source and fonts included, not Chromium runtime, models, API keys, photos, audio or videos.
+2. Open this directory in Claude Code if authorized, or use an ordinary terminal. CLAUDE.md is project guidance, not a necessary runtime.
+3. Run: python studio.py doctor
+4. With pinned verified local Chromium runtime: python studio.py --runtime-dir /verified/chromium-cache demo --job first-demo
+5. Follow docs/WORKFLOW.md for a new cultural reel; plan first, actual hook, then raw/audio/caption/QA. The 2-second synthetic demo is not a reel and the existing pulse gate correctly marks it HOLD because too short.
+
+## Architecture
+- engine_snapshot/: exact authorized committed Dot Givemotion 0.1.9, original recipe validator and photo motion library, mux/voice/captions/QA tooling; preserved vendor licenses.
+- graphics/: exact V24 Three.js + studio/timing core and scene contract. Native 3D geometry sample; kinetic DOM and photo-led template are other routes. Slides for planning/UI/demo only, not cultural static slideshow.
+- studio.py: locked source check, runtime doctor, recipe plan, isolated single-worker demo/preview/full raw; no-overwrite job IDs. No arbitrary HTML input.
+- studio/: ignored local shelves assets/projects/raw/reference/review/rejected/jobs; local work preserved.
+- .claude/: optional original narrow skills and read-only roles. No auto hooks, external MCP, broad permissions or cloud requirement.
+- SOURCE-LOCK.json: exact upstream source commit/tree/file/blob hashes.
+- fixtures/: synthetic plan and original Three.js native geometry; not a real cultural output.
+
+Alternative engines (Blender asset authoring, HyperFrames, alternative compositors) require separate verified runtime/license and matched evaluation; not installed by this project and not fallback. No guarantee of rendering speed on a laptop.
+
+دوت المشروع الأول. هذا الاستوديو مستقل، تشغيله محلي من دون اشتراك جديد. لا تعتمد أي ريلز بمجرد نجاح اختبار، راجعه فعلياً، واكتب ترجمة عربية، واحفظ دليل الفشل.
+
+## Actual smoke evidence
+A one-time local CLI development run using the pinned runtime encoded 60 native
+540x960 frames in 8.64s and ran the existing raw QA in 1.323s. Cadence, motion,
+freeze and blank checks passed; pulse correctly HOLD because duration 2s is
+too short. Exact MP4 hash and measured QA in evidence/NATIVE-DEMO-PROOF.json
+(no media bundled). Final local source and CLI doctor/recipe plan tests were
+run after small hardening changes; no duplicate native rendering. This is not
+a complete cultural reel, actual Claude CLI proof, or performance on your laptop.
