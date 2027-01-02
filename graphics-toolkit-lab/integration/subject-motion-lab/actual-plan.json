@@ -1,0 +1,257 @@
+{
+  "manual_constraints": {
+    "simultaneous_open_closed_comparison": {
+      "baseline": "PRESENT frames35..74, verified visually from decoded contact",
+      "candidate": "MISSING; sequential open then closed from frame57, manually declared",
+      "status": "HOLD: layout/meaning difference is not a numerical-motion gate and cannot be inferred by this algorithm"
+    },
+    "pair_scope": "Frames0..34 matched native timestamps and common declared front-door ROI on both clips; later shots evaluated internally only, no semantic equivalence or cross-cut pairs."
+  },
+  "clips": [
+    {
+      "id": "baseline",
+      "path": "inputs/baseline.mp4",
+      "sha256": "7fefac1e69a5a5918c4c7dc093033dec9a4d9a2a6a5d142f8aeafdeddbb50a94",
+      "shots": [
+        {
+          "id": "front-door-common",
+          "hero": [
+            [
+              0.06,
+              0.19,
+              0.94,
+              0.77
+            ]
+          ],
+          "background": [
+            [
+              0.06,
+              0.81,
+              0.94,
+              0.97
+            ],
+            [
+              0.1,
+              0.145,
+              0.9,
+              0.18
+            ]
+          ],
+          "pairs": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              12
+            ],
+            [
+              12,
+              18
+            ],
+            [
+              18,
+              24
+            ],
+            [
+              24,
+              30
+            ],
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "id": "baseline-simultaneous-comparison",
+          "hero": [
+            [
+              0.02,
+              0.13,
+              0.48,
+              0.65
+            ],
+            [
+              0.52,
+              0.13,
+              0.98,
+              0.65
+            ]
+          ],
+          "background": [
+            [
+              0.04,
+              0.77,
+              0.96,
+              0.96
+            ]
+          ],
+          "pairs": [
+            [
+              36,
+              42
+            ],
+            [
+              42,
+              48
+            ],
+            [
+              48,
+              54
+            ],
+            [
+              54,
+              60
+            ],
+            [
+              60,
+              66
+            ],
+            [
+              66,
+              74
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "candidate",
+      "path": "inputs/candidate.mp4",
+      "sha256": "eef99cbe4ed6ba04a2d4401e3b175b5c151586312f07c322357aae98930d00cf",
+      "shots": [
+        {
+          "id": "front-door-common",
+          "hero": [
+            [
+              0.06,
+              0.19,
+              0.94,
+              0.77
+            ]
+          ],
+          "background": [
+            [
+              0.06,
+              0.81,
+              0.94,
+              0.97
+            ],
+            [
+              0.1,
+              0.145,
+              0.9,
+              0.18
+            ]
+          ],
+          "pairs": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              12
+            ],
+            [
+              12,
+              18
+            ],
+            [
+              18,
+              24
+            ],
+            [
+              24,
+              30
+            ],
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "id": "candidate-full-open",
+          "hero": [
+            [
+              0.06,
+              0.19,
+              0.94,
+              0.77
+            ]
+          ],
+          "background": [
+            [
+              0.06,
+              0.81,
+              0.94,
+              0.97
+            ],
+            [
+              0.1,
+              0.145,
+              0.9,
+              0.18
+            ]
+          ],
+          "pairs": [
+            [
+              36,
+              42
+            ],
+            [
+              42,
+              48
+            ],
+            [
+              48,
+              54
+            ]
+          ]
+        },
+        {
+          "id": "candidate-full-closed",
+          "hero": [
+            [
+              0.06,
+              0.19,
+              0.94,
+              0.77
+            ]
+          ],
+          "background": [
+            [
+              0.06,
+              0.81,
+              0.94,
+              0.97
+            ],
+            [
+              0.1,
+              0.145,
+              0.9,
+              0.18
+            ]
+          ],
+          "pairs": [
+            [
+              58,
+              64
+            ],
+            [
+              64,
+              70
+            ],
+            [
+              70,
+              74
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

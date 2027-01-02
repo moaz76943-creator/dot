@@ -1,0 +1,11 @@
+test_flat_background_unknown (test_subject_motion.SubjectMotion.test_flat_background_unknown) ... ok
+test_frozen (test_subject_motion.SubjectMotion.test_frozen) ... ok
+test_moving_object_with_pan (test_subject_motion.SubjectMotion.test_moving_object_with_pan) ... ok
+test_pan_only (test_subject_motion.SubjectMotion.test_pan_only) ... ok
+test_roi_overlap_rejects (test_subject_motion.SubjectMotion.test_roi_overlap_rejects) ... ok
+test_zoom_pan_only (test_subject_motion.SubjectMotion.test_zoom_pan_only) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.408s
+
+OK

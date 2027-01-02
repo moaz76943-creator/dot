@@ -222,6 +222,38 @@ CHECKS = (
            "91165c223712b273c17b98aeacf138ed7fa874a54d35a19683f716e108711f0a",
            "18cc595a9639aab9ac9a29f06e653bba4e92b0ea532ea1b1c8f62b88ab54ab11",),
           ("spool.mjs", "spool.test.mjs", "bench-spool.mjs", "README.md", "evidence/reference-pins.json", "evidence/still-measurements.json", "evidence/v2-spool-frame15.jpg",), integrity=True),
+    Check("historical-v16-clean-proof-digest", "integration/release-clean-proof", "digest",
+          ("f16f8e94ff5439d7242c489fe0db6cfa5a2dc96513f6f2707cb0b6bc1611d72e",),
+          ("0a0e924-proof.json",), integrity=True),
+    Check("atomic-admission-source-evidence-digest", "integration/admission-atomic-lab", "digest",
+          ("6a53806569d9e8358840d1fa764727e1bc2412a9133a62f9100fc8ab97dc94f1",
+           "bd774af3492fa910b6fa85d3a2823d7afbf5cecf3d30ddc8c7b8198653b001c3",
+           "9df17d2028773c01115365cf4a3ca37660bca24c3968bba1fa9ff37bbee73436",
+           "a1bd10b2f49aeefdeb71679fc459419be110d89c759f2776d61c33970077dad1",
+           "9586abe599180af6a2debdc0113a053ac9b890a36eb7a00006bfb4e8fdce7a81",
+           "d253966f8d965f8e1544cee66e48c2a1d03b6697ccc6e8784d852c5661256b35",),
+          ("atomic_fixture.py", "test_atomic_fixture.py", "fixture_proof.py", "README.md", "evidence.json", "test-results.txt",), integrity=True),
+    Check("glyph-capture-source-evidence-digest", "integration/glyph-capture-lab", "digest",
+          ("a711fbfdff860f40e8befe5c78980b94fb88fd63ee132e051927885d34bdb919",
+           "f78372ffd96dba6d39a793e47b30ef21cc8655e239ac37f48584a144444c4efe",
+           "7d9bfaec96ce12467f2a5e9a18d3a3522a81920847d599818645fde4ec55853a",
+           "0166f74dcccd01f0d8dd8d6e667bb44665e6ac5421e4ef5cdc019de875eb791e",
+           "ac0a5c5e7a68a072788601c7bb73bb4639bdabb5e474b4d339e7c010df3df060",
+           "328c92167a4b0e0bcfd77dc3b09ea54b854e8a9a6366034ffa2f4e53b90be6f6",
+           "61dad8be6c71b90c86c75db6e160bbb1ab61f05be39eb307a57f598f4430e08f",
+           "b6f02f613e09b0f4befbe14c189ee5bf8a956a59e293550324ebe4fad2dac1e9",
+           "caa47a8a860d08428e42023eb3520f06091281e02ca06d3593740ad1b4ae459b",),
+          ("README.md", "SHA256SUMS", "audit_capture.py", "capture_fixture.py", "test_glyph_capture.py", "corrected.ass", "negative.ass", "evidence.json", "test-results.txt",), integrity=True),
+    Check("subject-motion-source-evidence-digest", "integration/subject-motion-lab", "digest",
+          ("42f575b40ddf032bb07b4000ad9461c953308f794fe0bf6983b539c3539f8139",
+           "1528398a6c3bc4f16add40956c9f48b6c10fd27c97b6e5a9744696662dac6128",
+           "aace7fe2dd879e8ae0f591ca0ecf65c9dad8611d50a09112176f813482b9555d",
+           "3235330d140abb4551827914917b2e54b3a83510a69c1d3d539d2c8ead34c2a5",
+           "7a126259e5c21e0126d5d9227a7c0a226049eb8b8e6a4a272ce95cdc32a9ecbc",
+           "32d5cacf6b43740e494e681bf280e725d0fe281c1e1fa0e9b3d2f2972a8ce5fc",
+           "a40e0df10b0668569d0da84f54a3e2089947c4a72ec6b6a99c8b110df80828e6",
+           "e380ab0b437d8b3c687ae2f2627c240b67aac1f883ad99826f73c2b47183c623",),
+          ("subject_motion.py", "test_subject_motion.py", "actual-plan.json", "actual-receipt.json", "tests.log", "actual-test.log", "README.md", "SHA256SUMS",), integrity=True),
     Check("vendor-negative", "vendor", "python", ("-m","unittest","-v","test_verify_vendor"),
           ("verify_vendor.py","test_verify_vendor.py","tools_manifest.json")),
     Check("upstream-negative", "upstream-audit", "python", ("-m","unittest","-v","test_verify_upstream"),
@@ -313,6 +345,12 @@ CHECKS = (
     Check("admission-dry-run", "integration/admission-lab", "python",
           ("-m","unittest","-v","test_admission"), ("admission.py","test_admission.py"), isolated=True),
     Check("foil-spool-math", "core/foil-spool-lab", "node", ("--test","spool.test.mjs"), ("spool.mjs","spool.test.mjs")),
+    Check("atomic-admission-private-fixture", "integration/admission-atomic-lab", "python",
+          ("-m","unittest","-v","test_atomic_fixture"), ("atomic_fixture.py","test_atomic_fixture.py"), isolated=True),
+    Check("glyph-capture-boundary", "integration/glyph-capture-lab", "python",
+          ("-m","unittest","-v","test_glyph_capture"), ("audit_capture.py","test_glyph_capture.py"), isolated=True),
+    Check("subject-motion-synthetic", "integration/subject-motion-lab", "python",
+          ("-m","unittest","-v","test_subject_motion"), ("subject_motion.py","test_subject_motion.py"), isolated=True),
     Check("release-preflight", "integration/release-preflight", "python",
           ("-m","unittest","-v","test_release_preflight"),
           ("release_preflight.py","audit_clean.py","test_release_preflight.py")),
@@ -377,7 +415,9 @@ PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
     "integration/release-clean-proof/0e752cf-proof.json",
     "integration/check-all-v14-result.json","integration/check-all-v14-native-result.json",
     "integration/check-all-v15-result.json","integration/check-all-v15-native-result.json",
-    "integration/release-clean-proof/54b03e0-proof.json")
+    "integration/release-clean-proof/54b03e0-proof.json",
+    "integration/check-all-v16-result.json","integration/check-all-v16-native-result.json",
+    "integration/release-clean-proof/0a0e924-proof.json")
 
 
 def digest(path):
@@ -423,6 +463,10 @@ def stage_fixture(root, isolated_root, check):
                       "integration/live-studio-adapter/benchmark.json",
                       "integration/release-clean-proof/f5b43d2-proof.json",
                       "integration/title-contrast-lab/evidence/c011-adjacent-proxy.json"))
+    if check.name == "atomic-admission-private-fixture":
+        names.extend(("integration/admission-lab/admission.py",))
+    if check.name == "glyph-capture-boundary":
+        names.extend(("integration/title-contrast-lab/title_contrast.py",))
     if check.native:
         names.extend(NATIVE_INPUTS)
     for name in names:

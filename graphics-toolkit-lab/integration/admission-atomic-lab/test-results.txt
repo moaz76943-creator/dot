@@ -1,0 +1,16 @@
+test_expired_original_sample (test_atomic_fixture.ActualAtomic.test_expired_original_sample) ... ok
+test_killed_after_commit (test_atomic_fixture.ActualAtomic.test_killed_after_commit) ... ok
+test_killed_before_replace (test_atomic_fixture.ActualAtomic.test_killed_before_replace) ... ok
+test_linked_state_fails (test_atomic_fixture.ActualAtomic.test_linked_state_fails) ... ok
+test_nonfixture_directory_refused (test_atomic_fixture.ActualAtomic.test_nonfixture_directory_refused) ... ok
+test_noop_same_existing (test_atomic_fixture.ActualAtomic.test_noop_same_existing) ... ok
+test_production_interface_has_no_crash_hook (test_atomic_fixture.ActualAtomic.test_production_interface_has_no_crash_hook) ... ok
+test_stale_revision_and_fabricated_flag (test_atomic_fixture.ActualAtomic.test_stale_revision_and_fabricated_flag) ... ok
+test_stale_sample_no_write (test_atomic_fixture.ActualAtomic.test_stale_sample_no_write) ... ok
+test_two_workers_exactly_one (test_atomic_fixture.ActualAtomic.test_two_workers_exactly_one) ... ok
+test_unknown_stored_state (test_atomic_fixture.ActualAtomic.test_unknown_stored_state) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.041s
+
+OK

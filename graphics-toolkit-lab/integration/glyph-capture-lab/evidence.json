@@ -1,0 +1,312 @@
+{
+  "scope": "ONE_EXISTING_REFERENCE_FRAME_BEFORE_ISOLATED_ADDED_GLYPH_ONLY",
+  "source": {
+    "commit": "5e78f51a8851f723c7ca23572a35cebc38cbac23",
+    "artifact": "oven-proof-A.mp4",
+    "expected_sha256": "b96a9ef691b9aeecfc96c49dbe0d325fed7209882668506df9fc4854fc87ae1b",
+    "frame": 45,
+    "seconds_nominal": 1.5,
+    "already_contains_original_baked_title": true
+  },
+  "font": {
+    "name": "Montserrat Bold",
+    "sha256": "7fa93d7daa5c2f881a6727229c211782de6b76008fbd6346b3d7664e8fc83f43",
+    "ass_size": 94
+  },
+  "ffmpeg_sha256": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+  "frame_rgb_sha256": "6a5be2967074827690ac157986a342d238e588f0920681702a3d057e47b5cec0",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "glyph_text": "SAME OVEN",
+  "negative_mask": {
+    "rgba_sha256": "a65dc1e17f47fe3eeddda1bd732adf035047123dae6ffc74bfdbb2036c1d4d8c",
+    "full_alpha_sha256": "eff430a70bb6a615374465b3d78a48bebe774eaf4680c33b288522b7b902e1d8",
+    "cropped_alpha_sha256": "f9064fbb4835641f362226779eb810d580458a85ea41227ff8e1279f3b6aebce",
+    "rect": [
+      349,
+      286,
+      728,
+      331
+    ],
+    "active_pixels": 8644,
+    "opaque_core_pixels": 6895,
+    "full_opaque_white_pixels": 6737,
+    "foreground_rgb": [
+      255,
+      255,
+      255
+    ],
+    "active_fraction_full_frame": 0.004168595679012345,
+    "mean_mask_alpha": 0.4469047660107725
+  },
+  "corrected_mask": {
+    "rgba_sha256": "61d15ee63c7232c41e37d5fc0b2d4369ed6b2fb2e4e2e751de95a1c768827bab",
+    "full_alpha_sha256": "a67b6b787f6981154df076016d22b9352a166ff36d3a3293aaa6daa5797f0d0f",
+    "cropped_alpha_sha256": "f9064fbb4835641f362226779eb810d580458a85ea41227ff8e1279f3b6aebce",
+    "rect": [
+      349,
+      1496,
+      728,
+      1541
+    ],
+    "active_pixels": 8644,
+    "opaque_core_pixels": 6895,
+    "full_opaque_white_pixels": 6737,
+    "foreground_rgb": [
+      255,
+      255,
+      255
+    ],
+    "active_fraction_full_frame": 0.004168595679012345,
+    "mean_mask_alpha": 0.4469047660107725
+  },
+  "same_cropped_mask": true,
+  "critical_regions": [
+    [
+      240,
+      90,
+      840,
+      180
+    ],
+    [
+      800,
+      30,
+      1040,
+      75
+    ],
+    [
+      100,
+      1195,
+      490,
+      1250
+    ],
+    [
+      585,
+      1195,
+      1020,
+      1250
+    ],
+    [
+      20,
+      390,
+      530,
+      940
+    ],
+    [
+      550,
+      410,
+      1060,
+      940
+    ]
+  ],
+  "diagnostic_safe_region": [
+    80,
+    220,
+    1000,
+    1620
+  ],
+  "caption_safe_region": [
+    80,
+    1280,
+    1000,
+    1620
+  ],
+  "results": {
+    "contrast_negative": {
+      "status": "FAIL",
+      "issues": [
+        "LOW_TITLE_CONTRAST",
+        "SEVERE_TITLE_CONTRAST"
+      ],
+      "coverage_mode": "GLYPH_CORE_MASK",
+      "samples": 6895,
+      "contrast_min": 1.1948047410858393,
+      "contrast_p10": 1.2888106473000784,
+      "low_fraction": 0.9881073241479332,
+      "severe_fraction": 0.9840464104423495,
+      "hard_occlusion_fraction": 0.0,
+      "critical_content_opacity_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limits": {
+        "min_ratio": 4.5,
+        "low_fraction": 0.05,
+        "severe_ratio": 3.0,
+        "severe_fraction": 0.01,
+        "hard_occlusion_fraction": 0.005,
+        "critical_content_opacity_fraction": 0.05
+      }
+    },
+    "contrast_corrected": {
+      "status": "PASS_SAMPLED_GLYPH_CONTRAST",
+      "issues": [],
+      "coverage_mode": "GLYPH_CORE_MASK",
+      "samples": 6895,
+      "contrast_min": 15.061982455619034,
+      "contrast_p10": 18.455032280811096,
+      "low_fraction": 0.0,
+      "severe_fraction": 0.0,
+      "hard_occlusion_fraction": 0.0,
+      "critical_content_opacity_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limits": {
+        "min_ratio": 4.5,
+        "low_fraction": 0.05,
+        "severe_ratio": 3.0,
+        "severe_fraction": 0.01,
+        "hard_occlusion_fraction": 0.005,
+        "critical_content_opacity_fraction": 0.05
+      }
+    },
+    "negative_caption_contract": {
+      "status": "FAIL",
+      "issues": [
+        "TITLE_SAFE_ZONE",
+        "LOW_TITLE_CONTRAST",
+        "SEVERE_TITLE_CONTRAST"
+      ],
+      "coverage_mode": "GLYPH_CORE_MASK",
+      "samples": 6895,
+      "contrast_min": 1.1948047410858393,
+      "contrast_p10": 1.2888106473000784,
+      "low_fraction": 0.9881073241479332,
+      "severe_fraction": 0.9840464104423495,
+      "hard_occlusion_fraction": 0.0,
+      "critical_content_opacity_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limits": {
+        "min_ratio": 4.5,
+        "low_fraction": 0.05,
+        "severe_ratio": 3.0,
+        "severe_fraction": 0.01,
+        "hard_occlusion_fraction": 0.005,
+        "critical_content_opacity_fraction": 0.05
+      }
+    },
+    "corrected_caption_contract": {
+      "status": "PASS_SAMPLED_GLYPH_CONTRAST",
+      "issues": [],
+      "coverage_mode": "GLYPH_CORE_MASK",
+      "samples": 6895,
+      "contrast_min": 15.061982455619034,
+      "contrast_p10": 18.455032280811096,
+      "low_fraction": 0.0,
+      "severe_fraction": 0.0,
+      "hard_occlusion_fraction": 0.0,
+      "critical_content_opacity_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limits": {
+        "min_ratio": 4.5,
+        "low_fraction": 0.05,
+        "severe_ratio": 3.0,
+        "severe_fraction": 0.01,
+        "hard_occlusion_fraction": 0.005,
+        "critical_content_opacity_fraction": 0.05
+      }
+    },
+    "synthetic_above_layer_control": {
+      "status": "FAIL",
+      "issues": [
+        "LOW_TITLE_CONTRAST",
+        "SEVERE_TITLE_CONTRAST",
+        "ABOVE_LAYER_HARD_OCCLUSION"
+      ],
+      "coverage_mode": "GLYPH_CORE_MASK",
+      "samples": 6895,
+      "contrast_min": 1.0,
+      "contrast_p10": 1.0,
+      "low_fraction": 0.4992023205221175,
+      "severe_fraction": 0.4992023205221175,
+      "hard_occlusion_fraction": 0.4992023205221175,
+      "critical_content_opacity_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limits": {
+        "min_ratio": 4.5,
+        "low_fraction": 0.05,
+        "severe_ratio": 3.0,
+        "severe_fraction": 0.01,
+        "hard_occlusion_fraction": 0.005,
+        "critical_content_opacity_fraction": 0.05
+      }
+    },
+    "synthetic_baked_layer_exclusion_control": {
+      "status": "FAIL",
+      "issues": [
+        "LOW_TITLE_CONTRAST",
+        "SEVERE_TITLE_CONTRAST",
+        "CRITICAL_CONTENT_OVERLAP"
+      ],
+      "coverage_mode": "GLYPH_CORE_MASK",
+      "samples": 6895,
+      "contrast_min": 1.0,
+      "contrast_p10": 1.0,
+      "low_fraction": 0.29035532994923857,
+      "severe_fraction": 0.28672951414068165,
+      "hard_occlusion_fraction": 0.0,
+      "critical_content_opacity_fractions": [
+        0.14250893246187413,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limits": {
+        "min_ratio": 4.5,
+        "low_fraction": 0.05,
+        "severe_ratio": 3.0,
+        "severe_fraction": 0.01,
+        "hard_occlusion_fraction": 0.005,
+        "critical_content_opacity_fraction": 0.05
+      }
+    },
+    "original_title_full_pretext_unavailable": {
+      "status": "HOLD_PRETEXT_REQUIRED",
+      "issues": [],
+      "reason": "encoded title already in raster; cannot recover underlying background or actual glyph mask"
+    }
+  },
+  "numeric_audit_wall_seconds": 0.7419753639987903,
+  "capture_times": {
+    "background_and_540_preview_command_wall_s": 0.903843484,
+    "two_masks_command_wall_s": 0.612989709,
+    "direct_libass_two_up_contact_wall_s": 0.2495341020039632,
+    "qualification": "first two aggregate command wall observations include tooling; no individual warm render throughput"
+  },
+  "contact_sheet_sha256": "44656c0de5ef5c65be8979fead5207171e6a6ffdf9b9ed7adc1d7a9a066deb53",
+  "contact_sheet_bytes": 89021,
+  "status": "HOLD_FULL_PRETEXT_NOT_AVAILABLE",
+  "publication_ready": false,
+  "full_motion_or_ocr_verified": false
+}

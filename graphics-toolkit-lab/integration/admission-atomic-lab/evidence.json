@@ -1,0 +1,45 @@
+{
+  "admission_sha256": "b746c90c1bc1cdeea938433923ffbea14adbea84f4d19f939fadb9aeb121cd46",
+  "after_commit": {
+    "canonical_state_valid": true,
+    "child_killed": true,
+    "final_revision": 1,
+    "final_sha256": "7ac624a832e1a78397bc248e7a4930788c4ccfb49379d85443dc827404bc2bed",
+    "final_unique_leases": 1,
+    "leases_at_recovery": 1,
+    "orphan_staging_after_cleanup": 0,
+    "orphan_staging_before_cleanup": 0,
+    "phase": "after_commit",
+    "revision_at_recovery": 1,
+    "synthetic_only": true
+  },
+  "before_replace": {
+    "canonical_state_valid": true,
+    "child_killed": true,
+    "final_revision": 1,
+    "final_sha256": "7ac624a832e1a78397bc248e7a4930788c4ccfb49379d85443dc827404bc2bed",
+    "final_unique_leases": 1,
+    "leases_at_recovery": 0,
+    "orphan_staging_after_cleanup": 0,
+    "orphan_staging_before_cleanup": 1,
+    "phase": "before_replace",
+    "revision_at_recovery": 0,
+    "synthetic_only": true
+  },
+  "contention": {
+    "canonical_bytes": true,
+    "independent_processes": 2,
+    "results": [
+      "FIXTURE_COMMITTED",
+      "HOLD"
+    ],
+    "revision": 1,
+    "state_sha256": "b510fe6a097dec6d5ddbaef5702246f9f346ff7abb41e67ddeb766f17b47331a",
+    "synthetic_only": true,
+    "unique_content_leases": 1
+  },
+  "production_ready": false,
+  "publication_authorized": false,
+  "real_jobs_dispatched": 0,
+  "scope": "SYNTHETIC_PRIVATE_CAS_ONLY"
+}
