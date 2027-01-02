@@ -1,0 +1,45 @@
+{
+  "schema": "dependency-audit-result-v1",
+  "status": "HOLD",
+  "added": [
+    "pub:extra"
+  ],
+  "removed": [],
+  "changes": [
+    {
+      "id": "pub:example_pkg",
+      "changed_fields": [
+        "offline",
+        "source_sha256",
+        "version"
+      ],
+      "prior_version": "1.2.3",
+      "new_version": "1.2.4",
+      "prior_license": "MIT",
+      "new_license": "MIT"
+    }
+  ],
+  "prior_count": 1,
+  "new_count": 2,
+  "issues": [
+    {
+      "id": "pub:example_pkg",
+      "reason": "offline availability not reported confirmed"
+    },
+    {
+      "id": "pub:extra",
+      "reason": "missing/unknown/compound license; independent review required"
+    },
+    {
+      "id": "pub:extra",
+      "reason": "license source evidence absent or merely declared"
+    }
+  ],
+  "changes_require_review": true,
+  "independent_source_verified": false,
+  "independent_license_verified": false,
+  "offline_restore_verified": false,
+  "vulnerability_scan_performed": false,
+  "production_ready": false,
+  "executed": false
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "dependency-audit-v1",
+  "allowed_licenses": [
+    "MIT",
+    "Apache-2.0"
+  ],
+  "require_offline": true,
+  "prior": [
+    {
+      "ecosystem": "pub",
+      "name": "example_pkg",
+      "supplier": "example",
+      "version": "1.2.3",
+      "relation": "direct",
+      "license": "MIT",
+      "license_evidence": "verified_reported",
+      "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_evidence": "verified_reported",
+      "source_scope": "package_artifact",
+      "offline": "available_reported"
+    }
+  ],
+  "new": [
+    {
+      "ecosystem": "pub",
+      "name": "example_pkg",
+      "supplier": "example",
+      "version": "1.2.4",
+      "relation": "direct",
+      "license": "MIT",
+      "license_evidence": "verified_reported",
+      "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "source_evidence": "verified_reported",
+      "source_scope": "package_artifact",
+      "offline": "unknown"
+    },
+    {
+      "ecosystem": "pub",
+      "name": "extra",
+      "supplier": "example",
+      "version": "1.2.3",
+      "relation": "transitive",
+      "license": "MIT OR Apache-2.0",
+      "license_evidence": "declared",
+      "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_evidence": "verified_reported",
+      "source_scope": "package_artifact",
+      "offline": "available_reported"
+    }
+  ]
+}
