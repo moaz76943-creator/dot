@@ -7,6 +7,7 @@ Optional original source modules for flexible reel editing and studio work. Choo
 | `integration/editor-interchange-lab` | Exact source trims, handles and frame clock as engine-neutral JSON/CSV | `python -B -m unittest -v test_edit_interchange` |
 | `integration/repo-nav-lab` | Compact, bounded source-file symbol navigation, for a trusted explicitly selected Git commit | `python -B -m unittest -v test_repo_nav` |
 | `integration/feature-visibility-lab` | Optional director-specified local phone-size detail evidence; not creative approval | `python -B -m unittest -v test_feature_visibility` |
+| `integration/shot-beat-advisory` | Declared visible-information timing and unchanged view warning before render; not creative approval | `python -B -m unittest -v test_shot_beat` |
 | `integration/recurrence-advisory` | Bounded optional recurrence versus stagnation diagnosis; never clears a quality hold | `python -B -m unittest -v test_recurrence` |
 | `core/macro-stage-lab` | Parameterized continuous backdrop geometry for a Three.js scene | `node --test cyclorama.test.mjs` |
 
