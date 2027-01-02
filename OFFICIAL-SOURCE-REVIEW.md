@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 28 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 34 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -265,4 +265,50 @@
 - الوظيفة والمقارنة: CPU-oriented demand-driven image processing, practical for preparing large textures and transparent still layers with low memory. Not a texture generator. Already related to Sharp-backed route; standalone CLI only if actual resize/composite/RSS gap exists. Broad format loader attack surface; never enable arbitrary loader or external-command operation from inputs.
 - الإصدار والترخيص والمصادر: [v8.19.0](https://github.com/libvips/libvips/releases/tag/v8.19.0), [LGPL-2.1-or-later](https://github.com/libvips/libvips/blob/master/LICENSE), [official repository](https://github.com/libvips/libvips), [security policy](https://github.com/libvips/libvips/security). Review component dependencies/standalone obligations and color profiles before any integration; licensed image inputs only.
 - اختبار مقترح: 10 original RGBA textures and stills with exact alpha, color-space and output dimensions, current transform vs standalone bounded vips on same data, compare alpha errors, edge halos, ICC/color conversion, output bytes, wall/RSS. No drawing or synthetic detail substitution; use whichever wins materially.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+## مراجعة وثائق إضافية — وظائف وسائط محددة
+
+الإصدارات أدناه وسوم موثقة أو نسخة معلنة، وليست بصمات مصدر ثابتة. لا تشغيل أو تأهيل أو درجة جودة؛ الاختبارات المقترحة ليست نتائج.
+
+<a id="lovell-sharp"></a>
+### lovell/sharp — #1158 (32,978 stars)
+- الوظيفة والمقارنة: تركيب صور ثابتة ذات ألفا (Porter-Duff over/in/out/dest-in) ومعالجة سطوح الخلفية. libvips LGPL والنسخة/ملحقات الترميز/ICC لها التزامات مستقلة؛ native Node build، ليس مجرد JavaScript محمول. CPU معتمد من المعمارية دون قياس محلي؛ لا فائدة مضاعفة من تثبيت Sharp وVIPS لأن Sharp يستخدم الأخير، وهو موجود في المكتبة. HOLD: اختبار فقط إذا واجهة Node الحالية تختصر زمن التحضير مقارنة بالواجهة القائمة، لا محرك جديد.
+- الإصدار والترخيص والمصادر: **v0.35.6**, 28 Nov, short commit 7fc8ce0, [release](https://github.com/lovell/sharp/releases/tag/v0.35.6) · [Apache-2.0 license](https://github.com/lovell/sharp/blob/v0.35.6/LICENSE) · [official composite documentation](https://github.com/lovell/sharp/blob/main/docs/src/content/docs/api-composite.md).
+- اختبار مقترح: اختبار A/B: نفس الأصل وقناع edge ramp وطبقات حجب متقاطعة؛ 30 تركيباً على 540x960 و1080x1920، RGB المستقيم/المضروب مسبقاً كل منهما بالتعريف الصحيح، تغطية alpha واللون في solid/edge/transparent pixels، 3 عمليات باردة و3 دافئة وRSS، ثم مراجعة لقطة دخول/خروج دون نطّة لونية. يجب أن يحافظ على العقد الحالي للألفا ولا يستبدل معالجة الحركة.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="danielgatis-rembg"></a>
+### danielgatis/rembg — #1646 (26,542 stars)
+- الوظيفة والمقارنة: موضوع الفائدة: إخراج حافة شفافة واقعية حول جسم معدني مع ثقوب/انحناءات لتحريكه عن الخلفية، لا استبدال Givemotion. CPU ONNX مدعوم، لكن افتراضياً BRIA RMBG-2.0 يتطلب اتفاقاً مدفوعاً للاستخدام التجاري؛ لا نستعمله، لا API، لا تنزيل تلقائي ولا Docker. U2-Netp الأصلي صغير (4.7MB PTH في المصدر، لا ندعي حجم ONNX)، [Apache 2.0 upstream](https://github.com/xuebinqin/U-2-Net/blob/master/LICENSE) مع [تصريح المؤلف #208](https://github.com/xuebinqin/U-2-Net/issues/208) حول أوزان المشروع؛ [مناقشة منشأ ONNX #837](https://github.com/danielgatis/rembg/issues/837) تؤكد الفصل بين MIT والكود والأوزان. HOLD على وزن ONNX محدد حتى تدقيق منشأ التحويل وترخيص بياناته وبصمته. هذا يبرر مراجعة تقنية لا ترقية تلقائية؛ الأداة موجودة في المكتبة المركزية مسبقاً.
+- الإصدار والترخيص والمصادر: **v2.0.100**, released 30 Dec, short commit 8d51e1a, MIT code. [Release](https://github.com/danielgatis/rembg/releases/tag/v2.0.100) · [License](https://github.com/danielgatis/rembg/blob/v2.0.100/LICENSE.txt) · [official README](https://github.com/danielgatis/rembg).
+- اختبار مقترح: اختبار A/B: ثلاث صور أصلية محدودة 540x960 لأجسام ذات أسطح معتمة وثقوب وحافة شفافة، قناع بشري مرجعي ثابت مقابل الوضع الحالي ومرشح CPU مضبوط. قياس IoU ومعدل أخطاء حدود ألفا وحفظ الثقوب ثم دمج على خلفية سوداء/بيضاء، فحص الهالات عند تكبير 2x، زمن بارد/دافئ وRSS. رفض إذا تحسن IoU لكن ظهرت هالات أو اختفت تفاصيل. عدم استعمال التوقع على الجسم الشفاف كحقيقة.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="playcanvas-engine"></a>
+### playcanvas/engine — #2868 (17,717 stars)
+- الوظيفة والمقارنة: محرك WebGL2/WebGPU بإمكانات كاميرا/PBR وخيارات scene depth. المرشح ليس editor online ولا account. Headless Node في changelog لا يعادل MP4 software renderer؛ GPU/SwiftShader dependency, texture formats, deterministic integer frame seek غير مثبتة. Three الحالي متوفر ومختبر، وBabylon قيد مقارنة. لا نستبدل محركاً جيداً لجمع أدوات.
+- الإصدار والترخيص والمصادر: **v2.25.0**, 17 Dec, short commit ef8f7b4, [release](https://github.com/playcanvas/engine/releases/tag/v2.25.0) · [MIT license tag](https://github.com/playcanvas/engine/blob/v2.25.0/LICENSE) · [official repository](https://github.com/playcanvas/engine).
+- اختبار مقترح: A/B إذا ظهر نقص محدد: still واحد chrome+thin glass و60 frames حركة صب بسيطة بمواد وإضاءة وكاميرا وnative clock مطابقين، compare silhouettes/reflections/depth ordering/edge aliasing and expert blind visible quality. Record CPU/RSS and actual backend, frame seek forward/reverse identical decoded outputs; HOLD until viable CPU containment and actual measurable improvement. لا حساب/خدمة أو asset gallery.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="paperjs-paper-js"></a>
+### paperjs/paper.js — #3505 (15,282 stars)
+- الوظيفة والمقارنة: الحاجة: بناء أقنعة متجهة ذات فتحات وعمليات تقاطع/طرح/دمج لحافة جسم ماكرو أو reveal ميكانيكي. لا رسوم مسطحة تعليمية، لا SVG نصي غير موثوق، لا تشغيل PaperScript. مجرد geometry/alpha masks، لا محرك تصوير. Canvas/Node CPU محتمل، الفصل بين boolean path فقط وبين عرض Canvas؛ إصدار الترخيص المضبوط exact tarball وdependencies غير مراجعة بعد. يوجد لدينا path math وmask/alpha contracts؛ لا تكرار إذا حلها الكود الحالي.
+- الإصدار والترخيص والمصادر: **v0.17.1** stable listed vs pre-release 1.0.0-rc.12 (02 Jan, 909683d؛ غير مختار). [release history](https://github.com/paperjs/paper.js/releases) · [MIT license on development branch](https://github.com/paperjs/paper.js/blob/develop/LICENSE.txt) · [path boolean docs](https://paperjs.org/reference/pathitem/).
+- اختبار مقترح: A/B: قناع حلقة مع ثقبين وتقاطع منحنيين ثم تغير القناع على 15 إطاراً ثابتة التوقيت. مقارنة vector topology/area وpixel coverage على عينات 0/7/14 مع مرجع مستقل analytic أو raster صحيح؛ ممنوع self-intersections غير مقصودة، seam/halo أو تغير غير مبرر بالمساحة. وقت CPU/ذاكرة مقابل original path utility. اعتماد مشروط فقط بوجود gap مثبت.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="isl-org-open3d"></a>
+### isl-org/Open3D — #3780 (14,431 stars)
+- الوظيفة والمقارنة: Asset preflight 3D: geometry normals, independent mesh/depth occlusion and raycasting. Offscreen PBR built on Filament; CPU software Linux Vulkan/lavapipe documented, but package/build and actual hardware support untested. Wheel core كبير نسبياً، release يقول بعض ML deps أصبحت optional؛ لا تثبيت ML أو تحميل datasets/splats. لا إثبات لدقة refraction حقيقية أو physical fluid. لدينا mesh preflight وThree/Filament references؛ HOLD، ليس محرك بديل.
+- الإصدار والترخيص والمصادر: **v0.20.0**, 16 Sep, short commit b6c5e19, [release](https://github.com/isl-org/Open3D/releases/tag/v0.20.0) · [MIT license at tag](https://github.com/isl-org/Open3D/blob/v0.20.0/LICENSE) · [official CPU rendering](https://github.com/isl-org/Open3D/blob/main/docs/tutorial/visualization/cpu_rendering.rst).
+- اختبار مقترح: A/B: geometry واحد لصينية ذات حواف وكتلتين والحجب بينها، exact same mesh transform/camera, 3 stills diagnostic depth/normal/occlusion مقارنة مع existing mesh validation/Three depth. Must catch one flipped normal and one depth ordering negative fixture; compare renderer wall time/RSS only after matching pixel interpretation, no extra rendering if pure geometry check sufficient. لا Gaussian Splat من أصل مجهول ولا ادعاء أن صورة واحدة تُنتج 3D دقيق.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="darktable-org-darktable"></a>
+### darktable-org/darktable — #3973 (13,918 stars)
+- الوظيفة والمقارنة: برنامج صور موجود منذ سنوات؛ الفائدة هنا توحيد اللون/الإضاءة بين عدة صور فوتوغرافية حقيقية باستعمال history stack في XMP قبل المونتاج، وليس رندر الحركة. CLI يعمل بلا واجهة، ويمكن المعالجة CPU بدون OpenCL. GPL3+ أداة خارجية مستقلة لا دمج مكتبة أو إعادة توزيع دون التزاماتها. استخدم ملفات XMP أصلية ومعروفة فقط ومجلد إعداد مستقل، لا Lua أو profile/load scripts خارجية. RAW ليس شرطاً لكل فائدة، لكن JPEG/PNG المؤلف مسبقاً قد يتضرر من تصحيح مضاعف. لا تثبيت أو تصحيح تلقائي.
+- الإصدار والترخيص والمصادر: **5.8.0**, 21 Dec, short commit f3d0530, [release](https://github.com/darktable-org/darktable/releases/tag/release-5.8.0) · [GPL3 license](https://github.com/darktable-org/darktable/blob/master/LICENSE) · [CLI official](https://docs.darktable.org/usermanual/5.8/en/special-topics/program-invocation/darktable-cli/) · [CPU/OpenCL note](https://docs.darktable.org/usermanual/5.8/en/special-topics/opencl/still-doesnt-work/).
+- اختبار مقترح: A/B: صورتا نفس جسم محايد وصورة ثالثة لتشابه الإضاءة، قارن مسار اللون الحالي مع XMP ثابت معروف وتصدير ملف جديد. عيّن مناطق الجسم المحايدة سلفاً؛ قياس ΔE تقريبي ضمن سياسة اللون الحالية، نسبة clipping وعدد pixels غير المقصودة المتغيرة، مراجعة texture/contrast قبل وبعد القطع، زمن/RSS. رفض إذا خسر ظلالاً أو بدا سطحاً بلاستيكياً أو تبدلت الألوان العلمية. لا تصحيح بصري موحد بلا مرجع.
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
