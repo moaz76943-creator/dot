@@ -1,0 +1,28 @@
+{
+  "schema": "asset-budget-v1",
+  "budget_bundled_bytes": 120,
+  "allowed_assets": [
+    "local/start.json",
+    "packs/extra.webp"
+  ],
+  "required_offline": [
+    "local/start.json"
+  ],
+  "required_online": [
+    "packs/extra.webp"
+  ],
+  "assets": [
+    {
+      "path": "local/start.json",
+      "bytes": 120,
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "placement": "bundled"
+    },
+    {
+      "path": "packs/extra.webp",
+      "bytes": 900,
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "placement": "remote"
+    }
+  ]
+}

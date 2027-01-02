@@ -1,0 +1,17 @@
+{
+  "schema": "asset-budget-advice-v1",
+  "status": "PLAN_CONSISTENT_UNVERIFIED",
+  "reasons": [],
+  "budget_bundled_bytes": 120,
+  "declared_bundled_bytes": 120,
+  "declared_remote_bytes": 900,
+  "unexpected_assets": [],
+  "missing_required_assets": [],
+  "offline_required_remote_only": [],
+  "manifest_hashes_verified": false,
+  "actual_package_size_verified": false,
+  "remote_availability_verified": false,
+  "offline_behavior_verified": false,
+  "production_ready": false,
+  "executed": false
+}

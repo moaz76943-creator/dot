@@ -1,2 +1,15 @@
-# DOT — Cultural reels studio
-A standalone, review-only, CPU-oriented reproducible visual and audio pipeline. Start with [studio/dot-reproduction/START-HERE-AR.md](studio/dot-reproduction/START-HERE-AR.md). The 100 culturally focused scripts are drafts requiring individual source and visual review; no language lessons. See approved-reels/2026-12-31 for the owner-reviewed archive when populated. Owner approval is not platform release approval. No music; no direct publishing or scheduling. Independent release gates remain mandatory.
+# App Development Toolkit — initial independent edition
+
+A standalone design and quality-planning toolkit for ordinary laptops and CPU CI. This is a catalog and original, data-only Python tooling; it is not an application SDK distribution and does not alter an existing application. No packages are installed by the toolkit. No deployment or credentials are included.
+
+- [Arabic guide](core/README_AR.md) and [English guide](core/README.md): project/host capability profile, test planning and per-project asset budget.
+- [Initial app tools catalog](catalog/CATALOG.json): 65 unique candidates with roles, public source, dated stars, license metadata, limitations and proposed acceptance tests; actual tool installation/runtime has not been verified. See [Arabic catalog guide](catalog/README-AR.md).
+- [Examples](core/example-profile.json) and [asset example](core/example-assets.json): synthetic inputs.
+
+## Local verification (Python standard library)
+
+From `core/`: `python -B -m unittest discover -v`; `python -B advisor.py < example-profile.json`; `python -B asset_budget.py < example-assets.json`. A valid plan is not a passed release. Build, accessibility, localization, device, offline assets, dependencies/rights, security, rollback and release evidence must be verified for the actual project separately. iOS build/distribution needs supported Apple tooling; a phone alone is not a verified release environment.
+
+## Growth
+
+Start from the existing project's stack, choose a candidate by function, test a small synthetic fixture, record exact version/license and resource use, and adopt only after independent comparison. Keep different projects' asset budgets and offline requirements separate. Do not install every catalog item or migrate an application based on popularity. The catalog is a dated discovery list, not a guarantee of commercial rights, ongoing free availability or production compatibility.

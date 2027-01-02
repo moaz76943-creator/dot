@@ -1,0 +1,262 @@
+{
+  "schema": "app-advice-v1",
+  "profile_immutable": true,
+  "scope": "planning only; no execution, deployment, credentials or paid/network actions",
+  "tasks": [
+    {
+      "id": "source_identity",
+      "tool_candidates": [
+        "Git"
+      ],
+      "purpose": "Read exact revision and dependency locks; review diff; preserve source identity.",
+      "required_capabilities": [
+        "git"
+      ],
+      "missing_declared_capabilities": [],
+      "status": "PLAN_ONLY_DECLARED_AVAILABLE",
+      "executed": false
+    },
+    {
+      "id": "flutter_analysis",
+      "tool_candidates": [
+        "Flutter analyzer",
+        "Flutter test"
+      ],
+      "purpose": "Static checks, unit/widget tests, golden visual and semantics tests.",
+      "required_capabilities": [
+        "flutter",
+        "dart"
+      ],
+      "missing_declared_capabilities": [],
+      "status": "PLAN_ONLY_DECLARED_AVAILABLE",
+      "executed": false
+    },
+    {
+      "id": "build_android",
+      "tool_candidates": [
+        "Flutter build",
+        "Android Gradle Plugin"
+      ],
+      "purpose": "Debug build first; release signing separate authorized stage, no keys read.",
+      "required_capabilities": [
+        "flutter",
+        "dart",
+        "android_sdk",
+        "jdk",
+        "gradle"
+      ],
+      "missing_declared_capabilities": [],
+      "status": "PLAN_ONLY_DECLARED_AVAILABLE",
+      "executed": false
+    },
+    {
+      "id": "device_android",
+      "tool_candidates": [
+        "Android instrumentation",
+        "TalkBack"
+      ],
+      "purpose": "Real device interactions, accessibility and representative API/device matrix.",
+      "required_capabilities": [
+        "device_android"
+      ],
+      "missing_declared_capabilities": [
+        "device_android"
+      ],
+      "status": "HOLD_MISSING_CAPABILITY",
+      "executed": false
+    },
+    {
+      "id": "build_ios",
+      "tool_candidates": [
+        "Flutter build",
+        "Xcode"
+      ],
+      "purpose": "Build on macOS with appropriate SDK; no cross-host release promise.",
+      "required_capabilities": [
+        "flutter",
+        "dart",
+        "xcode",
+        "swift"
+      ],
+      "missing_declared_capabilities": [
+        "swift",
+        "xcode"
+      ],
+      "status": "HOLD_ENVIRONMENT",
+      "executed": false
+    },
+    {
+      "id": "device_ios",
+      "tool_candidates": [
+        "XCTest",
+        "VoiceOver"
+      ],
+      "purpose": "Real device interactions, accessibility and signing validation separately.",
+      "required_capabilities": [
+        "device_ios",
+        "xcode"
+      ],
+      "missing_declared_capabilities": [
+        "device_ios",
+        "xcode"
+      ],
+      "status": "HOLD_ENVIRONMENT",
+      "executed": false
+    },
+    {
+      "id": "build_web",
+      "tool_candidates": [
+        "Flutter web build"
+      ],
+      "purpose": "Production artifact and browser compatibility; no framework assumption.",
+      "required_capabilities": [
+        "flutter",
+        "dart",
+        "browser"
+      ],
+      "missing_declared_capabilities": [],
+      "status": "PLAN_ONLY_DECLARED_AVAILABLE",
+      "executed": false
+    },
+    {
+      "id": "dependencies_license",
+      "tool_candidates": [
+        "Lockfile audit",
+        "SBOM/license scanner"
+      ],
+      "purpose": "Verify exact licenses, dependency integrity and authorized vulnerability review; no installs or updates.",
+      "required_capabilities": [],
+      "missing_declared_capabilities": [],
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "executed": false
+    },
+    {
+      "id": "secret_scan",
+      "tool_candidates": [
+        "Local secret scanner"
+      ],
+      "purpose": "Review redacted findings only; never collect keys; keep credentials out of artifacts.",
+      "required_capabilities": [],
+      "missing_declared_capabilities": [],
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "executed": false
+    },
+    {
+      "id": "backup_rollback",
+      "tool_candidates": [
+        "Git",
+        "Project backup/restore mechanism"
+      ],
+      "purpose": "Preserve rollback point and test restore on disposable fixture; verify backup scope and expiry.",
+      "required_capabilities": [
+        "git",
+        "artifact_storage"
+      ],
+      "missing_declared_capabilities": [],
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "executed": false
+    },
+    {
+      "id": "accessible_localized_ui",
+      "tool_candidates": [
+        "Platform accessibility inspector",
+        "Project localization tests"
+      ],
+      "purpose": "Keyboard/focus, screen reader, text scale, contrast, RTL, overflow, locale fallback and placeholders.",
+      "required_capabilities": [],
+      "missing_declared_capabilities": [],
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "executed": false
+    },
+    {
+      "id": "documentation",
+      "tool_candidates": [
+        "Markdown",
+        "Project test reports"
+      ],
+      "purpose": "Record reproducible commands only after inspection, exact tool versions, assumptions, limitations and handoff.",
+      "required_capabilities": [],
+      "missing_declared_capabilities": [],
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "executed": false
+    }
+  ],
+  "gates": [
+    {
+      "id": "accessibility",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "backup",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "build",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "dependency_license",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "device_review",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "docs",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "integration",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "localization",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "rollback",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "secret_scan",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "source_lock",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    },
+    {
+      "id": "unit",
+      "reported": "unknown",
+      "independently_verified": false,
+      "status": "HOLD_NO_EVIDENCE"
+    }
+  ],
+  "release_status": "HOLD_REQUIRES_INDEPENDENT_EVIDENCE_AND_AUTHORIZATION",
+  "production_ready": false,
+  "executed": false,
+  "environment_verified": false
+}

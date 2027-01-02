@@ -1,0 +1,12 @@
+{
+  "schema": "app-planner-v1",
+  "stacks": ["flutter"],
+  "targets": ["android", "ios", "web"],
+  "changes": ["ui", "localization", "dependency"],
+  "executor": "github_cpu",
+  "host": "linux",
+  "architecture": "x86_64",
+  "capabilities": ["flutter", "dart", "git", "jdk", "gradle", "android_sdk", "browser", "artifact_storage"],
+  "evidence": {},
+  "release_requested": false
+}
