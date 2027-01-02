@@ -29,3 +29,10 @@ too short. Exact MP4 hash and measured QA in evidence/NATIVE-DEMO-PROOF.json
 (no media bundled). Final local source and CLI doctor/recipe plan tests were
 run after small hardening changes; no duplicate native rendering. This is not
 a complete cultural reel, actual Claude CLI proof, or performance on your laptop.
+
+## Resume without re-rendering
+See docs/RESUME.md. The explicit local recover command checks a v2 immutable
+job's exact plan, runtime, source, staged input and artifact receipts; it
+returns existing REVIEW_ONLY_HOLD evidence without rerender. One Linux
+advisory lane lock across all job IDs, stale work marker fails closed.
+Legacy native demo remains HOLD for recovery, no retroactive proof.

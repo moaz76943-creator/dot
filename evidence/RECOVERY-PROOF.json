@@ -1,0 +1,20 @@
+{
+  "status": "PASS_SYNTHETIC_RECOVERY_AND_REAL_LEGACY_HOLD",
+  "scope": "No new native rendering. Positive recover is a synthetic CLI test with an asserted non-call to renderer. Prior real 60-frame demo is legacy and refused for reuse.",
+  "tests_passed": 19,
+  "suite_elapsed_seconds": 0.669,
+  "actual_previous_demo_sha256": "1bbfc284e72ef44c6add954cd1ec7da4de6559acbdd069415b3b4e8dfa6fb332",
+  "actual_legacy_recover_exit": 2,
+  "actual_legacy_recover_result": "LEGACY_OR_PARTIAL_RECEIPT_HOLD",
+  "actual_fingerprint_measurement": {
+    "elapsed_seconds": 2.7879276759922504,
+    "selected_dependency_files": 3749,
+    "selected_dependency_bytes": 210712587,
+    "verified_chromium_files": 6,
+    "fingerprint_sha256": "2038d19e0225e9900ac181bb252e0e8f9d948007cca00a85dfe28fb76e745fc6",
+    "scope": "Actual existing tool and selected dependency source identity only; no renderer or QA run."
+  },
+  "no_render": true,
+  "no_publish": true,
+  "limitations": ["Local cooperative process lock, not OS sandbox or protection against noncooperating writers.", "Positive reuse fixture synthetic, no real v2 native cache yet.", "Cache identity, not new QA or authorization.", "Fingerprint does not attest all OS libraries or GPU/driver state."]
+}

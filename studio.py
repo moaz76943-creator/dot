@@ -2,6 +2,7 @@
 """Local review-only Claude laptop front door. No automatic publishing/install."""
 import argparse, hashlib, importlib.util, json, math, os, re, shutil, subprocess, sys, time
 from pathlib import Path
+import job_receipts as jr
 ROOT=Path(__file__).resolve().parent
 ENGINE=ROOT/'engine_snapshot'
 STUDIO=ROOT/'studio'
@@ -17,7 +18,8 @@ def emit(obj):print(json.dumps(obj,indent=2,ensure_ascii=False));return obj
 def atomic(path,obj):
     temp=path.with_suffix('.partial.json')
     with temp.open('x') as f:json.dump(obj,f,indent=2);f.write('\n')
-    temp.replace(path)
+    os.link(temp,path)
+    temp.unlink()
 def no_symlinks(p):
     p=Path(p).absolute()
     if '..' in p.parts:raise ValueError('parent traversal not allowed')
@@ -35,15 +37,16 @@ def source_check():
         if row['path'] in seen or sha(p)!=row['sha256']:raise ValueError('source pin mismatch: '+row['path'])
         seen.add(row['path'])
     return len(seen)
+def local_env():
+    allow={'PATH','HOME','LANG','LC_ALL','TZ','TMPDIR','DISPLAY','XDG_RUNTIME_DIR'}
+    return {k:os.environ[k] for k in allow if k in os.environ}
 def version(cmd):
-    try:return subprocess.check_output(cmd,text=True,stderr=subprocess.STDOUT,timeout=10).splitlines()[0].strip()
+    try:return subprocess.check_output(cmd,text=True,stderr=subprocess.STDOUT,timeout=10,env=local_env()).splitlines()[0].strip()
     except (OSError,subprocess.SubprocessError):return None
 def env_for(args):
-    env=dict(os.environ);env.update(PYTHONPATH=str(ENGINE)+((':'+str(args.deps)) if args.deps else ''),PYTHONDONTWRITEBYTECODE='1',
-                                  HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',HF_HUB_DISABLE_TELEMETRY='1',GIVEMOTION_NO_SKILL_NOTE='1')
-    # No tokens or keys are passed into the renderer. Project-local tools only.
-    allow={'PATH','HOME','LANG','LC_ALL','TZ','TMPDIR','DISPLAY','XDG_RUNTIME_DIR','PYTHONPATH','PYTHONDONTWRITEBYTECODE','HF_HUB_OFFLINE','TRANSFORMERS_OFFLINE','HF_HUB_DISABLE_TELEMETRY','GIVEMOTION_NO_SKILL_NOTE'}
-    return {k:v for k,v in env.items() if k in allow}
+    env=local_env();env.update(PYTHONPATH=str(ENGINE)+((':'+str(args.deps)) if args.deps else ''),PYTHONDONTWRITEBYTECODE='1',
+                                HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',HF_HUB_DISABLE_TELEMETRY='1',GIVEMOTION_NO_SKILL_NOTE='1')
+    return env
 def runtime_verify(args):
     if not args.runtime_dir:raise ValueError('explicit verified --runtime-dir required, no download')
     cache=no_symlinks(args.runtime_dir);rows=[]
@@ -65,8 +68,7 @@ def doctor(args):
             'visual_preflight_ready':not blocked,'blocking':blocked,'release_ready':False,
             'release_blockers':['local runtime/audio/model/ASR/full visual/rights/owner review not certified by doctor','no measured independent vision or publication rights'],
             'scope':'Visual prerequisites only. No executable renderer started, no package install.'}
-def load_json(path):
-    data=path.read_bytes()
+def parse_json_bytes(data):
     if len(data)>512*1024:raise ValueError('JSON exceeds bound')
     def pairs(seq):
         out={}
@@ -76,6 +78,7 @@ def load_json(path):
         return out
     def bad(_):raise ValueError('nonfinite JSON')
     return json.loads(data,object_pairs_hook=pairs,parse_constant=bad)
+def load_json(path):return parse_json_bytes(path.read_bytes())
 def original_recipe():
     p=ENGINE/'original_recipe_studio.py';spec=importlib.util.spec_from_file_location('dot_recipe_source',p)
     m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.ROOT=ROOT
@@ -115,15 +118,44 @@ def stage_recipe(job,d,compiled):
     html=(ENGINE/'scripts/motion_library.html').read_text().replace('__DURATION__',str(d['duration'])).replace('__RECIPE__',json.dumps(compiled,ensure_ascii=True).replace('</','<\\/'))
     (stage/'index.html').write_text(html);(stage/'givemotion.json').write_text('{}\n')
     return stage
-def command(cmd,log,env,timeout=300):
+def fingerprint(args,doctor_result,d=None,recipe=None,full=False):
+    cache,files=runtime_verify(args)
+    exes={}
+    for tool in ('node','ffmpeg','ffprobe'):
+        loc=shutil.which(tool)
+        if not loc:raise ValueError('missing tool '+tool)
+        exes[tool]={'sha256':sha(Path(loc).resolve()),'version':doctor_result[tool]}
+    deps=jr.dependency_identity(no_symlinks(args.deps) if args.deps else None)
+    inputs={'kind':'demo' if d is None else 'recipe','full':full,'fps':30,'size':[1080,1920] if full else [540,960],
+            'frames':round(d['duration']*30) if full else 60}
+    if d is None:
+        inputs['demo_html_sha256']=sha(ROOT/'fixtures/demo.html')
+    else:
+        recipe_bytes=safe_existing(recipe,STUDIO/'projects').read_bytes()
+        if jr.canonical(parse_json_bytes(recipe_bytes))!=jr.canonical(d):raise ValueError('recipe changed since validated')
+        inputs['recipe_sha256']=hashlib.sha256(recipe_bytes).hexdigest()
+        inputs['asset_sha256']={n:sha(safe_existing(x['path'],STUDIO)) for n,x in sorted(d['assets'].items())}
+        if inputs['asset_sha256']!={n:x['sha256'] for n,x in sorted(d['assets'].items())}:raise ValueError('asset changed since validated')
+    return {'inputs':inputs,'source_lock_sha256':sha(LOCK),'wrapper_sha256':sha(Path(__file__)),
+            'receipt_module_sha256':sha(ROOT/'job_receipts.py'),'runtime':{n:sha(cache/n) for n in files},
+            'tools':exes,'python':{'version':sys.version.split()[0],'sha256':sha(Path(sys.executable).resolve())},'deps':deps}
+
+def command(cmd,log,env,witness,timeout=300):
     started=time.monotonic()
     with log.open('xb') as f:
-        p=subprocess.run([str(x) for x in cmd],stdout=f,stderr=subprocess.STDOUT,cwd=log.parent,env=env,timeout=timeout)
+        witness.begin()
+        try:p=subprocess.run([str(x) for x in cmd],stdout=f,stderr=subprocess.STDOUT,cwd=log.parent,env=env,timeout=timeout)
+        except OSError:witness.launch_failed();raise
+        witness.completed(p.returncode)
     return p.returncode,round(time.monotonic()-started,3)
-def raw_probe(path):
-    x=json.loads(subprocess.check_output(['ffprobe','-v','error','-count_frames','-show_entries','stream=codec_name,codec_type,width,height,pix_fmt,r_frame_rate,avg_frame_rate,nb_read_frames:format=duration','-of','json',str(path)],text=True,timeout=40))
-    return x
-def run_visual(args,job,stage,full=False,expected_frames=60):
+def raw_probe(path,witness):
+    witness.begin()
+    try:p=subprocess.run(['ffprobe','-v','error','-count_frames','-show_entries','stream=codec_name,codec_type,width,height,pix_fmt,r_frame_rate,avg_frame_rate,nb_read_frames:format=duration','-of','json',str(path)],capture_output=True,text=True,timeout=40,env=local_env())
+    except OSError:witness.launch_failed();raise
+    witness.completed(p.returncode)
+    p.check_returncode()
+    return json.loads(p.stdout)
+def run_visual(args,job,stage,witness,full=False,expected_frames=60):
     env=env_for(args);cache,_=runtime_verify(args)
     env.update(DOT_CHROMIUM_CACHE=str(cache),GIVEMOTION_CACHE=str(job/'cache'),GIVEMOTION_NO_GPU='1')
     # Runtime wrapper has a restore path only if cache verification fails. We provide an already verified cache
@@ -132,13 +164,13 @@ def run_visual(args,job,stage,full=False,expected_frames=60):
     video=job/'raw.mp4';runner=ENGINE/'tools/renderer-runtime/run.sh';cli=ENGINE/'tools/givemotion/package/src/cli.js'
     cmd=[runner,'node',cli,'render',stage/'index.html','-o',video,'--fps','30','--scale','1' if full else '0.5','--quality','high','--workers','1','--capture','beginframe','--muted','--no-cache']
     if not full:cmd+=['--frames','0-60']
-    code,elapsed=command(cmd,job/'render.log',env,timeout=1800 if full else 180)
+    code,elapsed=command(cmd,job/'render.log',env,witness,timeout=1800 if full else 180)
     if code or not video.is_file():raise ValueError('renderer failed; see job render.log; do not auto-retry')
-    probe=raw_probe(video);streams=probe['streams'];size=(1080,1920) if full else (540,960)
+    probe=raw_probe(video,witness);streams=probe['streams'];size=(1080,1920) if full else (540,960)
     v=streams[0] if len(streams)==1 else {}
     actual=(v.get('width'),v.get('height'))==size and v.get('codec_name')=='h264' and v.get('pix_fmt')=='yuv420p' and v.get('r_frame_rate')=='30/1' and v.get('avg_frame_rate')=='30/1' and v.get('nb_read_frames')==str(expected_frames) and v.get('codec_type')=='video'
     if not actual:raise ValueError('decoded raw media specification mismatch')
-    qa_code,qa_elapsed=command([sys.executable,ENGINE/'qa/preview_gate.py',video,'--report',job/'visual-qa.json','--required-fps','30'],job/'qa.log',env,timeout=180)
+    qa_code,qa_elapsed=command([sys.executable,ENGINE/'qa/preview_gate.py',video,'--report',job/'visual-qa.json','--required-fps','30'],job/'qa.log',env,witness,timeout=180)
     q=load_json(job/'visual-qa.json') if (job/'visual-qa.json').is_file() else {'pass':False,'error':'QA did not return report'}
     return {'status':'REVIEW_ONLY_HOLD','raw_verified':True,'frames':expected_frames,'size':list(size),'fps':30,'silent':True,'raw_sha256':sha(video),'raw_bytes':video.stat().st_size,'elapsed_seconds':elapsed,
             'qa_elapsed_seconds':qa_elapsed,'qa_exit':qa_code,'qa':q,'release_ready':False,'publish':False,'scope':'Raw local preflight; actual audio/rights/creative/independent review not passed'}
@@ -148,21 +180,58 @@ def main():
     a=s.add_parser('plan');a.add_argument('recipe')
     a=s.add_parser('demo');a.add_argument('--job',required=True)
     a=s.add_parser('preview');a.add_argument('recipe');a.add_argument('--job',required=True);a.add_argument('--full',action='store_true')
+    a=s.add_parser('recover');a.add_argument('--job',required=True);a.add_argument('--recipe');a.add_argument('--full',action='store_true')
+    a=s.add_parser('status');a.add_argument('--job')
     args=p.parse_args()
+    if args.command=='status':
+        result=jr.lane_status(no_symlinks(STUDIO/'jobs'))
+        if args.job:
+            if not ID.fullmatch(args.job):raise ValueError('invalid job id')
+            job=no_symlinks(STUDIO/'jobs'/args.job)
+            result['requested_job']=args.job;result['job_exists']=job.is_dir()
+            if job.is_dir():
+                for name in ('input-receipt.json','receipt.json'):
+                    file=job/name
+                    if file.exists() or file.is_symlink():
+                        data=load_json(safe_existing(file,job));result[name]={'schema':data.get('schema'),'status':data.get('status'),'sha256':sha(file)}
+        emit(result);return 0
     if args.command=='doctor':r=emit(doctor(args));return 0 if r['visual_preflight_ready'] else 2
     if args.command=='plan':d,c=recipe_plan(args.recipe);emit({'status':'PLAN_STRUCTURAL_PASS','id':d['id'],'beats':len(c['beats']),'release_ready':False});return 0
     r=doctor(args)
     if not r['visual_preflight_ready']:emit(r);return 2
     d=c=None
-    if args.command=='preview':d,c=recipe_plan(args.recipe)
-    job=claim_job(args.job)
-    try:
-        stage=stage_demo(job) if args.command=='demo' else stage_recipe(job,d,c)
-        full=(args.command=='preview' and args.full);expected=round(d['duration']*30) if full else 60
-        result=run_visual(args,job,stage,full,expected)
-    except (ValueError,OSError,subprocess.SubprocessError) as e:
-        atomic(job/'receipt.json',{'status':'HOLD','reason':str(e),'publish':False});raise
-    atomic(job/'receipt.json',result);emit(result);return 0 if result['raw_verified'] and (not full or result['qa'].get('pass') is True) else 2
+    recipe=getattr(args,'recipe',None)
+    full=getattr(args,'full',False)
+    if full and recipe is None:raise ValueError('full mode requires recipe')
+    if recipe:d,c=recipe_plan(recipe)
+    with jr.lane(no_symlinks(STUDIO/'jobs')) as marker:
+        if args.command=='recover':
+            if not ID.fullmatch(args.job):raise ValueError('invalid job id')
+            job=no_symlinks(STUDIO/'jobs'/args.job)
+            receipt=load_json(safe_existing(job/'receipt.json',job))
+            if receipt.get('schema')!=jr.SCHEMA:raise ValueError('LEGACY_OR_PARTIAL_RECEIPT_HOLD')
+            fp=fingerprint(args,r,d,recipe,full)
+            result=jr.recover(job,receipt,fp,jr.tree_identity(no_symlinks(job/'render-input')))
+            emit(result);return 0
+        fp=fingerprint(args,r,d,recipe,full)
+        job=claim_job(args.job)
+        jr.start_marker(marker,args.job)
+        witness=jr.ProcessWitness()
+        try:
+            stage=stage_demo(job) if d is None else stage_recipe(job,d,c)
+            stage_id=jr.tree_identity(stage)
+            atomic(job/'input-receipt.json',{'schema':jr.SCHEMA,'status':'IN_PROGRESS','fingerprint':fp,'fingerprint_sha256':jr.hash_object(fp),'render_input':stage_id,'publish':False})
+            expected=round(d['duration']*30) if full else 60
+            result=run_visual(args,job,stage,witness,full,expected)
+            if fingerprint(args,r,d,recipe,full)!=fp or jr.tree_identity(stage)!=stage_id:raise ValueError('inputs changed during render')
+            result=jr.seal(job,result,fp,stage_id)
+            atomic(job/'receipt.json',result)
+            jr.complete_marker(marker,args.job)
+        except (ValueError,OSError,TypeError,KeyError,subprocess.SubprocessError) as e:
+            if not (job/'receipt.json').exists():atomic(job/'receipt.json',{'status':'HOLD','reason':str(e),'lane_idle_proven':witness.safe_to_release,'publish':False})
+            if witness.safe_to_release:jr.complete_marker(marker,args.job)
+            raise
+        emit(result);return 0 if result['raw_verified'] and (not full or result['qa'].get('pass') is True) else 2
 if __name__=='__main__':
     try:raise SystemExit(main())
     except (ValueError,OSError,TypeError,KeyError,subprocess.SubprocessError) as e:print('HOLD:',str(e),file=sys.stderr);raise SystemExit(2)

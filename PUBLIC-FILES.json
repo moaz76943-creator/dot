@@ -39,8 +39,8 @@
     },
     {
       "path": "CLAUDE.md",
-      "bytes": 2549,
-      "sha256": "3a4fae07c0545f7d05a3685a08b2f6c60c404e202351f577fbd6ed2374d3befd"
+      "bytes": 2776,
+      "sha256": "64648cf08945362d240e70d6403c850ec5b0a18e9e2fb152db72d24ee5a469f7"
     },
     {
       "path": "NOTICE.md",
@@ -49,8 +49,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3013,
-      "sha256": "a68b0feb1a9129acefcc94226155c6105769ff006c0ee4bc99a066816e0bfd9c"
+      "bytes": 3406,
+      "sha256": "0e9befac139eebcec9d02dcd6981a3b478869999b36cbd8ad8e4a0c8720daf1b"
     },
     {
       "path": "SOURCE-LOCK.json",
@@ -59,8 +59,8 @@
     },
     {
       "path": "docs/RESUME.md",
-      "bytes": 842,
-      "sha256": "278921a79f7f805d0522952ca239683358faf0cea750c09ba4215c7f7a98e569"
+      "bytes": 3766,
+      "sha256": "70f47698df5d73b1c6be2fa0a283b350cd44a3a861bf122584be825974e322f6"
     },
     {
       "path": "docs/RUNTIME.md",
@@ -1013,9 +1013,19 @@
       "sha256": "4d9d35d0f41a01d4799ce7a8f9d0614827bb1c806c395d5cd1f4124a7ba196ea"
     },
     {
+      "path": "evidence/LANE-ISOLATION-PROOF.json",
+      "bytes": 1244,
+      "sha256": "a0d058b50b2f904f7bcf9e79e0d4566b281d0e0081cf267a3d7ef7888012db25"
+    },
+    {
       "path": "evidence/NATIVE-DEMO-PROOF.json",
       "bytes": 2444,
       "sha256": "d20d4b5c8bc56b9c148527fc7bf625c3057cfae5acec7f8738b1c0c1508c39c6"
+    },
+    {
+      "path": "evidence/RECOVERY-PROOF.json",
+      "bytes": 1243,
+      "sha256": "2dbba4497121bcb7b3d814edebdd85c0b97bc6fe0ac5afc534d5ca349a16903f"
     },
     {
       "path": "fixtures/demo-plan.json",
@@ -1058,9 +1068,14 @@
       "sha256": "61134198639a10885daf893fb29669ca26386e2a4cde76e8399f51e329f741f2"
     },
     {
+      "path": "job_receipts.py",
+      "bytes": 10953,
+      "sha256": "acf3b1b3ca631c14f864ec938182dc6e8bbc2a2cbe16b1b17178e8e5dec62693"
+    },
+    {
       "path": "studio.py",
-      "bytes": 11859,
-      "sha256": "aabeaa9ae718a985c4ea3c3058bd26f5c0cb4258d5442494940175a02ca3d245"
+      "bytes": 16016,
+      "sha256": "5e99a7a88267473e39fdfda0129eac50afe27ed5558fa0c8aadc363d30dfee90"
     },
     {
       "path": "studio/assets/.gitkeep",
@@ -1098,6 +1113,11 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "tests/test_job_receipts.py",
+      "bytes": 11470,
+      "sha256": "0739e1f1b5a1593efa729e54c7ec025dccd75d1e05e9cf8e165ad9be9ac47467"
+    },
+    {
       "path": "tests/test_studio.py",
       "bytes": 2781,
       "sha256": "648e18934a0bd719444b64a7c8920cb5e5d2dfee7b9abc9b6cab26652926fc1f"
@@ -1108,6 +1128,6 @@
       "sha256": "52d10a97430da1e23924988515bbfaeab9f034c6155d4794c0bfab8af6ce1b5b"
     }
   ],
-  "total_bytes": 5135231,
+  "total_bytes": 5167842,
   "scope": "All staged public-safe source files except this self-index. No generated media, model binaries, credentials or local project inputs."
 }

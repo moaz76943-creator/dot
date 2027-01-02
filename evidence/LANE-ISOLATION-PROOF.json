@@ -1,0 +1,11 @@
+{
+  "status": "PASS_SYNTHETIC_KNOWN_FAILURE_ISOLATION",
+  "tests_passed": 26,
+  "scope": "No renderer run. Actual dedicated local synthetic subprocess tests: nonzero normal exit with no child, detached bounded child remains uncertain, timeout retains uncertainty. Full CLI synthetic prelaunch and completed failure preserve HOLD receipts and release lane; uncertain failure retains marker. Separate-process active lock test rejects.",
+  "actual_status_command": "python studio.py status --job native-demo-proof",
+  "actual_status_result": "IDLE_SNAPSHOT; legacy prior job remains REVIEW_ONLY_HOLD, no launch or runtime required",
+  "legacy_native_receipt_sha256": "de8757dc2760e1c09956f3b28b60a30f08836e1eae02be7c23fae54177bcdd21",
+  "limitations": ["Linux dedicated cooperating wrapper process child subreaper only; not an OS sandbox, not a system-wide process monitor, no automatic termination of detached children.", "Unknown interruption, timeout, living adopted child or failure to establish child ownership remains HOLD. No automatic marker clearing.", "Actual renderer uses detached Chromium child; current isolation change tested with bounded synthetic subprocesses, not yet a native run."],
+  "no_render": true,
+  "no_publish": true
+}

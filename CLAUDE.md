@@ -14,3 +14,7 @@ English useful cultural facts, Arabic translation with every delivered review; n
 
 ## Stop/resume
 One active renderer on ordinary laptop; one named active job, immutable receipt. Different roles may review distinct inputs, no concurrent writer or chat loop. Reviewer read-only; operator runs local commands only when authorized. Record source/inputs, job ID, last verified artifact SHA, blocker and next exact action. Failed commands retain evidence; no relabel, bypass, automatic retry or remote writes.
+
+Recover existing job explicitly using docs/RESUME.md and same trusted runtime
+and QA dependency directory. Never rerender merely to resume; missing or changed
+identity and stale lane marker HOLD, no automatic clearing/bypass.
