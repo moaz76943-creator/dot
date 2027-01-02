@@ -1,0 +1,69 @@
+{
+  "schema": "http-contract-fixture-v1",
+  "contract": {
+    "method": "GET",
+    "statuses": {
+      "200": {
+        "media_type": "application/json",
+        "body_schema": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "integer",
+              "min": 1,
+              "max": 100
+            },
+            "labels": {
+              "type": "array",
+              "max_items": 3,
+              "items": {
+                "type": "string",
+                "max_length": 12
+              }
+            }
+          },
+          "required": [
+            "id",
+            "labels"
+          ]
+        }
+      },
+      "404": {
+        "media_type": "application/problem+json",
+        "body_schema": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "enum",
+              "values": [
+                "NOT_FOUND"
+              ]
+            },
+            "message": {
+              "type": "enum",
+              "values": [
+                "Item not found."
+              ]
+            },
+            "retryable": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "code"
+          ]
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": [
+      [
+        "content-type",
+        "application/problem+json"
+      ]
+    ],
+    "body_utf8": "{\"code\":\"NOT_FOUND\",\"message\":\"synthetic internal detail\"}"
+  }
+}

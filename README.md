@@ -22,3 +22,5 @@ Start from the existing project's stack, choose a candidate by function, test a 
 ## Optional toolkit-only GitHub CPU checks
 
 Use `python3 -I -B ci/check.py` locally for the fixed standard-library suites and manifest integrity check. See [CI scope and branch restriction](ci/README.md). No application build, secrets or release authority; GitHub execution remains unverified.
+
+- [Offline synthetic HTTP response contract](http_contract/README.md) ([Arabic guide](http_contract/README_AR.md)): declared status/content type/body schema and redacted error fixture, no network or real API verification.

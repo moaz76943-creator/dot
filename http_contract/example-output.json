@@ -1,0 +1,12 @@
+{
+  "schema": "http-contract-result-v1",
+  "status": "HOLD",
+  "issues": [
+    "ENUM_MISMATCH"
+  ],
+  "response_contents_logged": false,
+  "credentials_used": false,
+  "network_called": false,
+  "real_endpoint_verified": false,
+  "production_ready": false
+}
