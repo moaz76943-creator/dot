@@ -1,0 +1,32 @@
+{
+  "schema": "dot-edit-plan-v1",
+  "fps": 30,
+  "total_frames": 40,
+  "origin_clock_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "shots": [
+    {
+      "id": "S1",
+      "timeline_start": 0,
+      "timeline_end_exclusive": 20,
+      "engine_hint": "three",
+      "source": {
+        "id": "A",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "in_frame": 5,
+        "out_frame_exclusive": 25
+      }
+    },
+    {
+      "id": "S2",
+      "timeline_start": 20,
+      "timeline_end_exclusive": 40,
+      "engine_hint": "editor-b",
+      "source": {
+        "id": "A",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "in_frame": 50,
+        "out_frame_exclusive": 70
+      }
+    }
+  ]
+}

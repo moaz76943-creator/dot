@@ -1,0 +1,45 @@
+{
+  "checks": {
+    "synthetic_csv_exact_replay": true,
+    "synthetic_json_exact_replay": true,
+    "unit_tests_pass": 11,
+    "unit_tests_total": 11
+  },
+  "paths": [
+    {
+      "path": "LICENSE",
+      "sha256": "fa298986f87510a8a16a545c0374b6cb077ad77df5b53a58ab421c944971710e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e313ddfc8e422b954afe9c1c074fad382f81e2870ed711b73ac60fe53820989c"
+    },
+    {
+      "path": "edit_interchange.py",
+      "sha256": "c8d7c8c042a79c1d75f35adf065ff3bdf6c94ebaf138e4d63497a11f14c7d0b6"
+    },
+    {
+      "path": "test_edit_interchange.py",
+      "sha256": "44273e4b4e0158d56ae6ee7bc2ed048ee6201b62cba06ed1e7fcc0a42cc41ce5"
+    },
+    {
+      "path": "sample/synthetic-edit.csv",
+      "sha256": "daf16c32a73c2898cbee2862950c938234528ad474566902eabec122e9660d1b"
+    },
+    {
+      "path": "sample/synthetic-edit.json",
+      "sha256": "baa26d5da72cf05c0f79588e5e08ba84d708f1ee818bfbdba12cb48dedd03dc8"
+    },
+    {
+      "path": "sample/synthetic-plan.json",
+      "sha256": "f241567292d4af977bab26104515bdf1dd227d1cd275b6d4134c4b2a711c77a1"
+    },
+    {
+      "path": "sample/synthetic-registry.json",
+      "sha256": "2bbd93fd8136f5aa0b063487fc58a50a22912c102c9d9c67f17e6c203f64e97f"
+    }
+  ],
+  "production_ready": false,
+  "schema": "dot-public-source-allowlist-v1",
+  "scope": "Original source and wholly synthetic metadata only; no private/production-derived evidence or media"
+}

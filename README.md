@@ -1,2 +1,12 @@
-# DOT — Cultural reels studio
-A standalone, review-only, CPU-oriented reproducible visual and audio pipeline. Start with [studio/dot-reproduction/START-HERE-AR.md](studio/dot-reproduction/START-HERE-AR.md). The 100 culturally focused scripts are drafts requiring individual source and visual review; no language lessons. See approved-reels/2026-12-31 for the owner-reviewed archive when populated. Owner approval is not platform release approval. No music; no direct publishing or scheduling. Independent release gates remain mandatory.
+# Dot Studio Open Tools
+
+Optional original source modules for flexible reel editing and studio work. Choose a module only when it improves the intended scene or workflow. This independent source tree contains generic implementations, documentation and synthetic tests, not production footage, internal audit reports, private measurements, credentials, or publishing machinery. It does not replace any existing production branch.
+
+| Module | Function | Local check |
+|---|---|---|
+| `integration/editor-interchange-lab` | Exact source trims, handles and frame clock as engine-neutral JSON/CSV | `python -B -m unittest -v test_edit_interchange` |
+| `integration/repo-nav-lab` | Compact, bounded source-file symbol navigation, for a trusted explicitly selected Git commit | `python -B -m unittest -v test_repo_nav` |
+| `integration/feature-visibility-lab` | Optional director-specified local phone-size detail evidence; not creative approval | `python -B -m unittest -v test_feature_visibility` |
+| `core/macro-stage-lab` | Parameterized continuous backdrop geometry for a Three.js scene | `node --test cyclorama.test.mjs` |
+
+Run tests in each module's directory. Python modules are local-only; feature visibility requires a separately trusted NumPy installation. Other Python modules use the standard library. The studio geometry helper is dependency-free JavaScript and is intended for a separately verified renderer. No model API, publishing or package installation is performed by these tools. Read each module's limitations; synthetic tests are not proof of production quality or compatibility with an external editor. Retain original source and data, review real output independently, and keep credentials outside the repository.
