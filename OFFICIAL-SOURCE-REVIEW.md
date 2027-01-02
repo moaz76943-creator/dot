@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 23 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 25 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -256,4 +256,28 @@
 - اختبار مقترح غير منفذ: عند تصريح صريح مستقبلاً ومع عزل قابل للإثبات فقط: مجلدان fixture فيهما 6 ملفات مولدة + manifest SHA، لا ملفات مستخدم ولا خارجية، نقل مرجعي ثم نسخة معدلة متعارضة دون override/revert. تحقق hashes وملفات conflict، no egress/auto-update، عدم تغيير المصدر؛ إذا لم يمكن العزل HOLD مطلقاً.
 - القرار: P3/HOLD، لا حاجة ما دام Library/النقل الموجود يعمل. لا يضاف لعمليات الإنتاج أو مزامنة مستمرة بلا طلب.
 - المصادر الرسمية: [official source 1](https://github.com/syncthing/syncthing/releases/tag/v2.2.0) · [official source 2](https://github.com/syncthing/syncthing/blob/v2.2.0/LICENSE) · [official source 3](https://github.com/syncthing/syncthing/blob/v2.2.0/README.md) · [official source 4](https://docs.syncthing.net/users/foldertypes.html) · [official source 5](https://docs.syncthing.net/users/security.html)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — إمكانات مراجعة الفيديو الطويل مستقبلاً فقط
+
+هذه مراجعة الوثائق فقط؛ جميع الأدوات الجديدة HOLD حتى اختبار معزول مستقل، بلا تثبيت أو تشغيل أو درجة رقمية.
+
+<a id="obsproject-obs-studio"></a>
+### obsproject/obs-studio — #240 (82,188 stars)
+- المصدر والإصدار: 33.1.0؛ GPL-2.0-or-later source per exact tagged README/COPYING; third-party plugins/backend codecs separate.
+- الوظيفة: تسجيل نافذة/مادة تعليمية مصرح بها محلياً وإدارة مصادر التسجيل وtracks مستقلة؛ لاحقاً مناسب لفيديو شرح طويل من شاشة فعلية دون رسم واجهة مزيفة. ليس renderer حتمي ولا مونتاج نهائي.
+- الحدود: مجاني كبرنامج desktop منفصل؛ الوثائق تتطلب GPU compatible (OpenGL3.3 على Mac/Linux، DirectX10.1 على Windows)، ولو خوارزمية الترميز CPU. لا ادعاء أنه يعمل في headless/cloud CPU-only. لا بثّ ولا كاميرا/ميكروفون ولا تسجيل سطح مكتب أو حساب المستخدم، لا web source/plug-ins. MKV توصية رسمية لمقاومة الانقطاع، remux ليس render. GPL الخارجي لا نسخ/ربط بالمحرك.
+- اختبار مقترح غير منفذ: على لابتوب المستخدم فقط بعد تصريح وقدرة جهاز: نافذة sandbox اصطناعية بحركة مربعات لا بيانات شخصية 30 ثانية 720p30، تسجيل MKV بلا صوت أو مسار صوت مملوك فقط ثم remux. FFprobe يقيس frame count/فقد الإطار ودقة اللون/طول الصوت، مقارنة screenshot المرجعي؛ تحقق file playback عند انقطاع التسجيل المنظم في fixture. لا استخدام direct live stream.
+- القرار: P2 future capture فقط، لا بديل للأداة المثبتة أو تشغيل أثناء recovery. HOLD hardware/disk, لا claim CPU-only.
+- المصادر الرسمية: [official source 1](https://github.com/obsproject/obs-studio/releases/tag/33.1.0) · [official source 2](https://github.com/obsproject/obs-studio/blob/33.1.0/COPYING) · [official source 3](https://github.com/obsproject/obs-studio/blob/33.1.0/README.rst) · [official source 4](https://obsproject.com/kb/system-requirements) · [official source 5](https://obsproject.com/kb/standard-recording-output-guide)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="videojs-video-js"></a>
+### videojs/video.js — #815 (40,367 stars)
+- المصدر والإصدار: video.js@10.10.0؛ Apache-2.0 exact tagged root LICENSE; optional extensions/dependencies separate.
+- الوظيفة: الأقوى لهذه الجولة: واجهة مراجعة فيديو طويل في متصفح الهاتف/اللابتوب تدعم فصول، قفز بالزمن، نص captions قابل للتبديل، وmetadata cues؛ هذا لا يرندر الفيديو، ولا يعد مشغل مبنيّاً أو خدمة جديدة. مناسبة لتبادل ملاحظات عند timestamp محدد بدلاً من إرسال كل الفيديو لمراجع.
+- الحدود: المكتبة محلية مفتوحة، decoding يعتمد على المتصفح/الجهاز والcodec؛ لا خدمة Mux أو analytics أو CDN خارجي أو بثّ أو أي plugin لازم، لا نفعّلها. v10 مختلف عن v8، استخدم الوثيقة الحديثة وليس legacy text tracks؛ لم نثبت مطابقة API الحية بالtag عبر runtime. لا صلاحية لرفع ملفات أو إنشاء site.
+- اختبار مقترح غير منفذ: لاحقاً فقط: ملف MP4 اصطناعي 45 ثانية منخفض الدقة، 3 chapters + transcript VTT (أحدها decimal)، جرّب local browser ملف مرجعي وشاشة 360px. التنقل 5 أوقات محددة يجب أن يعود للفصل الصحيح ±0.15s هدف مقترح؛ تبديل captions والتفاعل بالكيبورد دون ازدواجية النص، لا شبكة، source hash لا يتغير. قارن native HTML video ووقت الوصول للنقطة؛ إن لم يعط فائدة، ابق native.
+- القرار: P1 future-only لا عمل في مصنع طويل الآن. استخدام مشغل واحد للمراجعة لا بديل FFmpeg/libass ولا ثقة جودة نهائية.
+- المصادر الرسمية: [official source 1](https://github.com/videojs/video.js/releases/tag/video.js@10.10.0) · [official source 2](https://github.com/videojs/video.js/blob/video.js@10.10.0/LICENSE) · [official source 3](https://github.com/videojs/video.js/blob/video.js@10.10.0/README.md) · [official source 4](https://videojs.org/docs/framework/html/reference/api/feature-text-tracks)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
