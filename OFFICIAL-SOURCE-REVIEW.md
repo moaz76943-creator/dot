@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 21 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 28 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -213,3 +213,56 @@
 - ملاءمة CPU: Offline/no-exec options documented.
 - المصادر: [وثيقة عامة 1](https://github.com/orhun/git-cliff), [وثيقة عامة 2](https://git-cliff.org/docs/usage/args/)
 - حالة العمل: HOLD؛ التشغيل والكلفة الفعلية غير متحققين.
+
+## مراجعة وثائق إضافية — وظائف وسائط محددة
+
+الإصدارات أدناه وسوم موثقة أو نسخة معلنة، وليست بصمات مصدر ثابتة. لا تشغيل أو تأهيل أو درجة جودة؛ الاختبارات المقترحة ليست نتائج.
+
+<a id="taichi-dev-taichi"></a>
+### taichi-dev/taichi — #1481 (28,531 stars)
+- الوظيفة والمقارنة: Numerical kernels and physics/geometry precompute, particularly dense deformation or fluid-like numerical fields. [Official docs](https://docs.taichi-lang.org/docs/hello_world) expose explicit CPU backend; avoid implicit GPU fallback. Not an instant photoreal renderer; JIT startup, LLVM/Python dependency and float/parallel reduction behavior require proof. Existing NumPy and original fluid surface already efficient for simple cases.
+- الإصدار والترخيص والمصادر: [v1.7.4](https://github.com/taichi-dev/taichi/releases/tag/v1.7.4); [official repository/license](https://github.com/taichi-dev/taichi) Apache-2.0. Local code no license fee implied, dependencies/build/examples separate; no deployment or model/asset rights claim.
+- اختبار مقترح: Identical bounded 2D ripple/deformation grid with original NumPy baseline, fixed inputs/time steps/output schema; compare finite values and numerical tolerances, confirm deterministic order/absolute seek, cold JIT+warm wall time/RSS and emitted positions. No visual claim until same actual renderer; defer if cold cost outweighs.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="dkaraush-tinyasr"></a>
+### dkaraush/tinyasr — #3219 (16,351 stars)
+- الوظيفة والمقارنة: Quantized small multilingual ASR library with documented word timestamps, offline desktop/mobile/browser capability; potential independent caption alignment diagnostic, not new voice synthesis. Existing Whisper and Vosk candidate cover ASR; quality and clock must be compared (especially decimal words).
+- الإصدار والترخيص والمصادر: Repository [README](https://github.com/dkaraush/tinyasr), [Cargo manifest](https://github.com/dkaraush/tinyasr/blob/main/Cargo.toml) declares 0.1.0; official latest release path returns releases list without identified tagged release (exact release/source SHA UNKNOWN). README claims Apache-2.0 for code/models; training corpus stated CC BY 3.0 YODAS and separate Silero VAD MIT; model/training attribution/weights/runtime rights must be independently verified and no dataset/audio acquired.
+- اختبار مقترح: Existing rights-cleared synthetic spoken English transcript with observed reference times, compare tinyASR vs actual current ASR: WER, each word start/end error, decimal atom boundaries, silence and end trim, latency/RSS. Admit only if honest timestamps, exact model rights and benefit; no voice change or external audio fetch.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="benfred-py-spy"></a>
+### benfred/py-spy — #3365 (15,720 stars)
+- الوظيفة والمقارنة: Sampling Python profiler; identify real slow interpreter/QA portion rather than guessing renderer bottleneck. Existing timers and Hyperfine candidate cover elapsed time; not a profiler of JS/Chromium GPU/native codec time. Reads process memory, privileged attach prohibited.
+- الإصدار والترخيص والمصادر: [v0.4.4](https://github.com/benfred/py-spy/releases/tag/v0.4.4), [official MIT repo/docs](https://github.com/benfred/py-spy), [README](https://github.com/benfred/py-spy/blob/master/README.md). Linux supported; child process access subject to normal sandbox permissions, no sudo/ptrace relaxations.
+- اختبار مقترح: One explicitly authorized owned synthetic child with known Python hot functions plus sleep, no sensitive data; verify sampling locates intended hotspots and errors gracefully if permissions deny. Compare wall/RSS and overhead to existing app timers. Never inspect arbitrary process or alter security configuration. If Python isn't bottleneck, defer.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="subtitleedit-subtitleedit"></a>
+### SubtitleEdit/subtitleedit — #3411 (15,551 stars)
+- الوظيفة والمقارنة: Standalone subtitle editor for explicit laptop review/timing repair and format interchange; docs cover Linux, Windows and macOS. Existing ASS generator and deterministic caption gating stay authoritative. Conversion may lose ASS inline styling, karaoke, positioning; any cloud/transcription/OCR feature has separate costs/rights.
+- الإصدار والترخيص والمصادر: [v5.5.0](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0), [FAQ](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/faq.md) and [MIT source license](https://github.com/SubtitleEdit/subtitleedit/blob/main/src/libse/LICENSE.txt). GUI/native player dependencies require review; no paid/cloud feature.
+- اختبار مقترح: Synthetic 12-event ASS with decimal, transparent outline, word highlighting, two-line safe captions and known timings, compare round-trip against existing renderer: exact milliseconds and preserved style/position/word spans. If lossy, use as review-only viewer, not production conversion.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="jrouwe-joltphysics"></a>
+### jrouwe/JoltPhysics — #3908 (14,070 stars)
+- الوظيفة والمقارنة: CPU rigid-body contacts, multi-body collision and constraints; possible precomputed trajectory layer for challenging product interactions. Jolt documents deterministic behavior under specific compiler, configuration and ordered API conditions; do not equate fixed timestep alone with deterministic output. Existing analytic fixed-step physics and previously evaluated Rapier cover simple scenes; do not introduce both engines automatically.
+- الإصدار والترخيص والمصادر: [v5.7.0](https://github.com/jrouwe/JoltPhysics/releases/tag/v5.7.0), [MIT](https://github.com/jrouwe/JoltPhysics/blob/master/LICENSE), [architecture/determinism](https://github.com/jrouwe/JoltPhysics/blob/master/Docs/Architecture.md). Linux CPU supported; exact build/flags and dependencies, sample assets, runtime eligibility not verified. Standalone local precomputation could avoid live rendering work.
+- اختبار مقترح: Same original two-body collision fixture plus 3-body stack and rotating contact, 120Hz fixed schedule; compare analytic conservation/penetration limits, exact repeated pose hashes and arbitrary frame seek via cached states; same native visual renderer, separately measure build/init/solve elapsed and RSS. If simple solver sufficient, defer.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="jwagner-smartcrop-js"></a>
+### jwagner/smartcrop.js — #4353 (12,961 stars)
+- الوظيفة والمقارنة: Content-aware crop selector for portrait still/photo framing; possible low-cost subject placement first proposal. Existing bounded composition/camera/safe-zone logic remains authority. Saliency is not object identity or caption collision detection; crop choices can remove important device controls. Optional face-detection example integrations not needed; do not add facial processing.
+- الإصدار والترخيص والمصادر: [v2.0.5](https://github.com/jwagner/smartcrop.js/releases/tag/v2.0.5), [MIT](https://github.com/jwagner/smartcrop.js/blob/main/LICENSE), [readme/API](https://github.com/jwagner/smartcrop.js/blob/main/README.md). Browser/Node route documented; Node image adapter separate; no live processing measured.
+- اختبار مقترح: 12 original authorized product plates with declared subject/essential feature boxes, same 9:16 crop and output size. Compare center crop, existing bounded composition, and candidate suggestions; reject any clipped essential feature, unsafe bottom caption or displaced subject. Record actual phone-size review, crop coordinates, latency; output proposal only, no auto crop.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="libvips-libvips"></a>
+### libvips/libvips — #4829 (11,934 stars)
+- الوظيفة والمقارنة: CPU-oriented demand-driven image processing, practical for preparing large textures and transparent still layers with low memory. Not a texture generator. Already related to Sharp-backed route; standalone CLI only if actual resize/composite/RSS gap exists. Broad format loader attack surface; never enable arbitrary loader or external-command operation from inputs.
+- الإصدار والترخيص والمصادر: [v8.19.0](https://github.com/libvips/libvips/releases/tag/v8.19.0), [LGPL-2.1-or-later](https://github.com/libvips/libvips/blob/master/LICENSE), [official repository](https://github.com/libvips/libvips), [security policy](https://github.com/libvips/libvips/security). Review component dependencies/standalone obligations and color profiles before any integration; licensed image inputs only.
+- اختبار مقترح: 10 original RGBA textures and stills with exact alpha, color-space and output dimensions, current transform vs standalone bounded vips on same data, compare alpha errors, edge halos, ICC/color conversion, output bytes, wall/RSS. No drawing or synthetic detail substitution; use whichever wins materially.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
