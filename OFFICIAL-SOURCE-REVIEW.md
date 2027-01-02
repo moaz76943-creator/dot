@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 30 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 32 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -348,3 +348,20 @@
 - القرار: HOLD_KNOWN_COMPARATOR
 - المصادر الرسمية: [official source 1](https://github.com/pixijs/pixijs/blob/dev/LICENSE) · [official source 2](https://github.com/pixijs/pixijs/blob/dev/package.json) · [official source 3](https://pixijs.com/8.x/guides/components/scene-objects/mesh) · [official source 4](https://pixijs.download/v8.21.0/docs/scene.MeshSimple.html)
 - الحالة: HOLD؛ صفر اختبار تشغيل جديد، لا درجة رقمية أو إثبات حق أو تكلفة استخدام كاملة.
+
+## مراجعة وثائق إضافية — محركات مشاهد CPU
+
+مراجعة الوثائق الرسمية فقط؛ لا اعتماد أو اختبار فعلي.
+
+<a id="godotengine-godot"></a>
+### godotengine/godot — #111 · 123,431 stars
+Official version 4.8-stable MIT code: https://github.com/godotengine/godot/blob/4.8-stable/LICENSE.txt ; https://github.com/godotengine/godot/releases/tag/4.8-stable
+Official functionality: https://docs.godotengine.org/en/4.8/tutorials/animation/creating_movies.html ; https://docs.godotengine.org/en/4.8/tutorials/rendering/renderers.html ; https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html
+Role: alternate scene authoring/rigging and fixed-frame offline capture for a genuinely articulated product shot, rather than default renderer replacement. Movie Maker fixed-time capture avoids real-time frame-drop pacing, which is not proof of determinism or of CPU throughput. Compatibility supports basic 3D shading, not all higher-end reflection/material effects; does not itself prove GPU-independent software output (headless dummy render is not evidence of pixels). Actual Linux software graphics driver/render output, headless display support, release binary, third-party license notices and asset rights are still unqualified. Existing library comparator; no new tool count. Proposed benchmark: 60 fixed frames at 540x960 of one benign ceramic hinge and actual contact shadow with original geometry; fixed camera, materials and deterministic transform track. Require real pixels, all frame IDs and timestamps, replay/reordered transform agreement, no clipped part, exact static-background controls and wall/RSS versus current Three; then no replacement if quality/cost not better. HOLD_CPU_BACKEND_UNPROVEN.
+
+<a id="raysan5-raylib"></a>
+### raysan5/raylib — #982 · 36,231 stars
+Exact version 6.0 source license Zlib/libpng-style: https://github.com/raysan5/raylib/blob/6.0/LICENSE
+Official 6.0 release design: https://github.com/raysan5/raylib/discussions/5783 ; https://github.com/raysan5/raylib/releases/tag/6.0 ; https://github.com/raysan5/raylib/blob/6.0/src/external/rlsw.h
+Role: narrow alternative for geometry/ID matte and contact visualization on CPU without a browser. Maintainer describes new rlsw software backend emulating OpenGL 1.1+ and PLATFORM_MEMORY direct framebuffer output. Do not transfer upstream basic application frame-rate claims to 1080x1920, and do not assume all programmable PBR shaders or modern post-processing supported by software backend. Exact external header notices, C build configuration/platform dependencies, texture assets and safe runtime still require admission. Test only after approval: same original solid color-ID rounded rail slider at 540x960 60 frames, predeclared absolute poses, explicit depth order and opaque masks, read framebuffer alignment/orientation and exact duplicate/reorder hashes; compare edge/color pixels, frame time and memory versus currently used native scene path. Then optional second fixture with simple textured sphere/lighting only if supported; no claim photoreal, no need to replace renderer for full reels. Strongest first narrow candidate because true CPU API is documented, not yet measured. HOLD_RLSW_NATIVE_UNTESTED.
+
