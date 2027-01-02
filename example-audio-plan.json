@@ -1,0 +1,87 @@
+{
+  "schema": "audio-clock-plan-v1",
+  "episode_id": "synthetic-episode",
+  "sample_rate": 48000,
+  "channels": 1,
+  "sample_format": "s16le",
+  "bytes_per_sample_frame": 2,
+  "frames": 1350,
+  "fps": {
+    "num": 15,
+    "den": 1
+  },
+  "total_samples": 4320000,
+  "terminal_boundary": {
+    "frame": 1350,
+    "sample": 4320000,
+    "exact_sample": {
+      "num": 4320000,
+      "den": 1
+    },
+    "fractional_residual": {
+      "num": 0,
+      "den": 1
+    }
+  },
+  "rounding": "absolute rational floor at each boundary; residual <1 sample, no accumulated rounding",
+  "chapters": [
+    {
+      "id": "chapter-one",
+      "start": {
+        "frame": 0,
+        "sample": 0,
+        "exact_sample": {
+          "num": 0,
+          "den": 1
+        },
+        "fractional_residual": {
+          "num": 0,
+          "den": 1
+        }
+      },
+      "end": {
+        "frame": 900,
+        "sample": 2880000,
+        "exact_sample": {
+          "num": 2880000,
+          "den": 1
+        },
+        "fractional_residual": {
+          "num": 0,
+          "den": 1
+        }
+      },
+      "sample_count": 2880000
+    },
+    {
+      "id": "chapter-two",
+      "start": {
+        "frame": 900,
+        "sample": 2880000,
+        "exact_sample": {
+          "num": 2880000,
+          "den": 1
+        },
+        "fractional_residual": {
+          "num": 0,
+          "den": 1
+        }
+      },
+      "end": {
+        "frame": 1350,
+        "sample": 4320000,
+        "exact_sample": {
+          "num": 4320000,
+          "den": 1
+        },
+        "fractional_residual": {
+          "num": 0,
+          "den": 1
+        }
+      },
+      "sample_count": 1440000
+    }
+  ],
+  "actual_pcm_verified": false,
+  "production_ready": false
+}

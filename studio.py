@@ -3,6 +3,8 @@ import hashlib,json,sys,shutil,time
 from pathlib import Path
 from clock import validate
 from checkpoint import checkpoint_plan
+from audio_clock import clock_plan
+from audio_fixture import run_audio_fixture
 import media
 
 ROOT=Path(__file__).resolve().parent
@@ -94,9 +96,11 @@ def main():
     try:
         if sys.argv[1:]==['plan']:result=validate(_load(sys.stdin.buffer.read(MAX_JSON+1)))
         elif sys.argv[1:]==['checkpoint-plan']:result=checkpoint_plan(_load(sys.stdin.buffer.read(MAX_JSON+1)))
+        elif sys.argv[1:]==['audio-plan']:result=clock_plan(_load(sys.stdin.buffer.read(MAX_JSON+1)))
+        elif sys.argv[1:]==['audio-fixture']:result=run_audio_fixture(ROOT,fixture_plan('de27cf415e5b531be048db87954d9af4a5d65ff9c6e11b777c6d408ee2a48a31','4c1b6474871cc8e7db2175172aaae2ab1a33ec52f3ba50edb0b0247901fafcb1'))
         elif sys.argv[1:]==['fixture']:result=run_fixture()
         elif sys.argv[1:]==['repair-fixture']:result=repair_fixture()
-        else:raise ValueError('usage: studio.py plan | checkpoint-plan | fixture | repair-fixture')
+        else:raise ValueError('usage: studio.py plan | checkpoint-plan | audio-plan | fixture | repair-fixture | audio-fixture')
         print(json.dumps(result,indent=2));return 0
     except (ValueError,TypeError,UnicodeError,RecursionError,OSError,RuntimeError) as e:
         # No source payload or local input paths echoed; preserve existing fixture.

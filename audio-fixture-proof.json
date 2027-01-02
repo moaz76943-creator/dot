@@ -1,0 +1,68 @@
+{
+  "status": "SYNTHETIC_90S_PCM_CHAPTER_AAC_MUX_VERIFIED",
+  "admitted_restored_video_sha256": "29ed0846ed5223baf19a8d9ae1ed34666ef39bac9f2fdac602ad4aa7abfed5ff",
+  "output_sha256": "b12e162637331376f373c774bcc16f742a63f1c0e1bc15b929f77ff0b9c9c726",
+  "output_bytes": 203651,
+  "external_mux_seconds": 0.4101,
+  "pcm_original_assembled_sha256": "cdcda1f0d72a0796807e56fd83cb9ac7ad9404b93654fcc152972bc834ef87ec",
+  "pcm_samples": 4320000,
+  "single_aac_encode": true,
+  "video_decoded_equal_frames": 1350,
+  "video_pts_sha256": "bd2d731e88271567da79d0c2891aa204703afa0f55608570d6bce0cac948571b",
+  "video_exact_duration_seconds": 90,
+  "audio_track_samples": 4320000,
+  "audio_time_base": "1/48000",
+  "audio_packets": 4220,
+  "packet_first_pts_samples": -1024,
+  "packet_end_samples": 4320000,
+  "first_packet_side_data": [
+    {
+      "side_data_type": "Skip Samples",
+      "skip_samples": 1024,
+      "discard_padding": 0,
+      "skip_reason": 0,
+      "discard_reason": 0
+    }
+  ],
+  "last_packet_duration": 768,
+  "decoded_pcm_samples": 4320256,
+  "aac_padding_difference_samples": 256,
+  "impulse_neighborhood_peaks": [
+    {
+      "source_sample": 0,
+      "decoded_peak_sample": 0,
+      "offset_samples": 0,
+      "peak_abs": 6711
+    },
+    {
+      "source_sample": 2880000,
+      "decoded_peak_sample": 2880000,
+      "offset_samples": 0,
+      "peak_abs": 10442
+    },
+    {
+      "source_sample": 4319999,
+      "decoded_peak_sample": 4319999,
+      "offset_samples": 0,
+      "peak_abs": 9595
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chapter-one",
+      "start_sample": 0,
+      "end_sample": 2880000,
+      "track_time_base": "1/1000"
+    },
+    {
+      "id": "chapter-two",
+      "start_sample": 2880000,
+      "end_sample": 4320000,
+      "track_time_base": "1/1000"
+    }
+  ],
+  "audio_codec_lossy_not_pcm_identical": true,
+  "production_ready": false,
+  "real_narration_qualified": false,
+  "published": false
+}
