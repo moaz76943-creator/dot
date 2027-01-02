@@ -1,0 +1,14 @@
+[
+  {
+    "path": "guide.txt",
+    "bytes": 19,
+    "sha256": "0ea51da30bcc9daee24759289778e7edcd9dee963cefd2bf57ab9b597f442eff",
+    "mode": 420
+  },
+  {
+    "path": "src/tool.txt",
+    "bytes": 21,
+    "sha256": "9707816f8193946f989040ee5896c6fdd3ae0f2d875904e00cae44e1eab2f3dd",
+    "mode": 493
+  }
+]

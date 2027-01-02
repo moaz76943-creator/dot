@@ -1,0 +1,19 @@
+{
+  "status": "SCRATCH_RESTORE_VERIFIED",
+  "archive_sha256": "271f301e0a1939d64ec9727a31c88cc348fb98e1264f45ef44cf3a94b0e8c27a",
+  "members": 2,
+  "payload_bytes": 40,
+  "crc_verified": true,
+  "production_ready": false,
+  "real_project_restore_authorized": false,
+  "scratch_only": true,
+  "restored_members": 2,
+  "overwrite_allowed": false,
+  "deterministic_bytes": true,
+  "member_digest_readback": {
+    "guide.txt": true,
+    "src/tool.txt": true
+  },
+  "archive_bytes": 641,
+  "fixture_cleaned": true
+}

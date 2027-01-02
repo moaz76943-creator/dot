@@ -26,4 +26,4 @@ class Tests(unittest.TestCase):
     def test_duplicate(self):
         p=self.fixture();m=p/'MANIFEST.sha256';m.write_text(m.read_text()*2)
         with self.assertRaises(ValueError):snapshot(p)
-    def test_groups_fixed(self):self.assertEqual(sum(n for _,_,n in GROUPS),107)
+    def test_groups_fixed(self):self.assertEqual(sum(n for _,_,n in GROUPS),127)

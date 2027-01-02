@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 ROOT=Path(__file__).resolve().parent.parent
-GROUPS=(('core','test_advisor.py',21),('core','test_asset_budget.py',11),('localization','test_localization_audit.py',20),('dependency','test_dependency_audit.py',23),('accessibility','test_accessibility_audit.py',24),('ci','test_check.py',8))
+GROUPS=(('core','test_advisor.py',21),('core','test_asset_budget.py',11),('localization','test_localization_audit.py',20),('dependency','test_dependency_audit.py',23),('accessibility','test_accessibility_audit.py',24),('handoff','test_handoff_audit.py',20),('ci','test_check.py',8))
 LINE=re.compile(r'([0-9a-f]{64})  \./([A-Za-z0-9._/-]+)\Z')
 
 
