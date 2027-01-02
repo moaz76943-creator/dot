@@ -1,0 +1,70 @@
+{
+  "schema": "accessibility-snapshot-v1",
+  "platform": "android",
+  "logical_unit": "dp",
+  "policy": {
+    "min_target_width": 48,
+    "min_target_height": 48,
+    "min_text_contrast": 4.5,
+    "required_text_scales": [
+      1,
+      2
+    ],
+    "require_keyboard_focus": true,
+    "overlap_min_area": 1
+  },
+  "direction": "rtl",
+  "rtl_review": "unknown",
+  "snapshots": [
+    {
+      "text_scale": 1,
+      "nodes": [
+        {
+          "id": "button1",
+          "role": "button",
+          "name": "Continue",
+          "enabled": true,
+          "hidden": false,
+          "clickable": true,
+          "keyboard_focusable": true,
+          "focus_order": 1,
+          "target_rect": [
+            10,
+            10,
+            48,
+            48
+          ],
+          "text_visible": true,
+          "text_overflow": "no_reported",
+          "fg": "#FFFFFF",
+          "bg": "#000000"
+        }
+      ]
+    },
+    {
+      "text_scale": 2,
+      "nodes": [
+        {
+          "id": "button1",
+          "role": "button",
+          "name": "متابعة",
+          "enabled": true,
+          "hidden": false,
+          "clickable": true,
+          "keyboard_focusable": true,
+          "focus_order": 1,
+          "target_rect": [
+            10,
+            10,
+            48,
+            48
+          ],
+          "text_visible": true,
+          "text_overflow": "yes_reported",
+          "fg": "#FFFFFF",
+          "bg": "#000000"
+        }
+      ]
+    }
+  ]
+}

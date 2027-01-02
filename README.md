@@ -7,11 +7,12 @@ A standalone design and quality-planning toolkit for ordinary laptops and CPU CI
 - [Ten priority official-source reviews](catalog/SOURCE-REVIEW.json) ([Arabic report](catalog/SOURCE-REVIEW-AR.md)): eight exact tag root licenses documented, two held; no installed runtime or commercial compatibility claim.
 - [Localization audit](localization/README.md) ([Arabic guide](localization/README_AR.md)): bounded JSON/ARB structural consistency, explicitly HOLD unsupported complex ICU and RTL visual review.
 - [Dependency inventory audit](dependency/README.md) ([Arabic guide](dependency/README_AR.md)): declared inventory delta and provenance/license/offline evidence, not a resolver or scanner.
+- [Accessibility snapshot audit](accessibility/README.md) ([Arabic guide](accessibility/README_AR.md)): declared semantics, touch targets, focus, scale, contrast and RTL review; no actual device certification.
 - [Examples](core/example-profile.json) and [asset example](core/example-assets.json): synthetic inputs.
 
 ## Local verification (Python standard library)
 
-From `core/`: `python -B -m unittest discover -v`; `python -B advisor.py < example-profile.json`; `python -B asset_budget.py < example-assets.json`. From `localization/`, run `python -B -m unittest -v test_localization_audit.py` and `python -B localization_audit.py < example-input.json`. From `dependency/`, run `python -B -m unittest -v test_dependency_audit.py` and `python -B dependency_audit.py < example-input.json`. A valid plan is not a passed release. Build, accessibility, localization, device, offline assets, dependencies/rights, security, rollback and release evidence must be verified for the actual project separately. iOS build/distribution needs supported Apple tooling; a phone alone is not a verified release environment.
+From `core/`: `python -B -m unittest discover -v`; `python -B advisor.py < example-profile.json`; `python -B asset_budget.py < example-assets.json`. From `localization/`, run `python -B -m unittest -v test_localization_audit.py` and `python -B localization_audit.py < example-input.json`. From `dependency/`, run `python -B -m unittest -v test_dependency_audit.py` and `python -B dependency_audit.py < example-input.json`. From `accessibility/`, run `python -B -m unittest -v test_accessibility_audit.py` and `python -B accessibility_audit.py < example-input.json`. A valid plan is not a passed release. Build, accessibility, localization, device, offline assets, dependencies/rights, security, rollback and release evidence must be verified for the actual project separately. iOS build/distribution needs supported Apple tooling; a phone alone is not a verified release environment.
 
 ## Growth
 

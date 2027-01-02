@@ -1,0 +1,36 @@
+{
+  "schema": "accessibility-snapshot-result-v1",
+  "status": "HOLD",
+  "logical_unit": "dp",
+  "platform": "android",
+  "general_issues": [
+    {
+      "reason": "RTL actual visual review absent/reported failure"
+    }
+  ],
+  "snapshots": [
+    {
+      "text_scale": 1.0,
+      "status": "DECLARED_SNAPSHOT_CONSISTENT_UNVERIFIED",
+      "issues": [],
+      "node_count": 1
+    },
+    {
+      "text_scale": 2.0,
+      "status": "HOLD",
+      "issues": [
+        {
+          "id": "button1",
+          "reason": "reported text overflow"
+        }
+      ],
+      "node_count": 1
+    }
+  ],
+  "screen_reader_verified": false,
+  "device_layout_verified": false,
+  "rtl_layout_verified": false,
+  "actual_contrast_verified": false,
+  "production_ready": false,
+  "executed": false
+}
