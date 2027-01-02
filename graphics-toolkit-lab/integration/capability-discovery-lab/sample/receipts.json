@@ -1,0 +1,31 @@
+{
+  "records": [
+    {
+      "id": "metadata-skill",
+      "name": "metadata-skill",
+      "kind": "skill",
+      "repo": "https://github.com/fictional-owner/skills",
+      "unit": "motion",
+      "source": "skills_sh",
+      "source_url": "https://skills.sh/fictional-owner/skills/motion",
+      "last_verified": "2027-01-02",
+      "license": "MIT",
+      "commercial_rights": "allowed",
+      "output_rights": "allowed",
+      "permissions": "unknown",
+      "security": "unknown",
+      "cost": "free_oss",
+      "status": "DISCOVERED",
+      "evidence": "DOCUMENTED",
+      "receipt_id": "receipt-metadata-skill",
+      "functions": [
+        "motion graphics",
+        "render"
+      ],
+      "domains": [
+        "reels"
+      ],
+      "stars": 900
+    }
+  ]
+}

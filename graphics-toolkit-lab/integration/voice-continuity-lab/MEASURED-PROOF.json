@@ -1,0 +1,102 @@
+{
+  "scope": "synthetic non-musical signal and a prior private voice-only track, source/track not distributed, not production release",
+  "source_sha256": "c6f80c0d0e96d9c998c275b526f5095fc13b93669c210db8b51b1c58d09c6d64",
+  "synthetic_22s_tone_nonmusic_test": {
+    "initial_meter": {
+      "integrated_lufs": -18.99,
+      "true_peak_dbtp": -13.98
+    },
+    "normalized_meter_actual": {
+      "integrated_lufs": -13.99,
+      "true_peak_dbtp": -8.99
+    },
+    "attenuated_start_s": 8,
+    "attenuated_end_s": 14,
+    "attenuation_db": -9,
+    "gain_gate": {
+      "status": "HOLD_SEGMENT_GAIN",
+      "is_lufs": false,
+      "block_ms": 20,
+      "window_s": 2,
+      "hop_s": 1,
+      "activity_floor_dbfs": -55,
+      "same_side_pair_threshold_db": 5,
+      "speech_only_required": true,
+      "channels": [
+        {
+          "channel": 0,
+          "status": "HOLD_SEGMENT_GAIN_DEVIATION",
+          "reference_dbfs": -12.0,
+          "reference_windows": 21,
+          "active_windows": 21,
+          "events": [
+            {
+              "start_sample": 128000,
+              "end_sample_exclusive": 176000,
+              "deviations_db": [
+                -9.0,
+                -9.0
+              ]
+            },
+            {
+              "start_sample": 144000,
+              "end_sample_exclusive": 192000,
+              "deviations_db": [
+                -9.0,
+                -9.0
+              ]
+            },
+            {
+              "start_sample": 160000,
+              "end_sample_exclusive": 208000,
+              "deviations_db": [
+                -9.0,
+                -9.0
+              ]
+            },
+            {
+              "start_sample": 176000,
+              "end_sample_exclusive": 224000,
+              "deviations_db": [
+                -9.0,
+                -9.0
+              ]
+            }
+          ],
+          "window_count": 21
+        }
+      ]
+    },
+    "meter_plus_gate_wall_s": 1.0111959559944808
+  },
+  "historical_voice_only_summary": {
+    "duration_s": 25.557333333333332,
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1226752,
+    "gain_gate": {
+      "status": "PASS_SAMPLED_GAIN_PROXY",
+      "channels": [
+        {
+          "channel": 0,
+          "status": "PASS_SAMPLED_GAIN_PROXY",
+          "reference_dbfs": -16.55,
+          "reference_windows": 24,
+          "active_windows": 24,
+          "events": []
+        },
+        {
+          "channel": 1,
+          "status": "PASS_SAMPLED_GAIN_PROXY",
+          "reference_dbfs": -16.55,
+          "reference_windows": 24,
+          "active_windows": 24,
+          "events": []
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "edit_boundary": "HOLD exact sample coordinates after time transform not proven; no splice diagnosis attempted"
+  },
+  "limitations": "RMS activity proxy only, not LUFS/VAD/ASR nor listening; threshold not universal; no auto edits; synthetic test not actual music"
+}

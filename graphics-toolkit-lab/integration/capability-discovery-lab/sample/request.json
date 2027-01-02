@@ -1,0 +1,19 @@
+{
+  "as_of": "2027-01-02",
+  "queries": [
+    {
+      "id": "motion",
+      "functions": [
+        "motion"
+      ],
+      "domains": [
+        "reels"
+      ]
+    }
+  ],
+  "known_used_ids": [],
+  "blocked_ids": [],
+  "project_banned_ids": [],
+  "limit_per_query": 30,
+  "stale_after_days": 90
+}

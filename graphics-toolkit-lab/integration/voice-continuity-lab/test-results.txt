@@ -1,0 +1,16 @@
+test_boundary_context_and_silent (test_continuity.TestContinuity.test_boundary_context_and_silent) ... ok
+test_channel_local_gain_not_hidden (test_continuity.TestContinuity.test_channel_local_gain_not_hidden) ... ok
+test_clean_and_pauses (test_continuity.TestContinuity.test_clean_and_pauses) ... ok
+test_continuous_tone (test_continuity.TestContinuity.test_continuous_tone) ... ok
+test_dc_shift_and_stereo (test_continuity.TestContinuity.test_dc_shift_and_stereo) ... ok
+test_hard_phase_splice (test_continuity.TestContinuity.test_hard_phase_splice) ... ok
+test_invalid (test_continuity.TestContinuity.test_invalid) ... ok
+test_missing_activity_and_short (test_continuity.TestContinuity.test_missing_activity_and_short) ... ok
+test_planted_gain_passes_integrated_RMS_proxy_not_segment (test_continuity.TestContinuity.test_planted_gain_passes_integrated_RMS_proxy_not_segment) ... ok
+test_plosive_ambiguity_no_edits (test_continuity.TestContinuity.test_plosive_ambiguity_no_edits) ... ok
+test_zero_cross_slope_bend (test_continuity.TestContinuity.test_zero_cross_slope_bend) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.109s
+
+OK

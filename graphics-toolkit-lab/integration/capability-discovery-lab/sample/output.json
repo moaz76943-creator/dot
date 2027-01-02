@@ -1,0 +1,160 @@
+{
+  "status": "DISCOVERY_ONLY_NO_PROMOTION",
+  "as_of": "2027-01-02",
+  "input_records": 3,
+  "unique_groups": 3,
+  "collapsed_rows": 0,
+  "queries": [
+    {
+      "query_id": "motion",
+      "counts": {
+        "quarantined": 2,
+        "candidates": 1
+      },
+      "candidates": [
+        {
+          "canonical": "tool:fictional-owner/local-proven",
+          "ids": [
+            "local-proven"
+          ],
+          "name": "local-proven",
+          "source_evidence": [
+            {
+              "id": "local-proven",
+              "source": "registry",
+              "source_url": "https://github.com/fictional-owner/local-proven",
+              "last_verified": "2027-01-02",
+              "license": "MIT",
+              "status": "TESTED",
+              "evidence": "TESTED",
+              "receipt_id": "receipt-local-proven"
+            }
+          ],
+          "evidence_level": "TESTED",
+          "status": "TESTED",
+          "license": "MIT",
+          "last_verified": "2027-01-02",
+          "matched_functions": [
+            "motion"
+          ],
+          "matched_domains": [
+            "reels"
+          ],
+          "stars_tiebreak_only": 2,
+          "already_used": false,
+          "reasons": [
+            "MATCHED_FUNCTION:motion",
+            "MATCHED_DOMAIN:reels",
+            "DECLARED_EVIDENCE:TESTED",
+            "DECLARED_STATUS:TESTED",
+            "RECOGNIZED_LICENSE_LABEL_NOT_LEGAL_VERIFICATION"
+          ],
+          "next_step": "Manual source/license/security verification, scoped offline functional test, separate human or authorized promotion review.",
+          "auto_approval": false,
+          "allow_install": false,
+          "allow_execution": false,
+          "disposition": "CANDIDATE_TEST_REQUIRED"
+        }
+      ],
+      "quarantine": [
+        {
+          "canonical": "tool:fictional-owner/blocked-license",
+          "ids": [
+            "blocked-license"
+          ],
+          "name": "blocked-license",
+          "source_evidence": [
+            {
+              "id": "blocked-license",
+              "source": "registry",
+              "source_url": "https://github.com/fictional-owner/blocked-license",
+              "last_verified": "2027-01-02",
+              "license": "RESTRICTED_NC_AGPL",
+              "status": "TESTED",
+              "evidence": "TESTED",
+              "receipt_id": "receipt-blocked-license"
+            }
+          ],
+          "evidence_level": "TESTED",
+          "status": "TESTED",
+          "license": "RESTRICTED_NC_AGPL",
+          "last_verified": "2027-01-02",
+          "matched_functions": [
+            "motion"
+          ],
+          "matched_domains": [
+            "reels"
+          ],
+          "stars_tiebreak_only": 999999,
+          "already_used": false,
+          "reasons": [
+            "MATCHED_FUNCTION:motion",
+            "MATCHED_DOMAIN:reels",
+            "DECLARED_EVIDENCE:TESTED",
+            "DECLARED_STATUS:TESTED",
+            "NC_OR_AGPL"
+          ],
+          "next_step": "Manual source/license/security verification, scoped offline functional test, separate human or authorized promotion review.",
+          "auto_approval": false,
+          "allow_install": false,
+          "allow_execution": false,
+          "disposition": "QUARANTINE_REVIEW_ONLY"
+        },
+        {
+          "canonical": "skill:fictional-owner/skills#motion",
+          "ids": [
+            "metadata-skill"
+          ],
+          "name": "metadata-skill",
+          "source_evidence": [
+            {
+              "id": "metadata-skill",
+              "source": "skills_sh",
+              "source_url": "https://skills.sh/fictional-owner/skills/motion",
+              "last_verified": "2027-01-02",
+              "license": "MIT",
+              "status": "DISCOVERED",
+              "evidence": "DOCUMENTED",
+              "receipt_id": "receipt-metadata-skill"
+            }
+          ],
+          "evidence_level": "DOCUMENTED",
+          "status": "DISCOVERED",
+          "license": "MIT",
+          "last_verified": "2027-01-02",
+          "matched_functions": [
+            "motion"
+          ],
+          "matched_domains": [
+            "reels"
+          ],
+          "stars_tiebreak_only": 900,
+          "already_used": false,
+          "reasons": [
+            "MATCHED_FUNCTION:motion",
+            "MATCHED_DOMAIN:reels",
+            "DECLARED_EVIDENCE:DOCUMENTED",
+            "DECLARED_STATUS:DISCOVERED",
+            "RECOGNIZED_LICENSE_LABEL_NOT_LEGAL_VERIFICATION",
+            "PERMISSIONS_UNKNOWN",
+            "SECURITY_UNKNOWN"
+          ],
+          "next_step": "Manual source/license/security verification, scoped offline functional test, separate human or authorized promotion review.",
+          "auto_approval": false,
+          "allow_install": false,
+          "allow_execution": false,
+          "disposition": "QUARANTINE_REVIEW_ONLY"
+        }
+      ],
+      "already_used": [],
+      "truncated_at": 30
+    }
+  ],
+  "policy": "Metadata claims only. Unknown/conflicting rights, permission, security, cost, stale dates and rejected/deprecated/blocked entries quarantine. No network/install/execution/approval.",
+  "auto_approval": false,
+  "input_source_pins": {
+    "registry_sha256": "c0103d5555f6e02a47ae3caf09a49e6fd565acb4e74421b28a17c470c2c4df8e",
+    "receipts_sha256": "1d35a3fb2a61c6fb3b0fd66ab95909c8ddb3614a06f93c77c6236f0b83a57612",
+    "request_sha256": "e6474091860cd9043798472cebcfb006dc88de497af1b5e12641a72047a450c4"
+  }
+}

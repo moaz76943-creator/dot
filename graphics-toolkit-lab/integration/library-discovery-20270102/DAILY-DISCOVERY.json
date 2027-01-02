@@ -1,0 +1,208 @@
+{
+  "scope": "Read-only indexed all 310 public library metadata rows and four current public search receipts; no install/execution of external tools. Candidate ranking only. Review exact source separately.",
+  "registry_blob_sha1": "de55e3c820dca1e215797fe9374a90404021c983",
+  "registry_sha256": "d6444e9e5e358bc897f03c8ae8f5a475fa24fba7b661512e3fe4f19ee0c27b69",
+  "library_rows": 310,
+  "domain_labels": 47,
+  "status_counts": {
+    "APPROVED": 3,
+    "TESTED": 134,
+    "REJECTED": 61,
+    "EXPERIMENTAL": 39,
+    "DEPRECATED": 36,
+    "UNDER_REVIEW": 26,
+    "QUARANTINED": 8,
+    "SECURITY_REVIEWED": 2,
+    "DISCOVERED": 1
+  },
+  "search_receipts": [
+    {
+      "id": "bloodshot",
+      "name": "Bloodshot",
+      "kind": "tool",
+      "repo": "https://github.com/anomalyco/bloodshot",
+      "unit": "",
+      "source": "github",
+      "source_url": "https://github.com/anomalyco/bloodshot",
+      "last_verified": "2027-01-02",
+      "license": "MIT",
+      "commercial_rights": "allowed",
+      "output_rights": "unknown",
+      "permissions": "unknown",
+      "security": "unknown",
+      "cost": "free_oss",
+      "status": "DISCOVERED",
+      "evidence": "SOURCE_VERIFIED",
+      "receipt_id": "github-release-v0.1.2-51d990d40acee1a1f05b49c5e3b9806cad23548a",
+      "functions": [
+        "3d modeling",
+        "3d animation",
+        "motion graphics",
+        "rendering",
+        "compositing"
+      ],
+      "domains": [
+        "reels",
+        "animation",
+        "motion-graphics",
+        "video"
+      ],
+      "stars": 9200
+    },
+    {
+      "id": "bloodmotion",
+      "name": "Bloodmotion",
+      "kind": "tool",
+      "repo": "https://github.com/bikinmotion/bloodmotion",
+      "unit": "",
+      "source": "github",
+      "source_url": "https://github.com/bikinmotion/bloodmotion",
+      "last_verified": "2027-01-02",
+      "license": "Apache-2.0",
+      "commercial_rights": "allowed",
+      "output_rights": "unknown",
+      "permissions": "unknown",
+      "security": "unknown",
+      "cost": "free_oss",
+      "status": "DISCOVERED",
+      "evidence": "SOURCE_VERIFIED",
+      "receipt_id": "github-release-v0.6.0-6b0a691a2642b27ee34f1d291793a596b765de76",
+      "functions": [
+        "html to video",
+        "rendering",
+        "motion graphics",
+        "animation"
+      ],
+      "domains": [
+        "reels",
+        "video",
+        "motion-graphics"
+      ],
+      "stars": 557
+    },
+    {
+      "id": "sculta",
+      "name": "Sculta (Forma)",
+      "kind": "tool",
+      "repo": "https://github.com/wrong-nebula/sculta",
+      "unit": "",
+      "source": "github",
+      "source_url": "https://github.com/wrong-nebula/sculta",
+      "last_verified": "2027-01-02",
+      "license": "MIT",
+      "commercial_rights": "allowed",
+      "output_rights": "unknown",
+      "permissions": "unknown",
+      "security": "unknown",
+      "cost": "free_oss",
+      "status": "DISCOVERED",
+      "evidence": "SOURCE_VERIFIED",
+      "receipt_id": "github-release-v0.6.0-b7079ac750f59270f8466f65af9dbf2e28db71de",
+      "functions": [
+        "3d modeling",
+        "CAD",
+        "GLB export",
+        "asset generation"
+      ],
+      "domains": [
+        "reels",
+        "animation",
+        "3d-motion",
+        "design"
+      ],
+      "stars": 43700
+    },
+    {
+      "id": "find-skills",
+      "name": "Find Skills",
+      "kind": "skill",
+      "repo": "https://github.com/vercel-labs/skills",
+      "unit": "find-skills",
+      "source": "github",
+      "source_url": "https://github.com/vercel-labs/skills",
+      "last_verified": "2027-01-02",
+      "license": "MIT",
+      "commercial_rights": "allowed",
+      "output_rights": "unknown",
+      "permissions": "unknown",
+      "security": "unknown",
+      "cost": "free_oss",
+      "status": "DISCOVERED",
+      "evidence": "SOURCE_VERIFIED",
+      "receipt_id": "official-docs-observed-2027-01-02",
+      "functions": [
+        "skill discovery",
+        "skill search",
+        "agent skills",
+        "automation"
+      ],
+      "domains": [
+        "agent-skills",
+        "automation",
+        "engineering"
+      ],
+      "stars": 46100
+    }
+  ],
+  "input_records": 314,
+  "unique_groups": 314,
+  "queries": [
+    {
+      "id": "visual",
+      "counts": {
+        "quarantined": 14
+      },
+      "top_candidate_ids": []
+    },
+    {
+      "id": "editing",
+      "counts": {
+        "candidates": 2,
+        "quarantined": 13,
+        "already_used": 1
+      },
+      "top_candidate_ids": [
+        [
+          "caption-guard-check"
+        ],
+        [
+          "transition-guard-check"
+        ]
+      ]
+    },
+    {
+      "id": "audio",
+      "counts": {
+        "quarantined": 26,
+        "candidates": 3
+      },
+      "top_candidate_ids": [
+        [
+          "phoneme-guard-check"
+        ],
+        [
+          "voice-assemble-check"
+        ],
+        [
+          "voice-guard-check"
+        ]
+      ]
+    },
+    {
+      "id": "automation",
+      "counts": {
+        "quarantined": 12
+      },
+      "top_candidate_ids": []
+    },
+    {
+      "id": "research",
+      "counts": {
+        "quarantined": 15
+      },
+      "top_candidate_ids": []
+    }
+  ],
+  "policy": "No stars-based automatic promotion; source metadata is not runtime test. Sculta library record describes older MCP/GPL, new CLI MIT release separate conflicting identity; review no auto merge. No claim independent tool execution.",
+  "actual_results_sha256": "8da5930f563a8002b013e8fa47ee02c137edd405da39753d9efa210e5b2e81c8"
+}
