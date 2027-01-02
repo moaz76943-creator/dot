@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 22 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 23 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -242,4 +242,18 @@
 - اختبار مقترح غير منفذ: إذا وافق لاحقاً على fixture معزول read-only/loopback: 12 ملفات مولدة مع 2 byte duplicates وبحث tags؛ تطابق exact SHA ledger، منع طلب خارج جذر fixture، لا outbound أو تعديل، وقارن مساحة وفائدة مع manifest الحالي.
 - القرار: P2/HOLD أقل أولوية، يفضل أولاً catalog JSON المحلي ولا يضاف إن فشل عزل الشبكة أو لم يقلل وقت البحث.
 - المصادر الرسمية: [official source 1](https://github.com/9001/copyparty/releases/tag/v1.20.29) · [official source 2](https://github.com/9001/copyparty/blob/v1.20.29/LICENSE) · [official source 3](https://github.com/9001/copyparty/blob/v1.20.29/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — محاذاة الصوت والنقل المحلي ومعالجة الصور المحمولة
+
+هذه مراجعة الوثائق فقط؛ جميع الأدوات الجديدة HOLD حتى اختبار معزول مستقل، بلا تثبيت أو تشغيل أو درجة رقمية.
+
+<a id="syncthing-syncthing"></a>
+### syncthing/syncthing — #184 (92,434 stars)
+- المصدر والإصدار: v2.2.0؛ MPL-2.0 exact root tag; dependency licenses separate.
+- الوظيفة: نقل ومزامنة مواد export بين حاسوبين مملوكين مستقبلاً (ليس backup أو إثبات منشأ). مفيد فقط إذا أصبح النقل المحلي للمعاينات/manifest عنق زجاجة؛ hash manifest ونسخ الاسترجاع تظل المرجع.
+- الحدود: خدمة P2P محلية لكن الشبكة مطلوبة، discovery الخارجي default on وauto-upgrade، قد تكشف device ID/IP؛ لا إطلاق daemon أو حساب أو فتح منفذ أو وصل هاتف. وثائق send-only/receive-only لا تمنع propagation للحذف أو override/revert؛ ليس backup. لا خدمة مدفوعة مطلوبة للبرنامج، لكن تخزين/نقل قد يكلف. إتاحة client Android/نسخته الرسمية ليست مثبتة هنا.
+- اختبار مقترح غير منفذ: عند تصريح صريح مستقبلاً ومع عزل قابل للإثبات فقط: مجلدان fixture فيهما 6 ملفات مولدة + manifest SHA، لا ملفات مستخدم ولا خارجية، نقل مرجعي ثم نسخة معدلة متعارضة دون override/revert. تحقق hashes وملفات conflict، no egress/auto-update، عدم تغيير المصدر؛ إذا لم يمكن العزل HOLD مطلقاً.
+- القرار: P3/HOLD، لا حاجة ما دام Library/النقل الموجود يعمل. لا يضاف لعمليات الإنتاج أو مزامنة مستمرة بلا طلب.
+- المصادر الرسمية: [official source 1](https://github.com/syncthing/syncthing/releases/tag/v2.2.0) · [official source 2](https://github.com/syncthing/syncthing/blob/v2.2.0/LICENSE) · [official source 3](https://github.com/syncthing/syncthing/blob/v2.2.0/README.md) · [official source 4](https://docs.syncthing.net/users/foldertypes.html) · [official source 5](https://docs.syncthing.net/users/security.html)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
