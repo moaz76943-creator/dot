@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 27 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 28 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -309,4 +309,18 @@
 - القرار: P2 بديل فقط إذا حل مشكلة seek/توقيت غير محلولة بالمسار الحالي. لا تنافس أداة موجودة بلا فرق مثبت؛ no runtime.
 - حقول إثبات مقترحة مستقبلاً (ليست إيصال تنفيذ): upstream_tag, resolved_commit_sha (null until verified), license_path_and_sha256 (not acquired), manifest_sha256, backend=WAAPI_or_JS, fixed_frame_fps, seek_order_and_expected_values, synthetic_fixture_sha256, actual_output_hash (null), runtime_status=unexecuted
 - المصادر الرسمية: [official source 1](https://github.com/motiondivision/motion/blob/v15.1.0/LICENSE.md) · [official source 2](https://github.com/motiondivision/motion/blob/v15.1.0/packages/motion/package.json) · [official source 3](https://motion.dev/docs/animate)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — التحقق من الحركة المحلية وفصل تحرك الكاميرا
+
+مراجعة وثائق فقط؛ لا ترقية أو تثبيت أو تنفيذ أو تأهيل جديد. المقارنة مع المحرك الحالي إلزامية، والاختبارات المقترحة معلقة.
+
+<a id="opencv-opencv"></a>
+### opencv/opencv — #183 (92,467 stars)
+- المصدر والإصدار: 5.1.0 exact release tag; existing OpenCV baseline version elsewhere not inferred؛ Apache-2.0 upstream tag; bundled codec/dependency notices independently.
+- الوظيفة: تقييم الحركة المحلية بعد فصل أثر الكاميرا باستخدام sparse/dense optical flow وECC/affine registration. يدعم قياس عنصر مقابل الخلفية؛ لا يصنع حركة ولم تثبت ترقية إصدار 5.1 للمحرك الحالي.
+- الحدود: الوظائف السابقة موثقة في 4.13 أيضاً؛ CPU فعلي مناسب نظرياً لكن السرعة/خصائص نسخة 5.1 غير مقاسة. لا ترقية دون مقارنة API وbuild/codec licenses. لا نعدّه أداة جديدة إذا مستخدم فعلاً.
+- اختبار مقترح غير منفذ: 3 clips synthetic 60 frames each: fixed background+moving rigid crop, camera-only slide, static/repeated frame. Fit registration using background mask alone, measure residual subject displacement vs known ground truth and false positives; compare existing relative-motion gate/version. No pass if low texture/occlusion makes fit unreliable.
+- القرار: EXISTING_BASELINE_UPGRADE_HOLD
+- المصادر الرسمية: [official source 1](https://github.com/opencv/opencv/releases/tag/5.1.0) · [official source 2](https://github.com/opencv/opencv/blob/5.1.0/LICENSE) · [official source 3](https://docs.opencv.org/4.13.0/dc/d6b/group__video__track.html) · [official source 4](https://github.com/opencv/opencv/wiki/OpenCV-5)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
