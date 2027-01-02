@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 34 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 40 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -311,4 +311,50 @@
 - الوظيفة والمقارنة: برنامج صور موجود منذ سنوات؛ الفائدة هنا توحيد اللون/الإضاءة بين عدة صور فوتوغرافية حقيقية باستعمال history stack في XMP قبل المونتاج، وليس رندر الحركة. CLI يعمل بلا واجهة، ويمكن المعالجة CPU بدون OpenCL. GPL3+ أداة خارجية مستقلة لا دمج مكتبة أو إعادة توزيع دون التزاماتها. استخدم ملفات XMP أصلية ومعروفة فقط ومجلد إعداد مستقل، لا Lua أو profile/load scripts خارجية. RAW ليس شرطاً لكل فائدة، لكن JPEG/PNG المؤلف مسبقاً قد يتضرر من تصحيح مضاعف. لا تثبيت أو تصحيح تلقائي.
 - الإصدار والترخيص والمصادر: **5.8.0**, 21 Dec, short commit f3d0530, [release](https://github.com/darktable-org/darktable/releases/tag/release-5.8.0) · [GPL3 license](https://github.com/darktable-org/darktable/blob/master/LICENSE) · [CLI official](https://docs.darktable.org/usermanual/5.8/en/special-topics/program-invocation/darktable-cli/) · [CPU/OpenCL note](https://docs.darktable.org/usermanual/5.8/en/special-topics/opencl/still-doesnt-work/).
 - اختبار مقترح: A/B: صورتا نفس جسم محايد وصورة ثالثة لتشابه الإضاءة، قارن مسار اللون الحالي مع XMP ثابت معروف وتصدير ملف جديد. عيّن مناطق الجسم المحايدة سلفاً؛ قياس ΔE تقريبي ضمن سياسة اللون الحالية، نسبة clipping وعدد pixels غير المقصودة المتغيرة، مراجعة texture/contrast قبل وبعد القطع، زمن/RSS. رفض إذا خسر ظلالاً أو بدا سطحاً بلاستيكياً أو تبدلت الألوان العلمية. لا تصحيح بصري موحد بلا مرجع.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+## مراجعة وثائق إضافية — وظائف وسائط محددة
+
+الإصدارات أدناه وسوم موثقة أو نسخة معلنة، وليست بصمات مصدر ثابتة. لا تشغيل أو تأهيل أو درجة جودة؛ الاختبارات المقترحة ليست نتائج.
+
+<a id="facebookresearch-sam2"></a>
+### facebookresearch/sam2 — #2380 (20,457 stars)
+- الوظيفة والمقارنة: ميزة مستقلة عن original single-image SAM وrembg: temporal object masks لاحتمال جسم يُحجب ثم يعود. Python>=3.10 وPyTorch>=2.5.1/torchvision>=.20.1، CUDA extension optional لكن official benchmark explicitly asserts CUDA، builder defaults cuda؛ CPU memory offload لا يعني تنفيذ CPU بالكامل. Heavy model/deps، لا CPU budget proof؛ tiny checkpoint could be candidate later only with verified local trusted closure/offline and model/license pin, no download now. Apache2 checkpoints/code declared، dataset/source asset rights separate؛ fonts/OFL and optional code licenses separate. لا real-world segmentation claims.
+- الإصدار والترخيص والمصادر: SAM 2.1 Developer Suite **2024-09-30**؛ package setup version 1.0 وليس tag version 2.1، commit pin/runtime export غير مثبت. [official release notes](https://github.com/facebookresearch/sam2/blob/main/RELEASE_NOTES.md) · [Apache code/checkpoints declaration](https://github.com/facebookresearch/sam2/blob/main/README.md) · [license](https://github.com/facebookresearch/sam2/blob/main/LICENSE) · [install](https://github.com/facebookresearch/sam2/blob/main/INSTALL.md) · [benchmark source](https://github.com/facebookresearch/sam2/blob/main/sam2/benchmark.py).
+- اختبار مقترح: اختبار: 12 frames bounded native scene with independently authored ground-truth occlusion mask for one nonliving object, including entry, partially hidden, exit and reappearance. Compare fixed lightweight reference tracking/masks vs SAM2.1 tiny with exact source/runtime; boundary F measure, IoU per frame, carry-over error on absent object, measured memory CPU-only wall time (do not use GPU throughput). HOLD if CPU budget unknown or absent object masks hallucinated even with good average. Still image utility alone not enough.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="imagemagick-imagemagick"></a>
+### ImageMagick/ImageMagick — #2761 (18,204 stars)
+- الوظيفة والمقارنة: ترخيص ImageMagick الخاص مشتق من بنية Apache ويسمح الاستعمال التجاري وإعادة توزيع بشروط attribution/license، لا نسميه Apache-2.0 لأن المصدر يعرّفه باسم ImageMagick License. أداة CPU مستقلة لفحص صور difference heat maps / RMSE/PSNR وفرق channel، ليس semantic QA. تتداخل مع OpenCV/Python الموجودين؛ قيمتها independent crosscheck لأثر الهالة أو قص الإطار؛ لا توليد من delegates ولا تنفيذ coders/scripts. سياسة read trusted local bounded PNG فقط، تعطيل network, delegates, filters, indirect reads وخطوط/ملفات الخارجية؛ ضبط resource limits مع مشغل موثوق/سياسة مضبوطة وليس تعديل الأمن العام. لا استعمال أي نسخة غير مقفلة أو ادعاء فحص أمني من مجرد إصدار.
+- الإصدار والترخيص والمصادر: **7.1.2-39**، 25 Dec 2026، short 78c281c؛ [release immutable](https://github.com/ImageMagick/ImageMagick/releases/tag/7.1.2-39) · [official ImageMagick License](https://imagemagick.org/license/) · [compare](https://imagemagick.org/compare/) · [security policy](https://imagemagick.org/security-policy/).
+- اختبار مقترح: اختبار: known one-pixel difference وalpha edge ramp/crop من زوج synthetic PNG، استخراج channel RMSE مستقل والمقارنة مع original numeric fixture؛ تأكيد توافق colorspace/quantum depth وموقع الاختلاف، لا تخمين threshold. اختبار رفض غير متطابق الأبعاد ومدخلات غير مصرح بها قبل decode؛ لا تشغيل malicious fixtures. إذا الاختلافات الرقمية متسقة لكن الوقت أعلى لا حاجة للتثبيت.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="mltframework-shotcut"></a>
+### mltframework/shotcut — #3267 (16,139 stars)
+- الوظيفة والمقارنة: محرر مستقل MLT/FFmpeg بطبقات وفريمات رئيسية وتتبّع يدوي وmask filters وMLT XML وEDL export وproxy؛ لا نستبدل Dot deterministic timing/mux. الاستخدام المناسب: تدقيق ومونتاج يدوي على لابتوب عند ضرورة تعديل cut أو انتقال بصري، لا إنتاج آلي من workflow اتصال خارجي. المراجعة الحالية لا تعتمد Vulkan alpha أو Coproducer/MCP في pre-release 27.1 (tag26.12.26)، ولا external plugins/scripts أو network streams. GPL أداة منفصلة، أي إعادة توزيع تحتاج التزامات ومكتبات مستقلة. 8-bit/CPU mode feasible من الوثائق، لا إثبات أداء اللابتوب.
+- الإصدار والترخيص والمصادر: **v26.11.15** stable، released 16 Nov 2026، short a95318e؛ [release](https://github.com/mltframework/shotcut/releases/tag/v26.11.15) · [GPL3 at tag](https://github.com/mltframework/shotcut/blob/v26.11.15/COPYING) · [official features](https://shotcut.org/features/).
+- اختبار مقترح: اختبار: 3 clips synthetic بمجموع 90 native frames ومقطع proxy، markers cut عند frame30/60، تغيير واحد في التخطيط ثم export مستقل EDL وملف review 90 frames. تحقق التقاط in/out وhandles وclock من cut map، لا silent overlap/duplicate frames، captions/voice لا تتغير إلا بعملية جديدة موثقة. لا تسمي EDL support لدينا جاهزاً قبل اختبار دلالاته، ولا تستخدم MLT XML أتى من طرف ثالث. منخفض الأولوية إن كان المشغل الحالي وcut-map يفيان بالغرض.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="zulko-moviepy"></a>
+### Zulko/moviepy — #3433 (15,488 stars)
+- الوظيفة والمقارنة: اختصار تدوين prototype cuts وcomposite/list durations إلى Python؛ frames في numpy مع FFmpeg/FFmpeg bridge/pillow dependencies، upstream يصرح أنه أبطأ من FFmpeg مباشرة بسبب نقل البيانات. ليس تسريعاً، لا خط إنتاج جديد. Pin external FFmpeg and trusted runtime no auto download، لا Python من نص/manifest. موجود أصلاً بالمكتبة؛ لا داعي لتثبيت ثاني.
+- الإصدار والترخيص والمصادر: **v2.2.1**, released 21 May (صفحة GitHub عرضت اليوم/الشهر دون سنة؛ تاريخ docs snapshot الحالي، لا تخمين)، short f515b10؛ [release](https://github.com/Zulko/moviepy/releases/tag/v2.2.1) · [MIT at tag](https://github.com/Zulko/moviepy/blob/v2.2.1/LICENCE.txt) · [repo with function and CPU limitations](https://github.com/Zulko/moviepy) · [pyproject](https://github.com/Zulko/moviepy/blob/master/pyproject.toml).
+- اختبار مقترح: اختبار: local synthetic 2×45 frames transparent title panel and fade envelope (no music/no caption authority). Compare raw clock, output frame count, cut exact indices and pulse vs native method, RSS/CPU cold and warm. إن قلّ الوقت البشري ولم يؤثر على clock أو جودة مقطع المراجعة قد يحتفظ كأداة prototype، لا مرحلة mux نهائية ولا بديل ASS/captions.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="jimp-dev-jimp"></a>
+### jimp-dev/jimp — #3694 (14,729 stars)
+- الوظيفة والمقارنة: Pure JS CPU بلا native dependency بحسب المصدر، سبب الاختيار fallback محدود لمراجعة alpha masks وتوليد عينات مقارنة على لابتوب؛ لا محرك رندر، ولا يقصد به سرعة أكبر من sharp/VIPS. الإصدار 2 يغيّر تفسير alpha في القناع، ومضاعفة mask تقلل alpha ولا يمكنها استعادته. السطوع المشفر (gray 50%) ليس بالضرورة alpha في linear light؛ يجب تعريف الصحيح قبل التطبيق. لا URL input، لا صور مجهولة ولا أدوات ضمنية.
+- الإصدار والترخيص والمصادر: الإصدار **v2.4.0**، 26 Dec، commit prefix 9e48206؛ [release](https://github.com/jimp-dev/jimp/releases/tag/v2.4.0) · [MIT at tag](https://github.com/jimp-dev/jimp/blob/v2.4.0/LICENSE) · [docs](https://jimp-dev.github.io/jimp/) · [mask semantics](https://jimp-dev.github.io/jimp/methods/mask/).
+- اختبار مقترح: اختبار: RGBA 32×32 synthetic known values (alpha 0/64/128/255)، قناع 0/50/100% مع transparent white، تطبيق مرة ومرتين واختبار corner/dimensions، مقارنة pixel-level مع original alpha contract. ثم 20 أصول 540×960 في run بارد/دافئ، peak RAM/زمن، إذا لا أفضلية portability أو كلفة من tool موجود لا دمج. لا ادعاء توافق alpha تلقائي مع GIMP.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="lokesh-color-thief"></a>
+### lokesh/color-thief — #4060 (13,684 stars)
+- الوظيفة والمقارنة: أداة استخراج لوحة ألوان من region ثابت، CPU sampling/quantization في browser وNode، إصدار 3.5 يقدم region extraction وOKLCH ويوقف worker القديم اختلاف اللوحة؛ Node decoding قد يتطلب Sharp peer dependency. فائدتها فحص continuity من منظور لون الجسم والسطح، لا تصحيح لوني آلي ولا إثبات جودة أو دقة اللون؛ لا remote input، لا camera تغير. يوجد color/light presets عند Dot؛ الأفضل الاستفادة من بيانات العينة، لا استبدالها.
+- الإصدار والترخيص والمصادر: **v3.5.0**، 02 Aug، short ff26aa9، [release](https://github.com/lokesh/color-thief/releases/tag/v3.5.0) · [MIT at tag](https://github.com/lokesh/color-thief/blob/v3.5.0/LICENSE) · [official README](https://github.com/lokesh/color-thief) · [package metadata](https://github.com/lokesh/color-thief/blob/master/package.json).
+- اختبار مقترح: اختبار: أربع synthetic frames ذات patch جسم ثابت في crop مطابق، واحدة تغير الإضاءة بشكل مقصود وواحدة تغير تدرج الخلفية فقط. قارن 5 swatches وΔE تقريبية مع baseline exact region hist/means؛ توقع اكتشاف تغير الجسم لا التنبيه للخلفية، حالة wrong ROI تبقى UNKNOWN. قس وقت CPU/RSS، ولا تستخدم auto-grade إذا تغير المنظور. فرق لوحة الألوان وحده ليس دليل لونية خاطئة.
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
