@@ -4,6 +4,7 @@ A standalone design and quality-planning toolkit for ordinary laptops and CPU CI
 
 - [Arabic guide](core/README_AR.md) and [English guide](core/README.md): project/host capability profile, test planning and per-project asset budget.
 - [Initial app tools catalog](catalog/CATALOG.json): 65 unique candidates with roles, public source, dated stars, license metadata, limitations and proposed acceptance tests; actual tool installation/runtime has not been verified. See [Arabic catalog guide](catalog/README-AR.md).
+- [Ten priority official-source reviews](catalog/SOURCE-REVIEW.json) ([Arabic report](catalog/SOURCE-REVIEW-AR.md)): eight exact tag root licenses documented, two held; no installed runtime or commercial compatibility claim.
 - [Localization audit](localization/README.md) ([Arabic guide](localization/README_AR.md)): bounded JSON/ARB structural consistency, explicitly HOLD unsupported complex ICU and RTL visual review.
 - [Examples](core/example-profile.json) and [asset example](core/example-assets.json): synthetic inputs.
 

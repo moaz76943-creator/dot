@@ -1,0 +1,232 @@
+{
+  "schema": "app-toolkit-priority-source-review-v1",
+  "review_date": "2027-01-02",
+  "catalog_sha256": "54012a0970b52fd1337a3d62974c371af67d7fa05f967dbf2ed6b838fc066a22",
+  "scope": "Document-only, first-party release/licensing/readme evidence. Source license not complete dependency/license/artifact safety audit. No install, no runtime, no real app access, no network calls to APIs beyond public docs lookup. Acceptance fixtures are PROPOSED, no results. No newest-version claim or performance estimates.",
+  "reviews": [
+    {
+      "repo": "flutter/flutter",
+      "catalog_rank": 49,
+      "catalog_snapshot_stars": 182007,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "3.50.0",
+      "version_is_latest_claimed": false,
+      "source_license": "BSD-3-Clause",
+      "license_scope": "exact tag root license only",
+      "evidence_urls": [
+        "https://github.com/flutter/flutter/blob/3.50.0/LICENSE",
+        "https://docs.flutter.dev/release/release-notes/release-notes-3.50.0",
+        "https://docs.flutter.dev/install",
+        "https://docs.flutter.dev/ui/accessibility/accessibility-testing",
+        "https://docs.flutter.dev/ui/internationalization"
+      ],
+      "role_ar": "الأساس الحالي؛ اختبارات widget/semantics وARB/ICU؛ لا حاجة لترحيل التطبيق.",
+      "requirements_cost_ar": "SDK محلي Windows/macOS/Linux؛ Android يحتاج SDK/JDK وجهاز أو محاكي، iOS يحتاج macOS/Xcode. لا نعد بزمن محاكاة أو موارد محددة. 3.50.0 إصدار موثق لا أمر ترقية؛ حافظ على قفل المشروع.",
+      "acceptance_fixture_ar": "شاشة مصغرة وهمية En/Ar/De، جمع 0/1/2/5، label واضح، RTL، تكبير الخط 200%؛ اختبر التنقل بلا overflow والفشل عند حذف ترجمة.",
+      "hold_reason_ar": null,
+      "status": "SOURCE_REVIEWED_AWAITING_ISOLATED_TEST",
+      "runtime_verified": false,
+      "production_adopted": false
+    },
+    {
+      "repo": "mobile-dev-inc/Maestro",
+      "catalog_rank": 3057,
+      "catalog_snapshot_stars": 16922,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "cli-2.14.0",
+      "version_is_latest_claimed": false,
+      "source_license": "Apache-2.0",
+      "license_scope": "exact tag root license only",
+      "evidence_urls": [
+        "https://github.com/mobile-dev-inc/Maestro/releases/tag/cli-2.14.0",
+        "https://github.com/mobile-dev-inc/Maestro/blob/cli-2.14.0/LICENSE",
+        "https://github.com/mobile-dev-inc/maestro-docs/blob/main/maestro-cli/how-to-install-maestro-cli/README.md",
+        "https://docs.maestro.dev/get-started/quickstart.md"
+      ],
+      "role_ar": "اختبار UI فعلي مستقل؛ لا يستبدل اختبارات Flutter أو مراجعة الإتاحة.",
+      "requirements_cost_ar": "CLI محلي Java 17+ على Linux/macOS/Windows، يحتاج جهاز أو محاكي Android متوافق؛ iOS على Mac/Xcode. الخدمة السحابية منفصلة؛ لا نفترض مجانيتها ولا نستخدم خيار تعطيل sandbox.",
+      "acceptance_fixture_ar": "APK اصطناعي بثلاث شاشات، رحلة إضافة بطاقة ثم رجوع؛ 3 إعادة تشغيل وتحقق نص الشاشة وإتاحة selector؛ غيّر selector عمداً في نسخة منفصلة لإثبات الفشل.",
+      "hold_reason_ar": null,
+      "status": "SOURCE_REVIEWED_AWAITING_ISOLATED_TEST",
+      "runtime_verified": false,
+      "production_adopted": false
+    },
+    {
+      "repo": "excalidraw/excalidraw",
+      "catalog_rank": 87,
+      "catalog_snapshot_stars": 138457,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "v0.18.1",
+      "version_is_latest_claimed": false,
+      "source_license": "MIT",
+      "license_scope": "exact tag root license only",
+      "evidence_urls": [
+        "https://github.com/excalidraw/excalidraw/releases/tag/v0.18.1",
+        "https://github.com/excalidraw/excalidraw/blob/v0.18.1/LICENSE",
+        "https://github.com/excalidraw/excalidraw/blob/v0.18.1/README.md"
+      ],
+      "role_ar": "رسم تدفق واجهات وتوثيق UI قبل تنفيذ الكود، ليس مولد Flutter.",
+      "requirements_cost_ar": "متصفح محلي/PWA بعد تجهيز الموارد؛ لا GPU خاص مثبت ولا اشتراك مطلوب للمحرر مفتوح المصدر؛ خدمة Excalidraw+ وAI منفصلة. الإصدار يتضمن patch أمني Merlin/Mermaid؛ لا تستورد محتوى غير موثوق.",
+      "acceptance_fixture_ar": "ارسم 3 شاشات وهمية مع empty/error، احفظ JSON وSVG محلياً، أعد الفتح دون شبكة وتحقق أن الروابط والحالات لم تتغير.",
+      "hold_reason_ar": null,
+      "status": "SOURCE_REVIEWED_AWAITING_ISOLATED_TEST",
+      "runtime_verified": false,
+      "production_adopted": false
+    },
+    {
+      "repo": "OpenAPITools/openapi-generator",
+      "catalog_rank": 1607,
+      "catalog_snapshot_stars": 26957,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "v7.29.0",
+      "version_is_latest_claimed": false,
+      "source_license": "Apache-2.0",
+      "license_scope": "exact tag root license only",
+      "evidence_urls": [
+        "https://github.com/OpenAPITools/openapi-generator/releases/tag/v7.29.0",
+        "https://github.com/OpenAPITools/openapi-generator/blob/v7.29.0/LICENSE",
+        "https://github.com/OpenAPITools/openapi-generator/blob/v7.29.0/README.md",
+        "https://openapi-generator.tech/docs/installation/"
+      ],
+      "role_ar": "بناء عقد API وعميل Dart وفق schema عند وجود backend حقيقي؛ لا يولد بنية تطبيق كاملة.",
+      "requirements_cost_ar": "CLI/JAR محلي Java 11+ بحسب README؛ النظام Linux/macOS/Windows؛ لا API مدفوع لازم، لا launcher auto-update ولا مواصفات خارجية أو قوالب غير موثوقة. README داخل tag يعرض مثال JAR 7.28.0 لا إثبات وجود artifact 7.29.0؛ افحصه منفصلاً. ترخيص التبعيات والكود الناتج منفصل.",
+      "acceptance_fixture_ar": "عقد اصطناعي 3 endpoints مع nullable وenum وحالة 400؛ توليد مرتين يقارن الملفات بعد استبعاد metadata المتغيرة، compile واختبار JSON، وكسر نوع عمدًا يجب أن يفشل.",
+      "hold_reason_ar": null,
+      "status": "SOURCE_REVIEWED_AWAITING_ISOLATED_TEST",
+      "runtime_verified": false,
+      "production_adopted": false
+    },
+    {
+      "repo": "usebruno/bruno",
+      "catalog_rank": 574,
+      "catalog_snapshot_stars": 49142,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "v4.4.0",
+      "version_is_latest_claimed": false,
+      "source_license": "MIT (catalog snapshot only; root exact tag not retrieved)",
+      "license_scope": "partial/unverified; no redistribution conclusion",
+      "evidence_urls": [
+        "https://github.com/usebruno/bruno/releases/tag/v4.4.0",
+        "https://github.com/usebruno/bruno",
+        "https://github.com/usebruno/bruno/blob/main/packages/bruno-cli/readme.md"
+      ],
+      "role_ar": "اختبار REST المحلي من مجموعة requests وليست إدارة أسرار أو API production.",
+      "requirements_cost_ar": "README يوثق local-first وCLI Node؛ Linux/macOS/Windows. عروض مدفوعة منفصلة؛ تحقق من حدود الإصدار المفتوح قبل التجربة. لا ملفات collection/scripts غير موثوقة، لا تقارير فيها request body حساس.",
+      "acceptance_fixture_ar": "خادم loopback وهمي مع 200/400/404؛ اختبارات استجابات وtimeouts دون أسرار/اتصال خارجي؛ قارِن مع اختبار HTTP بسيط.",
+      "hold_reason_ar": "فشل فتح LICENSE وREADME على v4.4.0 وLICENSE على main؛ لا أعمم MIT للنسخة التجارية أو الحزمة قبل تحقق المصدر الدقيق.",
+      "status": "HOLD_SOURCE_PIN_OR_LICENSE",
+      "runtime_verified": false,
+      "production_adopted": false
+    },
+    {
+      "repo": "gitleaks/gitleaks",
+      "catalog_rank": 1190,
+      "catalog_snapshot_stars": 32325,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "v8.30.1",
+      "version_is_latest_claimed": false,
+      "source_license": "MIT",
+      "license_scope": "exact tag root license only",
+      "evidence_urls": [
+        "https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1",
+        "https://github.com/gitleaks/gitleaks/blob/v8.30.1/LICENSE",
+        "https://github.com/gitleaks/gitleaks/blob/v8.30.1/README.md"
+      ],
+      "role_ar": "فحص تسرب مفاتيح محتمل في source وcommit history، بلا اتصال أو وصول فعلي لخزائن.",
+      "requirements_cost_ar": "CLI محلي مبني Go، لا GPU أو خدمة لازمة. ميّز GitHub Action/service عن CLI، لا hooks تلقائية. redaction مطلوب وعدم حفظ raw findings.",
+      "acceptance_fixture_ar": "git مصغر اصطناعي بسر اختبار وهمي يطابق قاعدة معروفة + نص بريء، تحقق exit codes وفحص commit قديم رغم حذف الملف؛ تقرير redacted فقط.",
+      "hold_reason_ar": null,
+      "status": "SOURCE_REVIEWED_AWAITING_ISOLATED_TEST",
+      "runtime_verified": false,
+      "production_adopted": false
+    },
+    {
+      "repo": "google/osv-scanner",
+      "catalog_rank": 4460,
+      "catalog_snapshot_stars": 12699,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "v2.8.1",
+      "version_is_latest_claimed": false,
+      "source_license": "Apache-2.0",
+      "license_scope": "exact tag root license only",
+      "evidence_urls": [
+        "https://github.com/google/osv-scanner/releases/tag/v2.8.1",
+        "https://github.com/google/osv-scanner/blob/v2.8.1/LICENSE",
+        "https://github.com/google/osv-scanner/blob/v2.8.1/README.md"
+      ],
+      "role_ar": "كشف ثغرات التبعيات بما فيها Dart؛ ليس فحص أسرار ولا إثبات قانونية مكونات.",
+      "requirements_cost_ar": "CLI محلي؛ offline بعد تنزيل قاعدة بيانات، هكذا يذكر README، لا API credential لازم لفحص offline، صلاحية زمن القاعدة أساسية. صفحة usage/scan-source لم تفتح. كشف الترخيص يستخدم deps.dev فلا نفترض offline لتلك الوظيفة.",
+      "acceptance_fixture_ar": "lockfile اصطناعي بإصدار مصاب معروف وآخر مصحح مع OSV DB مثبتة بتاريخ/hash؛ اكتشاف الأول وعدم اكتشاف الثاني عند نفس DB، فشل واضح عند قاعدة قديمة/ناقصة.",
+      "hold_reason_ar": null,
+      "status": "SOURCE_REVIEWED_AWAITING_ISOLATED_TEST",
+      "runtime_verified": false,
+      "production_adopted": false
+    },
+    {
+      "repo": "restic/restic",
+      "catalog_rank": 886,
+      "catalog_snapshot_stars": 38486,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "v0.20.0",
+      "version_is_latest_claimed": false,
+      "source_license": "BSD-2-Clause",
+      "license_scope": "exact tag root license only",
+      "evidence_urls": [
+        "https://github.com/restic/restic/releases/tag/v0.20.0",
+        "https://github.com/restic/restic/blob/v0.20.0/LICENSE",
+        "https://restic.readthedocs.io/en/stable/030_preparing_a_new_repo.html"
+      ],
+      "role_ar": "نسخ احتياطي محلي مشفر لمخرجات وملفات مشروع اصطناعية؛ لا ينسخ التطبيق/الخزائن فعلياً.",
+      "requirements_cost_ar": "CLI محلي ونظام ملفات ذي مساحة كافية، ليس خدمة تخزين مجانية. remote قد يكلف مالاً، لا تفعيله. لا نسخ ملفات أسرار أو أوامر forget/prune. لا زمن/ذاكرة مقاسة.",
+      "acceptance_fixture_ar": "10 ملفات وهمية، نسختان بعد تعديل واحد، استرجاعهما إلى مجلدين جديدين ومقارنة SHA-256 لكل مادة؛ فساد نسخة تجريبية يجب أن يظهر في check.",
+      "hold_reason_ar": null,
+      "status": "SOURCE_REVIEWED_AWAITING_ISOLATED_TEST",
+      "runtime_verified": false,
+      "production_adopted": false
+    },
+    {
+      "repo": "mkdocs/mkdocs",
+      "catalog_rank": 2094,
+      "catalog_snapshot_stars": 22626,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "1.6.1",
+      "version_is_latest_claimed": false,
+      "source_license": "BSD-2-Clause",
+      "license_scope": "exact tag root license only",
+      "evidence_urls": [
+        "https://github.com/mkdocs/mkdocs/releases/tag/1.6.1",
+        "https://github.com/mkdocs/mkdocs/blob/1.6.1/LICENSE",
+        "https://www.mkdocs.org/user-guide/installation/"
+      ],
+      "role_ar": "توثيق محلي ثابت لإعداد المشروع، دليل المساهمين، release notes لا تحتوي بيانات خاصة.",
+      "requirements_cost_ar": "Python/pip وbrowser محلي؛ لا GPU/اشتراك لازم؛ dependencies/themes/plugins منفصلة، لا plugins قبل مراجعة. لا نفترض استضافة مجانية دائمة.",
+      "acceptance_fixture_ar": "3 صفحات Markdown محلية وlinks وصور fixture؛ build strict مع رابط صحيح ثم رابط مكسور، قارن SHA الملفات الأساسية وافتح HTML محلياً.",
+      "hold_reason_ar": null,
+      "status": "SOURCE_REVIEWED_AWAITING_ISOLATED_TEST",
+      "runtime_verified": false,
+      "production_adopted": false
+    },
+    {
+      "repo": "formatjs/formatjs",
+      "catalog_rank": 3673,
+      "catalog_snapshot_stars": 14776,
+      "catalog_snapshot_date": "2027-01-02",
+      "version_examined": "unresolved intl-messageformat package version",
+      "version_is_latest_claimed": false,
+      "source_license": "BSD-style for intl-messageformat main only; other packages differ",
+      "license_scope": "partial/unverified; no redistribution conclusion",
+      "evidence_urls": [
+        "https://github.com/formatjs/formatjs/releases/tag/formatjs_temporal_v2.0.10",
+        "https://github.com/formatjs/formatjs/blob/main/packages/intl-messageformat/LICENSE.md",
+        "https://formatjs.github.io/docs/intl-messageformat/"
+      ],
+      "role_ar": "تعدد لغات web/JS فقط عند وجود مشروع JS؛ Flutter لديه أدوات localization الأصلية.",
+      "requirements_cost_ar": "Node أو متصفح، ICU/CLDR plurals، لا API خارجي لازم للوظيفة. الإصدار الأخير الظاهر temporal، لا يمثل intl-messageformat أو رخص كل monorepo.",
+      "acceptance_fixture_ar": "عند وجود web حقيقي فقط: رسالة ICU وهمية للـ Arabic plural 0/1/2/5/11/100 وGerman وEnglish، تحقق مقابل fixture مترجم مع placeholders، فشل عند فقد placeholder.",
+      "hold_reason_ar": "نسخة الحزمة المعنية غير مثبتة؛ تقييم مستقل لكل package/license؛ لا إضافة للتطبيق Flutter لمجرد تواجدها في القائمة.",
+      "status": "HOLD_SOURCE_PIN_OR_LICENSE",
+      "runtime_verified": false,
+      "production_adopted": false
+    }
+  ]
+}
