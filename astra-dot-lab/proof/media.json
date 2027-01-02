@@ -1,0 +1,360 @@
+{
+  "archived_ASR": {
+    "pass": true,
+    "source_words": 78,
+    "decoded_words": 78,
+    "exact_asr": true,
+    "within_180ms": 76,
+    "outliers": [
+      {
+        "word": "use",
+        "source": 10.82,
+        "decoded": 11.2,
+        "delta": 0.38
+      },
+      {
+        "word": "Follow",
+        "source": 17.56,
+        "decoded": 17.8,
+        "delta": 0.24
+      }
+    ]
+  },
+  "local": {
+    "onnxruntime": "MISSING",
+    "faster-whisper": "MISSING",
+    "numpy": "2.3.5",
+    "playwright": "1.62.0"
+  },
+  "raw": [
+    [
+      "engine/stage_recipe.py",
+      "engine/review_export.py",
+      "engine/segment_repair.py",
+      "qa/preview_gate.py",
+      "qa/shared_decode.py",
+      "qa/scene_pulse.py",
+      "qa/motion_guard.py",
+      "qa/ssim_guard.py",
+      "qa/blank_frame_guard.py"
+    ],
+    {
+      "python": "3.12.16",
+      "machine": "x86_64",
+      "executables": {
+        "ffmpeg": {
+          "sha256": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+          "version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n"
+        },
+        "ffprobe": {
+          "sha256": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1",
+          "version": "ffprobe version 7.1.6-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n"
+        }
+      },
+      "packages": {
+        "numpy": "2.6.0",
+        "scipy": "1.17.0"
+      }
+    }
+  ],
+  "mux": [
+    [
+      "engine/stage_recipe.py",
+      "engine/review_export.py",
+      "engine/segment_repair.py",
+      "engine/mux_clock.py",
+      "assets/fonts/Montserrat_700Bold.ttf",
+      "assets/fonts/OFL.txt"
+    ],
+    {
+      "python": "3.12.16",
+      "machine": "x86_64",
+      "executables": {
+        "ffmpeg": {
+          "sha256": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+          "version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n"
+        },
+        "ffprobe": {
+          "sha256": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1",
+          "version": "ffprobe version 7.1.6-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n"
+        }
+      },
+      "packages": {}
+    }
+  ],
+  "mobile": [
+    [
+      "engine/stage_recipe.py",
+      "engine/review_export.py",
+      "engine/segment_repair.py",
+      "engine/mobile_review.py"
+    ],
+    {
+      "python": "3.12.16",
+      "machine": "x86_64",
+      "executables": {
+        "ffmpeg": {
+          "sha256": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+          "version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n"
+        },
+        "ffprobe": {
+          "sha256": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1",
+          "version": "ffprobe version 7.1.6-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n"
+        }
+      },
+      "packages": {}
+    }
+  ],
+  "verify": [
+    [
+      "engine/stage_recipe.py",
+      "engine/review_export.py",
+      "engine/segment_repair.py",
+      "qa/blank_frame_guard.py",
+      "qa/review_asr.py",
+      "qa/hook_review_gate.py",
+      "engine/audio_builder.py",
+      "engine/batch.py",
+      "studio.py",
+      "qa/relevance_hook_gate.py",
+      "qa/visual_story_guard.py",
+      "engine/mobile_review.py"
+    ],
+    {
+      "python": "3.12.16",
+      "machine": "x86_64",
+      "executables": {
+        "ffmpeg": {
+          "sha256": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+          "version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n"
+        },
+        "ffprobe": {
+          "sha256": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1",
+          "version": "ffprobe version 7.1.6-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n"
+        }
+      },
+      "packages": {
+        "numpy": "2.6.0",
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.5",
+        "tokenizers": "0.23.3",
+        "av": "19.1.0",
+        "onnxruntime": "1.32.0"
+      }
+    }
+  ],
+  "voice": {
+    "I": -27.88,
+    "TP": -5.05,
+    "silence": 0.732708,
+    "levels": false
+  },
+  "Dot-Oven-034-raw.mp4": [
+    "f71814474159b8d1305fcec652d9accd185dba12d3658834580c737baea8c3dc",
+    [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "26.866667",
+        "nb_frames": "806"
+      }
+    ],
+    null
+  ],
+  "Dot-Cold-Wash-Energy-014.mp4": [
+    "24109a8f944d11ff08c0239cf5bb0651a77ddfcb1e00f61bb59dec3a33073458",
+    [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "26.000000",
+        "nb_frames": "780"
+      },
+      {
+        "codec_name": "aac",
+        "avg_frame_rate": "0/0",
+        "duration": "26.000000",
+        "nb_frames": "1220"
+      }
+    ],
+    {
+      "I": -13.95,
+      "TP": -2.86,
+      "silence": 0.251292,
+      "levels": true
+    }
+  ],
+  "Dot-Oven-034-mobile.mp4": [
+    "aba60da53a668913c61fd86833ed7e7678d7d027fe340ae13c1cb28ee295768c",
+    [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "avg_frame_rate": "30/1",
+        "duration": "26.866667",
+        "nb_frames": "806"
+      },
+      {
+        "codec_name": "aac",
+        "avg_frame_rate": "0/0",
+        "duration": "26.880000",
+        "nb_frames": "1261"
+      }
+    ],
+    {
+      "I": -14.15,
+      "TP": -2.22,
+      "silence": 0.188,
+      "levels": true
+    }
+  ],
+  "Dot-Offline-033-master.mp4": [
+    "ec2b86984fd661a5c93e5dc8695a58f647b624de5a3eea5ac6486c2f61e7e53c",
+    [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "26.000000",
+        "nb_frames": "780"
+      },
+      {
+        "codec_name": "aac",
+        "avg_frame_rate": "0/0",
+        "duration": "26.000000",
+        "nb_frames": "1220"
+      }
+    ],
+    {
+      "I": -14.12,
+      "TP": -3.02,
+      "silence": 0.4075,
+      "levels": true
+    }
+  ],
+  "Dot-Oven-034-master.mp4": [
+    "271eb69ba7ec3616419f037aa025fb138d62ff663ecd9b38b13d41d6a7ecd376",
+    [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "26.866667",
+        "nb_frames": "806"
+      },
+      {
+        "codec_name": "aac",
+        "avg_frame_rate": "0/0",
+        "duration": "26.866000",
+        "nb_frames": "1261"
+      }
+    ],
+    {
+      "I": -14.11,
+      "TP": -2.78,
+      "silence": 0.188021,
+      "levels": true
+    }
+  ],
+  "Dot-Faucet-Water-Saving-018.mp4": [
+    "f30505130586e4c501b6056dc68796d90acacb3089e329629c7a703b101566a9",
+    [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "26.000000",
+        "nb_frames": "780"
+      },
+      {
+        "codec_name": "aac",
+        "avg_frame_rate": "0/0",
+        "duration": "26.000000",
+        "nb_frames": "1220"
+      }
+    ],
+    {
+      "I": -14.08,
+      "TP": -2.94,
+      "silence": 0.238187,
+      "levels": true
+    }
+  ],
+  "Dot-039-raw.mp4": [
+    "85e3a68aae2f7ac9207531c8e825f7978d9cf107c2ab6cfeadbed67ee074a04a",
+    [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "25.333333",
+        "nb_frames": "760"
+      }
+    ],
+    null
+  ],
+  "Dot-039-REJECTED-v4-master-title-overlap.mp4": [
+    "37e2294633275ef684491731e4b7079b80fcb515512a07da9380b0b927d08398",
+    [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "25.333333",
+        "nb_frames": "760"
+      },
+      {
+        "codec_name": "aac",
+        "avg_frame_rate": "0/0",
+        "duration": "25.333000",
+        "nb_frames": "1189"
+      }
+    ],
+    {
+      "I": -14.03,
+      "TP": -3.03,
+      "silence": 0.427833,
+      "levels": true
+    }
+  ],
+  "Dot-039-master.mp4": [
+    "f9043dea3e0a23440d385e62e850a0bd42571ee1bf5122a65dfc444ed3415644",
+    [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "25.333333",
+        "nb_frames": "760"
+      },
+      {
+        "codec_name": "aac",
+        "avg_frame_rate": "0/0",
+        "duration": "25.333000",
+        "nb_frames": "1189"
+      }
+    ],
+    {
+      "I": -14.03,
+      "TP": -3.03,
+      "silence": 0.427833,
+      "levels": true
+    }
+  ],
+  "washer": [
+    202,
+    4.748177083333333,
+    57
+  ]
+}

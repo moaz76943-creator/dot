@@ -1,0 +1,26 @@
+[
+  {
+    "contrast_p05": 4.365353830854673,
+    "blocked": 0,
+    "safe": true,
+    "ok": false
+  },
+  {
+    "contrast_p05": 11.311503797565154,
+    "blocked": 0,
+    "safe": true,
+    "ok": true
+  },
+  {
+    "contrast_p05": 2.401077436954711,
+    "blocked": 0,
+    "safe": false,
+    "ok": false
+  },
+  {
+    "contrast_p05": 1.5714715099077197,
+    "blocked": 0,
+    "safe": true,
+    "ok": false
+  }
+]

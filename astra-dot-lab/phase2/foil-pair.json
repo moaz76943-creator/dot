@@ -1,0 +1,18 @@
+{
+  "masks": {
+    "4": {
+      "min_external": 65,
+      "min_inner": 4082,
+      "boundary_pixels": 0
+    },
+    "5": {
+      "min_external": 6199,
+      "min_inner": 8069,
+      "boundary_pixels": 0
+    }
+  },
+  "outer_changed": 6898,
+  "other_changed": 0,
+  "elapsed": 16.540789636,
+  "sha": "195cedb003da5d0eb67f65059b5c1a577a2e505f563aac21740f6146f4d17e2b"
+}

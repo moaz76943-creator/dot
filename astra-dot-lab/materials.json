@@ -1,0 +1,9 @@
+{
+"polished_metal":{"metalness":1,"roughness":0.16},
+"satin_metal":{"metalness":1,"roughness":0.43},
+"glass":{"metalness":0,"roughness":0.07,"ior":1.5,"transmission":1,"opacity":1},
+"glazed_ceramic":{"metalness":0,"roughness":0.33,"clearcoat":0.55,"clearcoatRoughness":0.15},
+"water":{"metalness":0,"roughness":0.035,"ior":1.333,"transmission":1,"opacity":1},
+"dry_asphalt":{"metalness":0,"roughness":0.89},
+"molded_plastic":{"metalness":0,"roughness":0.46,"ior":1.48}
+}

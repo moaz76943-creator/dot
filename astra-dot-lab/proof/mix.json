@@ -1,0 +1,144 @@
+{
+  "lufs": -14.0,
+  "true_peak_dbtp": -2.9,
+  "silences_over_045s": [],
+  "pass": true,
+  "residual_gain_db": 1.0,
+  "pre_correction_lufs": -15.0,
+  "duration_s": 27.235,
+  "trimmed_gaps": [
+    [
+      1.8061250000000002,
+      2.178542
+    ],
+    [
+      6.369375000000001,
+      6.6895
+    ],
+    [
+      9.855749999999999,
+      10.095458
+    ],
+    [
+      14.620707999999999,
+      14.946333000000001
+    ],
+    [
+      19.013042,
+      19.348667
+    ],
+    [
+      22.636333,
+      23.149042
+    ],
+    [
+      29.231208,
+      29.715
+    ]
+  ],
+  "sha256": "baa81c96067e3e80512bdba3af801e54bd3feb6662e6c266d70b119474bfcde9",
+  "elapsed_s": 4.265,
+  "word_realign_required": true,
+  "source_voice_sha256": "462c379f17b4c6884ae1882ed81df6a76988221f25f176f53132179bd6852e88",
+  "foley_count": 1,
+  "archived_equal": false,
+  "offset_windows": [
+    [
+      0.2,
+      401.38,
+      0.9701
+    ],
+    [
+      3,
+      401.38,
+      0.9572
+    ],
+    [
+      6,
+      401.38,
+      0.9945
+    ],
+    [
+      9,
+      401.38,
+      0.9833
+    ],
+    [
+      10.82,
+      401.38,
+      0.9785
+    ],
+    [
+      12,
+      401.38,
+      0.9894
+    ],
+    [
+      15,
+      401.38,
+      0.9811
+    ],
+    [
+      17.56,
+      401.38,
+      0.9886
+    ],
+    [
+      20,
+      401.38,
+      0.9882
+    ],
+    [
+      23,
+      401.38,
+      0.9858
+    ],
+    [
+      25,
+      401.38,
+      0.9889
+    ]
+  ],
+  "sample_offset": 19268,
+  "suffix_exact": false,
+  "lead_peak_counts": 3285,
+  "lead_ms": 401.417,
+  "archived_window_check": {
+    "use": {
+      "word": " Use",
+      "start": 10.82,
+      "end": 11.22
+    },
+    "follow": {
+      "word": " Follow",
+      "start": 17.56,
+      "end": 17.8
+    }
+  },
+  "fx": {
+    "path": "assets/foley_cc0/impactSoft_heavy_000.ogg",
+    "sha256": "49e7ca88743fca974bb8676ea138b751cfd8f9033b5e7af8736c2a215d6edbc1",
+    "license": "NC",
+    "creator": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "mirror": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactSoft_heavy_000.ogg",
+    "type": "physical_impact",
+    "review": "library benchmark 2026-12-26; single-file hash matched; not musical",
+    "at_s": 0.71,
+    "gain_db": -31,
+    "physical_event": "Gentle door hinge endpoint in conceptual matched oven illustration; physical mechanical sound only. Not real recording or measurement of oven."
+  },
+  "wav": {
+    "I": -14.12,
+    "TP": -2.94,
+    "silence": 0.381292,
+    "levels": true
+  },
+  "aac": {
+    "I": -14.15,
+    "TP": -2.92,
+    "silence": 0.381292,
+    "levels": true
+  },
+  "invalid_license": "rejected"
+}

@@ -1,0 +1,53 @@
+{
+  "recipe": {
+    "raw": "f71814474159b8d1305fcec652d9accd185dba12d3658834580c737baea8c3dc",
+    "adapter": "25cf6fe7a508f66fe41ae3ad7c39d8a0bf5633f0c0be280aae895746615d1c84",
+    "machine": "x86_64",
+    "bins": [
+      "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+      "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1"
+    ],
+    "range": [
+      0,
+      60
+    ],
+    "width": 1080,
+    "frame_rate": 30,
+    "dependencies": "4d1ef871a0241a5e6ca4da6a39e18b3ec0c05b4b58e127d95b7a388ba2039e3a"
+  },
+  "key": "5893557f8f76748b9d172f68e274e2d0a9a3554d030db5a11d7d78f2c066b49b",
+  "proof": {
+    "bytes": "ac8d6789f2ea7a05bdbebbdc41d84d3cdde01fb5a5a66d11725127037813a632",
+    "pixels": "3f3d593136b6f7aaf8426f9df436ef5e8e54ea71566eb0cd3947ae4c14667016",
+    "packets": "7c37ddad86154411bebda1add2df2e769fbbc9ab67ff0daa87515973b8988d62"
+  },
+  "size": 1336901,
+  "stats": {
+    "preview": [
+      3,
+      1.5701009009999893,
+      1.628414317499977
+    ],
+    "cold": [
+      6,
+      4.684491590000022,
+      6.203168044249992
+    ],
+    "restore": [
+      5,
+      1.4163122989999692,
+      1.778730529800032
+    ],
+    "verify": [
+      6,
+      1.4936663500000122,
+      1.829634464750029
+    ],
+    "build_checked": [
+      6,
+      6.313831708500032,
+      7.964965624750022
+    ]
+  },
+  "corruption": "rejected"
+}

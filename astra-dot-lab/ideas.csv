@@ -1,0 +1,31 @@
+﻿editorial_priority,topic,hook_EN,visual_AR,research_lead,status
+1,Silent meter,Two hours without water use. Why did the meter move?,عداد يتحرك وجميع المخارج مغلقة,https://www.epa.gov/watersense/fix-leak-week,HOLD
+2,Hidden tank leak,Why did clear water turn blue without a flush?,قطرة ملونة تعبر من الخزان للحوض,https://www.epa.gov/watersense/fix-leak-week,HOLD
+3,Skip pre-rinse,Does rinsing twice buy you anything?,طبقان متطابقان ومساران للماء بعد إزالة البقايا,https://www.energystar.gov/products/dishwashers,HOLD
+4,Runoff,Why is water leaving your lawn?,مقطع تربة ينفذ فيه الماء ببطء ويسيل الفائض,https://www.epa.gov/watersense/watering-tips,HOLD
+5,Lint screen,Can a nearly invisible film slow airflow?,شبكتان بنفس تدفق الهواء وتراكم مختلف,https://www.energystar.gov/products/clothes_dryers,HOLD
+6,Broken seal,Where does the cold slip out?,شق في حشية مقابل إغلاق محكم,https://www.energystar.gov/products/refrigerators,HOLD
+7,Soil sensor,How can a machine tell dishes are dirty?,حجرة استشعار تظهر الفرق بين سائلين,https://www.energystar.gov/products/dishwashers,HOLD
+8,Moisture stop,Why run the timer on dry clothes?,حلة تتوقف وأخرى تدور بعد الجفاف التوضيحي,https://www.energystar.gov/products/clothes_dryers,HOLD
+9,Uneven irrigation,Same sprinkler. Why are these cups uneven?,أوعية متماثلة في أماكن مختلفة,https://www.epa.gov/watersense/watering-tips,HOLD
+10,Heat pump,How does a dryer reuse warm air?,دورة مغلقة تُظهر التكاثف ثم إعادة التسخين,https://www.energystar.gov/products/clothes_dryers,HOLD
+11,Worn flapper,Which tiny part keeps this tank refilling?,سدادة لا تنطبق بالكامل,https://www.epa.gov/watersense/fix-leak-week,HOLD
+12,Heated dry,Which stage still uses heat after washing?,نهاية رش الماء وبقاء مرحلة التجفيف,https://www.energystar.gov/products/dishwashers,HOLD
+13,Vent clearance,What happens behind a fridge pushed back too far?,فراغ خلفي يضيق مع إبراز مسار الهواء حسب الطراز,https://www.energystar.gov/products/refrigerators,HOLD
+14,Spin first,Can the washer save the dryer work?,كمية الماء المطرود قبل التجفيف,https://www.energystar.gov/products/clothes_dryers,HOLD
+15,Rain forecast,Why water a garden in the rain?,مؤقت عادي مقابل وحدة مرتبطة بالطقس,https://www.epa.gov/watersense/watersense-labeled-controllers,HOLD
+16,Soil sensor irrigation,Does the ground need more water?,مجس في تربتين مختلفتي الرطوبة,https://www.epa.gov/watersense/watersense-labeled-controllers,HOLD
+17,Shower drip,Where do the drops go after a shower ends?,تجميع قطرات مستمرة بعد إغلاق الصمام,https://www.epa.gov/watersense/fix-leak-week,HOLD
+18,Full rack,Does half a load mean half the water?,دورتان لنفس عدد الأطباق مقابل دورة ممتلئة,https://www.energystar.gov/products/dishwashers,HOLD
+19,Fridge size,How much empty space are you cooling?,نفس المواد في حجمين مع رجوع لبطاقة الطاقة,https://www.energystar.gov/products/refrigerators,HOLD
+20,Condensate,Where does the missing water end up?,تتبع بخار حتى وعاء التكاثف,https://www.energystar.gov/products/clothes_dryers,HOLD
+21,Rain garden,Where does roof water go next?,مزراب ينتهي بسطح صلب مقابل حوض مزروع,https://www.epa.gov/watersense/watering-tips,HOLD
+22,Door count,Why compare doors before buying?,نماذج أبواب مع حدود تسرب مختلفة,https://www.energystar.gov/products/refrigerators,HOLD
+23,Low heat,Can cooler drying take longer?,مقارنة إعدادين مع تجنب تعميم الاستهلاك,https://www.energystar.gov/products/clothes_dryers,HOLD
+24,Slope watering,Why does a hillside need breaks?,تتابع ري وفترة امتصاص مقابل ري متصل,https://www.epa.gov/watersense/watering-tips,HOLD
+25,Old condenser,Why does dust behind an older fridge matter?,ماكرو للمبادل فقط مع الرجوع لدليل الطراز,https://www.energystar.gov/products/refrigerators,HOLD
+26,Delayed start,When can timing change a bill?,نفس الدورة في فترتي تعرفة بشرط وجودها,https://www.energystar.gov/products/clothes_dryers,HOLD
+27,Freezer layout,Can freezer placement change energy use?,نموذجان بنفس السعة وترتيب مختلف,https://www.energystar.gov/products/refrigerators,HOLD
+28,Pavement spray,Why is the sidewalk getting watered?,دوران رشاش خارج الحديقة وداخلها,https://www.epa.gov/watersense/watering-tips,HOLD
+29,Water bill,Can a bill expose a hidden leak?,منحنى استهلاك مادي بأوعية دون مبالغ مختلقة,https://www.epa.gov/watersense/fix-leak-week,HOLD
+30,Cycle choice,Do lightly soiled cups need the heavy cycle?,رفان وحملان مختلفان ثم اختيار دورة ملائمة,https://www.energystar.gov/products/dishwashers,HOLD

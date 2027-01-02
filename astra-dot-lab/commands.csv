@@ -1,0 +1,17 @@
+task,command,result,evidence
+T01 T02 T17,python preflight.py,HOLD verify runtime,proof/preflight.json
+T03 T04 T18,python reuse.py,60f from raw only,proof/reuse.json and proof/bench.csv
+T05 T06 T07 T08 T09 T11,bash render.sh && bash portrait.sh && python study.py && python selector.py,4x60 lab previews,proof/h0.mp4 through h3.mp4 and proof/selector.json and proof/study.csv
+T10 T16,python glyph.py,1 of 4 placements passes,proof/contrast.json
+T12 T13 T19 T20 T27,python -m unittest -v,7 unittest cases including negative controls,clean-test.log
+T14,python bank.py,30 held,ideas.csv
+T15,python mix.py,levels pass and timing HOLD,proof/mix.json
+T16 T23,bash frames.sh && python audit.py && python sequence.py,frames extracted and audio measured,proof/media.json and proof/sequence.json
+T22,python replay.py,806 frames identical,proof/mux.json
+T22,python mobile.py,HOLD original SHA different,proof/mobile.json
+T22,python diagnose.py,two single-thread encodes match each other,proof/diagnose.json
+T22,python middle.py,HOLD byte comparison failed,proof/three_threads.json
+T24 T28,python capacity.py,12 short jobs identical,proof/capacity.json
+T25 T26 T29 T30,review documentation,proposed and measured scopes separated,REPORT-AR.md and START-HERE.md
+T21,git clone from bundle and python -m unittest -v,clean copy,clean-test.log and receipts.json
+T22,python sliced.py,HOLD byte comparison failed,proof/sliced.json

@@ -1,0 +1,69 @@
+[
+  {
+    "subject": "oven",
+    "scope": "REVIEW_TIMING_ONLY",
+    "release": {
+      "state": "HOLD_SAFETY"
+    },
+    "files": {
+      "phase2/endfix.json": "16f3b3fc550a3b6c473059e5e3dacd71bc50659c30f8c428b1bf3dd2c04b21ec",
+      "phase2/oven-adaptive.json": "770df5a62f1a21bf37f2c788738c00b27988045e295d446e3abc756e8b3d2adb",
+      "phase2/caption-replay.json": "810faa891defe0be5cb9d27cf02791212d36a9b872fc459de230cde861258777"
+    }
+  },
+  {
+    "subject": "foil",
+    "scope": "REVIEW_VISUAL_ONLY",
+    "release": {
+      "state": "HOLD_SAFETY"
+    },
+    "files": {
+      "phase2/Foil-Faces.mp4": "195cedb003da5d0eb67f65059b5c1a577a2e505f563aac21740f6146f4d17e2b",
+      "phase2/foil-pair.json": "3b501b4cfb4e497257e7a17b8a8db53224fe870bdfa2be84197110871ca010aa"
+    }
+  },
+  {
+    "subject": "window",
+    "scope": "REVIEW_VISUAL_ONLY",
+    "release": {
+      "state": "HOLD_SAFETY"
+    },
+    "files": {
+      "phase2/Window-ABC.mp4": "84d69e0f99b8508e9a1474b35f854fad33e6ee67e92800ba567f1a5f77becc24",
+      "phase2/pixels.json": "531a07a593a813513e7fe76e550a661b927ebc7d39cc8c36d0ab6da431271138",
+      "phase2/captions.json": "491e83feb47308f0fe312890da2394e9973927be612083eda8a2966e1df013e1"
+    }
+  },
+  {
+    "subject": "cache",
+    "scope": "REVIEW_LOCAL_ONLY",
+    "release": {
+      "state": "HOLD_SAFETY"
+    },
+    "files": {
+      "phase2/mobile.json": "b03b5ff2ba0a22e1b5ae3baf74e187752bdc2787650066d58a484297a74f4fe0",
+      "phase2/ten.json": "0011e7b1f2aaacae16530fef313d5eb30fee5b92321f736736325d3f231cfc77"
+    }
+  },
+  {
+    "subject": "geometry",
+    "scope": "REVIEW_LAB_ONLY",
+    "release": {
+      "state": "HOLD_SAFETY"
+    },
+    "files": {
+      "phase2/glb.json": "a1b81663ad2bb1d7c7ca7276db47e76ee015f50d6da97124148332e4642f9540",
+      "phase2/lod.json": "70fcb4244b931b54c8de37ba46c0150794c4ce0a8e16f117896d89678b7b4342"
+    }
+  },
+  {
+    "subject": "runtime",
+    "scope": "HOLD",
+    "release": {
+      "state": "HOLD_SAFETY"
+    },
+    "files": {
+      "proof/preflight.json": "7eebb700b00a0a4bd9d58ff76fe457ca8bfa963acf06c0f4e223735837183715"
+    }
+  }
+]

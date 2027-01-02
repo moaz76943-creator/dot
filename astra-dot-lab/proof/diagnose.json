@@ -1,0 +1,35 @@
+{
+  "reference": [
+    "b56fac01451b05cb0dfeb2bfd1854738c40c9a7ed9d75b416bdb1ca9e30e2686",
+    "7d30a7a476685d0baedd857766cee5c05eeafc50623456ed56657d70183affc1"
+  ],
+  "config": "x264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=13 lookahead_threads=2 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=abr mbtree=1 bitrate=1215 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=1397 vbv_bufsize=2065 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00",
+  "auto": {
+    "seconds": 18.56331814300006,
+    "sha": "19b837ceaef811aa00bc55ed33b9cd165b0fbae9e2fd4464bfba4cbe9b8a13be",
+    "streams": [
+      "b56fac01451b05cb0dfeb2bfd1854738c40c9a7ed9d75b416bdb1ca9e30e2686",
+      "57fbde0cc6936e4fa22f7c81649cf4ef8d4b36327d1193d4c0c680c6f75bc855"
+    ],
+    "config": "x264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=13 lookahead_threads=2 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=abr mbtree=1 bitrate=1215 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=1397 vbv_bufsize=2065 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00"
+  },
+  "ssim": "0.992624",
+  "one": {
+    "seconds": 39.68010615900005,
+    "sha": "87c48ccbf435079dc4fef69bdf8661f3000cfc3942c9884da15cece1515a15fc",
+    "streams": [
+      "b56fac01451b05cb0dfeb2bfd1854738c40c9a7ed9d75b416bdb1ca9e30e2686",
+      "5a105cd0a6251ccece76206d30416227eeb77a81db0e221124e34ba76ec91222"
+    ],
+    "config": "x264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=1 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=abr mbtree=1 bitrate=1215 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=1397 vbv_bufsize=2065 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00"
+  },
+  "two": {
+    "seconds": 37.56726346500011,
+    "sha": "87c48ccbf435079dc4fef69bdf8661f3000cfc3942c9884da15cece1515a15fc",
+    "streams": [
+      "b56fac01451b05cb0dfeb2bfd1854738c40c9a7ed9d75b416bdb1ca9e30e2686",
+      "5a105cd0a6251ccece76206d30416227eeb77a81db0e221124e34ba76ec91222"
+    ],
+    "config": "x264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=1 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=abr mbtree=1 bitrate=1215 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=1397 vbv_bufsize=2065 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00"
+  }
+}

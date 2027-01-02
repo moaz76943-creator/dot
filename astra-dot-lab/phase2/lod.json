@@ -1,0 +1,109 @@
+{
+  "levels": [
+    [
+      {
+        "radius": 24,
+        "segments": 16,
+        "triangles": 64,
+        "buffer_bytes": 792,
+        "worst_px": 0.46115327032247233,
+        "analytic_bound": 0.46115327032246967,
+        "transform_ms_300": 4.603473999850394
+      },
+      {
+        "radius": 24,
+        "segments": 8,
+        "triangles": 32,
+        "buffer_bytes": 408,
+        "worst_px": 1.8268912197291183,
+        "analytic_bound": 1.8268912197291183
+      }
+    ],
+    [
+      {
+        "radius": 72,
+        "segments": 24,
+        "triangles": 96,
+        "buffer_bytes": 1176,
+        "worst_px": 0.6159699810856525,
+        "analytic_bound": 0.6159699810856525,
+        "transform_ms_300": 4.0622760000132985
+      },
+      {
+        "radius": 72,
+        "segments": 8,
+        "triangles": 32,
+        "buffer_bytes": 408,
+        "worst_px": 5.480673659187355,
+        "analytic_bound": 5.480673659187355
+      }
+    ],
+    [
+      {
+        "radius": 140,
+        "segments": 32,
+        "triangles": 128,
+        "buffer_bytes": 1560,
+        "worst_px": 0.6741382658924455,
+        "analytic_bound": 0.67413826589243,
+        "transform_ms_300": 3.1621620000805706
+      },
+      {
+        "radius": 140,
+        "segments": 8,
+        "triangles": 32,
+        "buffer_bytes": 408,
+        "worst_px": 10.656865448419858,
+        "analytic_bound": 10.656865448419858
+      }
+    ],
+    [
+      {
+        "radius": 300,
+        "segments": 48,
+        "triangles": 192,
+        "buffer_bytes": 2328,
+        "worst_px": 0.6423230284189896,
+        "analytic_bound": 0.6423230284189563,
+        "transform_ms_300": 6.170655000005354
+      },
+      {
+        "radius": 300,
+        "segments": 8,
+        "triangles": 32,
+        "buffer_bytes": 408,
+        "worst_px": 22.83614024661398,
+        "analytic_bound": 22.83614024661398
+      }
+    ],
+    [
+      {
+        "radius": 500,
+        "segments": 64,
+        "triangles": 256,
+        "buffer_bytes": 3096,
+        "worst_px": 0.602271897413853,
+        "analytic_bound": 0.6022718974137975,
+        "transform_ms_300": 5.542617000173777
+      },
+      {
+        "radius": 500,
+        "segments": 8,
+        "triangles": 32,
+        "buffer_bytes": 408,
+        "worst_px": 38.06023374435663,
+        "analytic_bound": 38.06023374435663
+      }
+    ]
+  ],
+  "baseline": {
+    "radius": 500,
+    "segments": 192,
+    "triangles": 768,
+    "buffer_bytes": 9240,
+    "worst_px": 0.06693104521915405,
+    "analytic_bound": 0.06693104521909854,
+    "transform_ms_300": 20.270830000072237
+  },
+  "scope": "convex cylinder, orthographic end cap projection, 36 angles, no visual release"
+}

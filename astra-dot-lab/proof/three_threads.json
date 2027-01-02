@@ -1,0 +1,25 @@
+{
+  "reference": [
+    "b56fac01451b05cb0dfeb2bfd1854738c40c9a7ed9d75b416bdb1ca9e30e2686",
+    "7d30a7a476685d0baedd857766cee5c05eeafc50623456ed56657d70183affc1"
+  ],
+  "config": "x264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=13 lookahead_threads=2 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=abr mbtree=1 bitrate=1215 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=1397 vbv_bufsize=2065 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00",
+  "first": {
+    "seconds": 29.05573253600005,
+    "sha": "944f691dbba7232d6bfeb08a5f49f11b3c1a4dcaa65d9106416e99755a766b15",
+    "streams": [
+      "b56fac01451b05cb0dfeb2bfd1854738c40c9a7ed9d75b416bdb1ca9e30e2686",
+      "ae2f81dd8491144a9011c18f1eefde6d9608595bd6bbb3f0f5edc8d30ae1d542"
+    ],
+    "config": "x264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=3 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=abr mbtree=1 bitrate=1215 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=1397 vbv_bufsize=2065 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00"
+  },
+  "second": {
+    "seconds": 27.452410312999973,
+    "sha": "a3e2d16fa16f378dc725a3a3402647f8b5e3a4e569c514120f97ad33cd6ca3ac",
+    "streams": [
+      "b56fac01451b05cb0dfeb2bfd1854738c40c9a7ed9d75b416bdb1ca9e30e2686",
+      "e15fcf441810fbc337e00858d67d109dc0404297787bcd5999fbd3cfb0393450"
+    ],
+    "config": "x264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=3 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=abr mbtree=1 bitrate=1215 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=1397 vbv_bufsize=2065 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00"
+  }
+}

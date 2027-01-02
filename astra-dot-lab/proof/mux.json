@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "source_frames": 806,
+  "output_frames": 806,
+  "duration_s": 26.866666666666667,
+  "clock": "exact frames with bounded audio padding",
+  "seconds": 35.34846860800002,
+  "rss_kb": 828256,
+  "sha": "271eb69ba7ec3616419f037aa025fb138d62ff663ecd9b38b13d41d6a7ecd376",
+  "files": {
+    "engine/stage_recipe.py": "003c4df8b0ca66d7315b3daff433120ba3cf973253462398be0e7a76b5d00e23",
+    "engine/review_export.py": "2aa3595299451c2bc2519fa10c8b8ffb1f713797e28e90e6c5ffadc24b322a22",
+    "engine/segment_repair.py": "22df925aff8410aa1c5ca5af398f90e6a79402feb84c8ca7449b90a14e98bb3d",
+    "engine/mux_clock.py": "9c05f1d871d7ef55f5e9acd5c28aaf673b20eb02448ac3ec2afff36a36ee15e2",
+    "assets/fonts/Montserrat_700Bold.ttf": "7fa93d7daa5c2f881a6727229c211782de6b76008fbd6346b3d7664e8fc83f43",
+    "assets/fonts/OFL.txt": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+  },
+  "identical": true
+}

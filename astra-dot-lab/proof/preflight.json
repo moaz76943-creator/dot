@@ -1,0 +1,140 @@
+{
+  "stages": {
+    "raw": {
+      "files": {
+        "engine/stage_recipe.py": true,
+        "engine/review_export.py": true,
+        "engine/segment_repair.py": true,
+        "qa/preview_gate.py": true,
+        "qa/shared_decode.py": true,
+        "qa/scene_pulse.py": true,
+        "qa/motion_guard.py": true,
+        "qa/ssim_guard.py": true,
+        "qa/blank_frame_guard.py": true
+      },
+      "python": [
+        "3.12.16",
+        "3.12.16"
+      ],
+      "packages": {
+        "numpy": [
+          "2.3.5",
+          "2.6.0"
+        ],
+        "scipy": [
+          "1.17.0",
+          "1.17.0"
+        ]
+      },
+      "executables": {
+        "ffmpeg": true,
+        "ffprobe": true
+      }
+    },
+    "mux": {
+      "files": {
+        "engine/stage_recipe.py": true,
+        "engine/review_export.py": true,
+        "engine/segment_repair.py": true,
+        "engine/mux_clock.py": true,
+        "assets/fonts/Montserrat_700Bold.ttf": true,
+        "assets/fonts/OFL.txt": true
+      },
+      "python": [
+        "3.12.16",
+        "3.12.16"
+      ],
+      "packages": {},
+      "executables": {
+        "ffmpeg": true,
+        "ffprobe": true
+      }
+    },
+    "mobile": {
+      "files": {
+        "engine/stage_recipe.py": true,
+        "engine/review_export.py": true,
+        "engine/segment_repair.py": true,
+        "engine/mobile_review.py": true
+      },
+      "python": [
+        "3.12.16",
+        "3.12.16"
+      ],
+      "packages": {},
+      "executables": {
+        "ffmpeg": true,
+        "ffprobe": true
+      }
+    },
+    "verify": {
+      "files": {
+        "engine/stage_recipe.py": true,
+        "engine/review_export.py": true,
+        "engine/segment_repair.py": true,
+        "qa/blank_frame_guard.py": true,
+        "qa/review_asr.py": true,
+        "qa/hook_review_gate.py": true,
+        "engine/audio_builder.py": true,
+        "engine/batch.py": true,
+        "studio.py": true,
+        "qa/relevance_hook_gate.py": true,
+        "qa/visual_story_guard.py": true,
+        "engine/mobile_review.py": true
+      },
+      "python": [
+        "3.12.16",
+        "3.12.16"
+      ],
+      "packages": {
+        "numpy": [
+          "2.3.5",
+          "2.6.0"
+        ],
+        "faster-whisper": [
+          "MISSING",
+          "1.2.1"
+        ],
+        "ctranslate2": [
+          "MISSING",
+          "4.9.5"
+        ],
+        "tokenizers": [
+          "MISSING",
+          "0.23.3"
+        ],
+        "av": [
+          "MISSING",
+          "19.1.0"
+        ],
+        "onnxruntime": [
+          "MISSING",
+          "1.32.0"
+        ]
+      },
+      "executables": {
+        "ffmpeg": true,
+        "ffprobe": true
+      }
+    }
+  },
+  "owner": {
+    "duration_seconds": [
+      25,
+      30
+    ],
+    "caption_safe_x": [
+      80,
+      1000
+    ],
+    "caption_safe_y": [
+      1280,
+      1620
+    ],
+    "caption_font_size": 94,
+    "min_measured_oss_tools": 20,
+    "silence_threshold_db": -42
+  },
+  "chromium_backend": false,
+  "release": "HOLD"
+}

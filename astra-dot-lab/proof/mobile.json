@@ -1,0 +1,18 @@
+{
+  "source_sha256": "271eb69ba7ec3616419f037aa025fb138d62ff663ecd9b38b13d41d6a7ecd376",
+  "review_sha256": "3e36feeea1ec38aeb580ee65a12c2ed0fbfe35a3a6a71c2c89e9467fb791a697",
+  "size_bytes": 4247884,
+  "duration_s": 26.866667,
+  "review_only": true,
+  "width": 720,
+  "height": 1280,
+  "video_kbps": 1215,
+  "elapsed_s": 26.286378670999966,
+  "identical": false,
+  "audio": {
+    "I": -14.15,
+    "TP": -2.22,
+    "silence": 0.188,
+    "levels": true
+  }
+}
