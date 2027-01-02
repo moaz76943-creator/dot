@@ -408,6 +408,8 @@ CHECKS = (
           ("-m","unittest","-v","test_audio_reuse"), ("audio_reuse.py","test_audio_reuse.py"), isolated=True),
     Check("hook-visual-event-coverage", "integration/hook-motion-gate", "python",
           ("-m","unittest","-v","test_gate"), ("gate.py","test_gate.py","historical-negative.json"), isolated=True),
+    Check("photo-deform-math", "core/photo-deform-lab", "node",
+          ("--test","deform.test.mjs"), ("deform.mjs","deform.test.mjs")),
     Check("release-preflight", "integration/release-preflight", "python",
           ("-m","unittest","-v","test_release_preflight"),
           ("release_preflight.py","audit_clean.py","test_release_preflight.py")),

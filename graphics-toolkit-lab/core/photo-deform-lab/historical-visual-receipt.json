@@ -1,0 +1,80 @@
+{
+  "scope": "Historical private native previews from separate specific implementations, not from generalized module. No private images, videos, paths or raw source distributed. Not empirical product test, not full reel or production/release.",
+  "photo_compression": {
+    "video_sha256": "c60dfc3db1a781f0bfd26a95baa4b3a45e7ac1c12f8e912b7a373ab9ae7b787e",
+    "source_receipt_sha256": "d9156d94428b99db1fec30b593ad6de37892aa3d2b851df8f71e604a7c66c659",
+    "native": [
+      540,
+      960,
+      30,
+      60
+    ],
+    "silent": true,
+    "renderer_s": 4.07,
+    "height_px_threshold": [
+      244,
+      235,
+      156,
+      134
+    ],
+    "sample_frames": [
+      0,
+      1,
+      15,
+      59
+    ],
+    "bottom_y_px": 588,
+    "width_px_range": [
+      475,
+      477
+    ],
+    "valve_shift_y_px": 110,
+    "valve_patch_pearson": 0.97235,
+    "subject_mae": 3.679,
+    "background_mae": 0.00379,
+    "freeze_detected_at_s": 1.0,
+    "hold_reason": "intentional near-static finish; cut to fresh payoff before hold; no full reel"
+  },
+  "shelf_payoff": {
+    "video_sha256": "dc2ada0a24cdf616a4f78bf4f219f9162bf4e72879c78733241f52dfdf12887b",
+    "receipt_sha256": "c2de4a8422fe5eccaf9002cf1d86dff66820726cb37726f88ddda1a142ab66d5",
+    "native": [
+      540,
+      960,
+      30,
+      60
+    ],
+    "silent": true,
+    "renderer_s": 5.4,
+    "sample_bboxes": [
+      [
+        26,
+        170,
+        513,
+        422
+      ],
+      [
+        28,
+        284,
+        510,
+        422
+      ],
+      [
+        56,
+        283,
+        482,
+        404
+      ]
+    ],
+    "sample_frames": [
+      0,
+      8,
+      59
+    ],
+    "longest_low_motion_s": 0.233,
+    "freeze_event_at_0_3s": false,
+    "postcut_subject_mae": 1.032,
+    "background_mae": 0.00468,
+    "hold_reason": "subtle frontal depth cue; suitable brief illustrative payoff only; not standalone hook, no full reel or release"
+  }
+}

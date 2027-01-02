@@ -1,0 +1,18 @@
+✔ reject malformed dimensions, overlap, close boundaries, invalid compression, ripple, keys and null (2.990469ms)
+✔ exact identity at zero start and return; exact bottom anchoring, fixed width and top translation (2.489242ms)
+✔ protected rigid insert crossing a compressible band and uncompressed gap are exact translations (1.43091ms)
+✔ all shared boundaries are exact endpoints and continuous regardless of ripple (1.371599ms)
+✔ positive analytic Jacobian and numerical derivative over variable examples; roundtrip inverse (12.131331ms)
+✔ nonovershooting keyframe hold and return; increasing compression progress does not move points upward (102.979219ms)
+✔ batched grid exact endpoints and agreement, all tessellated triangles never fold (18.944268ms)
+✔ reject query outside source/mapped bounds, invalid time and malformed or oversized grid (0.753911ms)
+✔ empty compression profile remains identity through all envelope keyframes (0.395472ms)
+✔ sparse or inherited/accessor elements fail closed without invoking getters (0.649429ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 267.143929

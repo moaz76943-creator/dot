@@ -1,0 +1,39 @@
+{
+  "scope": "SYNTHETIC_PURE_GEOMETRY_GRID_ONLY",
+  "width": 1600,
+  "height": 1000,
+  "x_count": 59,
+  "y_count": 133,
+  "vertices": 7847,
+  "triangles": 15312,
+  "samples": 61,
+  "repeats": 6,
+  "max_coordinate_difference": 2.2737367544323206e-13,
+  "min_signed_double_triangle_area": 5.023942566424921,
+  "min_analytic_jacobian_bound": 0.2606194791635879,
+  "max_inverse_roundtrip_error": 5.684341886080801e-13,
+  "direct_point_mapping_ms": [
+    34.566573000000005,
+    34.250372999999996,
+    33.826863,
+    37.942120999999986,
+    38.60177700000003,
+    34.27712700000001
+  ],
+  "batched_grid_mapping_ms": [
+    5.995738000000017,
+    6.426456000000002,
+    6.3764679999999885,
+    5.974429999999984,
+    5.952470000000005,
+    5.751750999999956
+  ],
+  "direct_median_ms": 34.421850000000006,
+  "batched_median_ms": 5.9850840000000005,
+  "observed_ratio": 5.751272663842313,
+  "includes_profile_compile_per_frame": true,
+  "pure_geometry_only": true,
+  "texture_rendered": false,
+  "full_render_time_measured": false,
+  "production_ready": false
+}
