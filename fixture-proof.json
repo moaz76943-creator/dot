@@ -1,0 +1,53 @@
+{
+  "status": "SYNTHETIC_90S_CLOCK_REPAIR_VERIFIED",
+  "source_sha256": "de27cf415e5b531be048db87954d9af4a5d65ff9c6e11b777c6d408ee2a48a31",
+  "proxy_sha256": "4c1b6474871cc8e7db2175172aaae2ab1a33ec52f3ba50edb0b0247901fafcb1",
+  "output_files": {
+    "proxy-edit.mp4": {
+      "sha256": "8e53d2a4baf532fbf45e8efcc92314314a3ea8b738907aa349fa8a7dea35b7f2",
+      "bytes": 114842,
+      "clock": {
+        "frames": 1350,
+        "time_base": "1/15360",
+        "first_pts": 0,
+        "last_pts": 1381376,
+        "width": 160,
+        "height": 90,
+        "audio_streams": 0,
+        "rate": "15/1",
+        "duration_seconds_exact": "90",
+        "pts_sha256": "bd2d731e88271567da79d0c2891aa204703afa0f55608570d6bce0cac948571b"
+      },
+      "decoded_equal_frames": 1350,
+      "decoded_sequence_sha256": "f395b72d1978a93ad35e9e051641e0f73ba8a3124539b5cddc2f9237a779918a"
+    },
+    "restored.mp4": {
+      "sha256": "29ed0846ed5223baf19a8d9ae1ed34666ef39bac9f2fdac602ad4aa7abfed5ff",
+      "bytes": 151242,
+      "clock": {
+        "frames": 1350,
+        "time_base": "1/15360",
+        "first_pts": 0,
+        "last_pts": 1381376,
+        "width": 320,
+        "height": 180,
+        "audio_streams": 0,
+        "rate": "15/1",
+        "duration_seconds_exact": "90",
+        "pts_sha256": "bd2d731e88271567da79d0c2891aa204703afa0f55608570d6bce0cac948571b"
+      },
+      "decoded_equal_frames": 1350,
+      "decoded_sequence_sha256": "4b613e041505596404c8b6cf20b58f576098e484b9baa61079440072d708d91d"
+    }
+  },
+  "new_media_bytes": 266084,
+  "external_repair_seconds": {
+    "proxy-edit": 0.5251,
+    "restored": 1.075
+  },
+  "source_and_proxy_unchanged": true,
+  "production_ready": false,
+  "generic_laptop_qualified": false,
+  "published": false,
+  "license": "Original synthetic fixture CC0-1.0; no audio or third-party assets."
+}
