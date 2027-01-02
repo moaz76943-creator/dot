@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 28 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 30 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -324,3 +324,27 @@
 - القرار: EXISTING_BASELINE_UPGRADE_HOLD
 - المصادر الرسمية: [official source 1](https://github.com/opencv/opencv/releases/tag/5.1.0) · [official source 2](https://github.com/opencv/opencv/blob/5.1.0/LICENSE) · [official source 3](https://docs.opencv.org/4.13.0/dc/d6b/group__video__track.html) · [official source 4](https://github.com/opencv/opencv/wiki/OpenCV-5)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — شبكات الخامة والحركة المستقلة والقيود الفيزيائية
+
+مراجعة وثائق رسمية فقط، وليست تدقيق مصدر أو اختبار تشغيل. جميع المقارنات المقترحة مشروطة، ولا تثبيت أو تغيير محرك أو رندر. الرتب والنجوم من اللقطة المجمدة.
+
+<a id="juliangarnier-anime"></a>
+### juliangarnier/anime — #277 (76,844 stars)
+- المصدر والإصدار: master package lists 5.1.0; exact tag/commit not checked; existing factory requests v4, never assume v5 is drop-in.؛ MIT engine source; editor, sample assets, optional adapters and dependency closure separately reviewed.
+- الوظيفة: Absolute timeline seeking and value interpolation for independent part motion; numerical spring curves are useful for clips opening or returning to rest.
+- CPU والحدود: JavaScript interpolation suitable for CPU in principle, browser rasterization and full scene costs unknown. Seek can still fire synchronized callbacks; no side-effectful callbacks, no random or realtime clocks. Existing GSAP covers similar function; not a physics or realism guarantee.
+- اختبار مقترح غير منفذ: Proposed: 60-frame simple hinged lid, 10 shuffled seek indices, equal transforms per frame; compare existing GSAP wall p95/RSS, no dependency change unless speed and equivalence proven.
+- القرار: HOLD_KNOWN_COMPARATOR
+- المصادر الرسمية: [official source 1](https://github.com/juliangarnier/anime/blob/master/LICENSE.md) · [official source 2](https://github.com/juliangarnier/anime/blob/master/package.json) · [official source 3](https://animejs.com/documentation/timeline/timeline-methods/seek/)
+- الحالة: HOLD؛ صفر اختبار تشغيل جديد، لا درجة رقمية أو إثبات حق أو تكلفة استخدام كاملة.
+
+<a id="pixijs-pixijs"></a>
+### pixijs/pixijs — #569 (49,425 stars)
+- المصدر والإصدار: dev package lists 8.24.0, official 8.x mesh guide; commit/tag not pinned.؛ MIT repository source; demo textures, external 3D package and transcoders separately reviewed.
+- الوظيفة: 2D MeshSimple/MeshGeometry direct UV/vertex updates can deform a textured cutout while backdrop remains fixed; explicit buffers support frame-index driven updates.
+- CPU والحدود: WebGL/WebGPU documented; CPU software fallback, deterministic output and speed not established. Not equivalent to solid 3D or hidden-face reconstruction; texture stretch/foldover and alpha seams need checks. Do not adopt separate Pixi3D solely from this source; existing Three mesh can already implement same map.
+- اختبار مقترح غير منفذ: Proposed: original RGBA pouch patch 16x16 grid, fixed UV, anchored lower edge, 60 frames at 540x960, exact shuffled seek, positive triangle area and matte leakage outside ROI, compare native Three frame p95/RSS.
+- القرار: HOLD_KNOWN_COMPARATOR
+- المصادر الرسمية: [official source 1](https://github.com/pixijs/pixijs/blob/dev/LICENSE) · [official source 2](https://github.com/pixijs/pixijs/blob/dev/package.json) · [official source 3](https://pixijs.com/8.x/guides/components/scene-objects/mesh) · [official source 4](https://pixijs.download/v8.21.0/docs/scene.MeshSimple.html)
+- الحالة: HOLD؛ صفر اختبار تشغيل جديد، لا درجة رقمية أو إثبات حق أو تكلفة استخدام كاملة.
