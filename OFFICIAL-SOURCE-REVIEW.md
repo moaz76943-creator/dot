@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 18 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 21 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -203,4 +203,29 @@
 - الوظيفة والمقارنة: مشغل مراجعة مستقل لتجميد لقطة القطع وتقديم/رجوع إطار ومراجعة الصورة والصوت؛ ليس أداة معناها نجاح آلي. الوضع الافتراضي GPL2+، بناء LGPL منفصل مع خصائص معطلة؛ الإصدار يتطلب FFmpeg>=6.1 وlibplacebo>=7.387.0، GPU renderer/software path يتوقف على build/stack، فك تشفير CPU ممكن لكن جهاز اللابتوب غير مختبر. لا تثبيت أو تشغيل URL/playlist/scripts/auto config/IPCs، فقط ملف محلي معروف في بيئة مراجعة معتمدة. لا بديل ffprobe/OpenCV/QA. مفيد عند مراجعة حقيقية لا لإجراء صوري للمشاهد.
 - الإصدار والترخيص والمصادر: **v0.42.0**, 5 Nov, short commit b0841e8, [release](https://github.com/mpv-player/mpv/releases/tag/v0.42.0) · [copyright policy](https://github.com/mpv-player/mpv/blob/master/Copyright) · [manual](https://mpv.io/manual/stable/).
 - اختبار مقترح: A/B: clip سلبي synthetic ذو إطار خاطئ معروف عند قطع ومقطع صحيح، frame-step بصري مستقل مع إحداثيات native PTS من ffprobe. قارن اكتمال اكتشاف 2 anomalies وزمن المراجعة مقابل contact sheet/current review؛ لا قياس pixel equality من screenshots viewer بسبب scaling/color management. لا تضف إذا لديك نفس الوظيفة بمشغل قائم.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+## مراجعة وثائق إضافية — وظائف وسائط وتطوير محددة
+
+الإصدارات أدناه وسوم موثقة أو نسخة معلنة، وليست بصمات مصدر ثابتة. لا تشغيل أو تأهيل أو درجة جودة؛ الاختبارات المقترحة ليست نتائج.
+
+<a id="ggml-org-whisper-cpp"></a>
+### ggml-org/whisper.cpp — #470 (56,671 stars)
+- الوظيفة والمقارنة: Native C/C++ CPU transcription with quantized model and SIMD options; مستقل عن faster-whisper CTranslate2 من ناحية backend والنقل. قد يساعد مراجعة النص الفعلي على جهاز ضعيف، وليس TTS، ولا بديل ASS/word clock النهائي. المصدر يصف word-level timestamps بأنها experimental وrelease يصلح output wts؛ لا تشغيل script مولّد من التوقيت ولا model auto-download، استخدم أوزان مصادق على نسختها وحقوقها وإغلاقها فقط. CPU x86/ARM possible حسب build، لا ضمان سرعة الهاتف, no heavy run on phone. موجود في المكتبة المركزية، لا تثبيت إضافي قبل مقارنة.
+- الإصدار والترخيص والمصادر: **v1.9.6**, 23 Nov، short 96ec4d9، [release](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6) · [MIT at tag](https://github.com/ggml-org/whisper.cpp/blob/v1.9.6/LICENSE) · [official README](https://github.com/ggml-org/whisper.cpp).
+- اختبار مقترح: A/B: ثلاث voice-only clips أصلية من 10–25s تشمل decimal 12.5، pause قصير، نطق اصطلاحي؛ manual word boundaries مستقلة. قارن exact transcript strict normalization/WER، لكل token timing absolute error، عدد المفقود/المتداخل، نسبة ضمن 180ms وP95، cold/warm CPU/RSS مع faster-whisper existing. إذا تحسن وقت المعالجة وفشل التوقيت أو نقض decimal HOLD؛ لا ملء مفقود بالتخمين.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="evanw-esbuild"></a>
+### evanw/esbuild — #812 (40,416 stars)
+- الوظيفة والمقارنة: Fast CPU static JS bundling/import closure for portable visuals and reduced file-count overhead: deterministic source bundle evidence, not rendering time proof. Native binary platform-specific; upstream notes install fallback can invoke npm or HTTP registry; no implicit install or script. Fixed trusted original entrypoint/module sources only, pinned binary + actual dependency notices checked; exclude arbitrary plugin, serve/watch/url loader and dynamic import not accounted for. Metafile reveals dependency graph but is not authenticity signature. Current exact source locks stronger than bundle metadata; source files/receipts remain.
+- الإصدار والترخيص والمصادر: **v0.28.2**, 08 Aug (year not shown in excerpt)، short 609683d؛ [release](https://github.com/evanw/esbuild/releases/tag/v0.28.2) · [MIT at tag](https://github.com/evanw/esbuild/blob/v0.28.2/LICENSE.md) · [official API/metafile](https://esbuild.github.io/api/).
+- اختبار مقترح: A/B: use existing synthetic geometry source + one motion timeline module only, cold build twice in separate scratch dirs with disjoint private path roots; bundle hash and relative dependency set identical or explain metadata differences, reject external unresolved imports, source maps with host paths or actual render callback behavior change. Compare first frame and random-access frame seek 0/15/29 against existing source after separate render authorization; benchmark source prep cold/warm/RSS not actual MP4 throughput. If stable existing imports already efficient, no new build step.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+<a id="restic-restic"></a>
+### restic/restic — #886 (38,486 stars)
+- الوظيفة والمقارنة: Independent encrypted deduplicated local backup for recoverable source and small approved assets; version fixes restore ordering/path handling and ownership pitfalls, build Go>=1.26.10. Backup not production cache, cannot verify without restore. CPU+disk, heavy current local disk pressure; not run/initialize now, no secret/password creation, no remote S3/account/self-update, no forget/prune/mount. A local backup on same storage is not disaster immunity and does not replace Git/source proof. Only owner-selected separate storage and approved scopes. No phone background backup.
+- الإصدار والترخيص والمصادر: **v0.20.0**, 19 Nov 2026, short 9c88ff7؛ [release](https://github.com/restic/restic/releases/tag/v0.20.0) · [BSD2 at tag](https://github.com/restic/restic/blob/v0.20.0/LICENSE) · [local backup scope](https://github.com/restic/restic) · [check docs](https://github.com/restic/restic/blob/master/doc/man/restic-check.1) · [restore docs](https://github.com/restic/restic/blob/master/doc/050_restore.rst).
+- اختبار مقترح: A/B after approval: synthetic 8MB fixture, three versions with duplicates and one changed byte, isolated encrypted local store on intended other disk, restore each into empty fresh dir, compare entire explicit SHA256 manifest and file mode, read-data check, byte-usage/time vs tar snapshots. Reject if any missing/mismatched files; no delete original or actual secrets. No claim of current backup or storage capacity.
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
