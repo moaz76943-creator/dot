@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{recipe,inspectReceipt}from './receipt_contract.mjs';
+function fixture(){return{schema:'material-still-receipt-v1',sourceSha256:'a'.repeat(64),runtimeSha256:'b'.repeat(64),rows:recipe.variants.flatMap(variant=>recipe.frames.map((frame,i)=>({variant,frame,before:{ready:true,frame,revision:i+1},after:{ready:true,frame,revision:i+1},width:540,height:960,pngSha256:'c'.repeat(64),captureElapsedMs:20,sceneDrawElapsedMs:null,camera:{p:[1,2,3],target:[0,0,0],span:3},geometry:['rubber','steel','cap'].map((id,i)=>({id,position:[i,0,0],min:[-1,0,-1],max:[1,1,1],verts:50}))})))}}
+test('consistent declaration not independently verified',()=>{const r=inspectReceipt(fixture());assert.equal(r.frames,6);assert.equal(r.pixelHashesVerified,false);assert.equal(r.productionReady,false);});
+test('wrong frame/dimensions rejected',()=>{let f=fixture();f.rows[4].frame=14;assert.throws(()=>inspectReceipt(f));f=fixture();f.rows[0].width=1080;assert.throws(()=>inspectReceipt(f));});
+test('readiness and revision mismatch rejected',()=>{let f=fixture();f.rows[0].before.ready=false;assert.throws(()=>inspectReceipt(f));f=fixture();f.rows[0].after.revision=9;assert.throws(()=>inspectReceipt(f));});
+test('non-increasing per-variant revision rejected',()=>{let f=fixture();f.rows[1].before.revision=f.rows[1].after.revision=1;assert.throws(()=>inspectReceipt(f));});
+test('geometry and camera differ rejected',()=>{let f=fixture();f.rows[3].geometry[0].position[0]=.2;assert.throws(()=>inspectReceipt(f));f=fixture();f.rows[3].camera.span=4;assert.throws(()=>inspectReceipt(f));});
+test('missing digest or invalid timing rejected',()=>{let f=fixture();f.rows[0].pngSha256='unverified';assert.throws(()=>inspectReceipt(f));f=fixture();f.rows[0].sceneDrawElapsedMs=0;assert.throws(()=>inspectReceipt(f));});
+
+test('sparse geometry and vectors rejected',()=>{let f=fixture();delete f.rows[0].geometry[1];assert.throws(()=>inspectReceipt(f));f=fixture();delete f.rows[0].camera.p[1];assert.throws(()=>inspectReceipt(f));});
