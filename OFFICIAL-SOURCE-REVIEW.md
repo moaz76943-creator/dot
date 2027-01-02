@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 17 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 18 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -192,4 +192,15 @@
 - الوظيفة والمقارنة: Browser/Node portable WASM OCR for preview-side caption QA. Same underlying Tesseract recognition family, not improved recognition by default; native OCR already available. Docs say no PDF support and no core recognition changes. Only valuable if portable local UI needs independent OCR access without native install.
 - الإصدار والترخيص والمصادر: [v7.0.0](https://github.com/naptha/tesseract.js/releases/tag/v7.0.0), [Apache-2.0 repository](https://github.com/naptha/tesseract.js), WASM wrapper. Language packs, WASM binary, worker/local cache separate; verify each exact asset, do not auto-fetch from CDN.
 - اختبار مقترح: Same eight authorized caption crops including decimal punctuation, clipping, low contrast and small text against native Tesseract, compare exact words/CER and per-crop latency/RSS, deterministic worker reuse. No face/visual-semantic assessment; if native route suffices, no install.
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+## مراجعة وثائق إضافية — وظائف وسائط محددة
+
+الإصدارات أدناه وسوم موثقة أو نسخة معلنة، وليست بصمات مصدر ثابتة. لا تشغيل أو تأهيل أو درجة جودة؛ الاختبارات المقترحة ليست نتائج.
+
+<a id="mpv-player-mpv"></a>
+### mpv-player/mpv — #863 (38,950 stars)
+- الوظيفة والمقارنة: مشغل مراجعة مستقل لتجميد لقطة القطع وتقديم/رجوع إطار ومراجعة الصورة والصوت؛ ليس أداة معناها نجاح آلي. الوضع الافتراضي GPL2+، بناء LGPL منفصل مع خصائص معطلة؛ الإصدار يتطلب FFmpeg>=6.1 وlibplacebo>=7.387.0، GPU renderer/software path يتوقف على build/stack، فك تشفير CPU ممكن لكن جهاز اللابتوب غير مختبر. لا تثبيت أو تشغيل URL/playlist/scripts/auto config/IPCs، فقط ملف محلي معروف في بيئة مراجعة معتمدة. لا بديل ffprobe/OpenCV/QA. مفيد عند مراجعة حقيقية لا لإجراء صوري للمشاهد.
+- الإصدار والترخيص والمصادر: **v0.42.0**, 5 Nov, short commit b0841e8, [release](https://github.com/mpv-player/mpv/releases/tag/v0.42.0) · [copyright policy](https://github.com/mpv-player/mpv/blob/master/Copyright) · [manual](https://mpv.io/manual/stable/).
+- اختبار مقترح: A/B: clip سلبي synthetic ذو إطار خاطئ معروف عند قطع ومقطع صحيح، frame-step بصري مستقل مع إحداثيات native PTS من ffprobe. قارن اكتمال اكتشاف 2 anomalies وزمن المراجعة مقابل contact sheet/current review؛ لا قياس pixel equality من screenshots viewer بسبب scaling/color management. لا تضف إذا لديك نفس الوظيفة بمشغل قائم.
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
