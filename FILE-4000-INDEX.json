@@ -1,0 +1,41 @@
+{
+  "title_ar": "ملف الأربعة آلاف",
+  "snapshot_date": "2027-01-02",
+  "source": "https://docs.github.com/en/rest/search/search",
+  "scope": "Additional 4000 unique public repositories following the first catalog; mutable snapshot, observed continuation, not an atomic universal rank.",
+  "rank_start": 1001,
+  "rank_end": 5000,
+  "count": 4000,
+  "combined_unique_count": 5000,
+  "dispositions": {
+    "CONDITIONAL_CANDIDATE": 750,
+    "CONDITIONAL_STANDALONE_CANDIDATE": 110,
+    "DEFER": 2492,
+    "HOLD": 587,
+    "KNOWN_REVIEW_ONLY": 61
+  },
+  "actual_verified_free_use_count": 0,
+  "focused_official_docs_reviewed": 0,
+  "data_files": [
+    {
+      "path": "data/repos-1001-2000.json",
+      "rows": 1000,
+      "sha256": "bc8da8c5c63e2574a1590d115225c594fdb2cfd5cb9cda44a47fbb07a039232f"
+    },
+    {
+      "path": "data/repos-2001-3000.json",
+      "rows": 1000,
+      "sha256": "d24e901cd3f783550a069df104c7f8f83d3c1b5f8229d268f99beda3b582f1ee"
+    },
+    {
+      "path": "data/repos-3001-4000.json",
+      "rows": 1000,
+      "sha256": "c7a8b93dee3677e6091f0232093a2d1cb0ffe95734e580743f845e00fb699051"
+    },
+    {
+      "path": "data/repos-4001-5000.json",
+      "rows": 1000,
+      "sha256": "746bd45b910edd3df30b2054d3cab90ae642faeba712dcdd9d39d1025cc681f0"
+    }
+  ]
+}
