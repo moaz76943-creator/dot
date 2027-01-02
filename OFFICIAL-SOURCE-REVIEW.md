@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 59 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 63 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -530,4 +530,48 @@
 - اختبار مقترح غير منفذ: برنامج C++ اصطناعي صغير يعيّن منطقتين ثابتتي التكرار: decode/cache. قارِن median/p95 مع timer بلا instrumentation، واختبر overhead <=5% هدف مقترح ووجود zone counts؛ لا دمج إذا لم يفسر اختناقاً جديداً.
 - القرار: P2/HOLD: فقط إذا أثبت profiler الحالي اختناقاً native، لا إضافة مكررة.
 - المصادر الرسمية: [official source 1](https://github.com/wolfpld/tracy/releases/tag/v0.15.1) · [official source 2](https://github.com/wolfpld/tracy/blob/v0.15.1/LICENSE) · [official source 3](https://github.com/wolfpld/tracy/blob/v0.15.1/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — تركيب الطبقات، معاينة التخطيط والدفاع الإضافي
+
+هذه مراجعة الوثائق فقط؛ جميع الأدوات الجديدة HOLD حتى اختبار معزول مستقل، بلا تثبيت أو تشغيل أو درجة رقمية.
+
+<a id="fabricjs-fabric-js"></a>
+### fabricjs/fabric.js — #1240 (31,607 stars)
+- المصدر والإصدار: 7.4.0 (tag v740)؛ MIT exact root tag.
+- الوظيفة: بديل لـKonva للـ object-oriented Canvas؛ مفيد خصوصاً لمحرر لقطة قابل لتعديل وضع الطبقة وclipPath، وتبادل SVG/Canvas ومراجعة transform على شكل منظم. لا حاجة لمحرك مشهد إنتاج جديد.
+- الحدود: Canvas/browser، Node backend وميزات WebGL/filter تحتاج فحصاً مستقلاً. لا API اشتراك للمكتبة؛ لا تحميل SVG/JSON غير موثوق أو صور من URL، ولا اعتبار الوثائق القديمة clipPath عقد 7.4 قبل اختبار. File serialization لا يثبت أن الصورة أو الحقوق أو renderer محفوظين كاملين.
+- اختبار مقترح غير منفذ: نفس 60 إطاراً synthetic masks في Konva + fixture roundtrip لثلاث طبقات local ثابتة؛ اعمل تعديل x/y/scale وقناع واحد، serialize/restore، افحص bounding boxes/alpha hash والعودة إلى arbitrary frame. قِس وقت إعادة البناء مقابل JSON العقد الموجود.
+- القرار: P2 بديل، إذا كان التحرير التفاعلي/roundtrip أهم من تسريع الرندر، لا استخدام إضافي في اللقطات الافتراضية.
+- المصادر الرسمية: [official source 1](https://github.com/fabricjs/fabric.js/releases/tag/v740) · [official source 2](https://github.com/fabricjs/fabric.js/blob/v740/LICENSE) · [official source 3](https://github.com/fabricjs/fabric.js/blob/v740/README.md) · [official source 4](https://www.fabricjs.com/docs/old-docs/clippath-part1/)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="cure53-dompurify"></a>
+### cure53/DOMPurify — #2894 (17,621 stars)
+- المصدر والإصدار: 3.5.3؛ Apache-2.0 root tag LICENSE verified; exact package alternatives/dependencies separate.
+- الوظيفة: دفاع إضافي عند تقييم mask SVG/HTML محلي أصلي؛ يزيل markup غير آمن، لا يحل مشكلة clipPath geometry ولا يجيز مصدر غير موثوق. مهم إذا تبادلنا masks كثيرة في Fabric/Konva، ليس أداة إنتاج بصري.
+- الحدود: محلي browser DOM أو Node حديث مع jsdom حديث مثبت؛ README يحذر من DOM قديم/غير مدعوم والتعديل بعد التنظيف وclosed shadow roots، ويسمح CSS افتراضياً. لا نعتبر DOMPurify وحده boundary أو إذناً لقراءة مصادر مرفوضة أو تحميل SVG خارجي، لا network/file reference؛ تحقق strict schema وbounded allowlist مستقلاً. لا رسوم API.
+- اختبار مقترح غير منفذ: 8 أشكال SVG اصطناعية فقط، أربعة masks صالحين وأربع مدخلات تحتوي عناصر/attributes ممنوعة/مصدر خارجي وهمي. نفحص إزالة/رفض المتوقع، حفظ alpha/geometry للمسموح، idempotence وبقاء zero-network policy. لا تنفيذ markup أو اختبار exploit خارج fixture، ولا إعلان safe لمجرد sanitization.
+- القرار: P2/HOLD دفاع إضافي بعد تحقق parser/DOM version وسياق sandbox؛ الأهم الآن عدم إدخال markup غير موثوق أساساً.
+- المصادر الرسمية: [official source 1](https://github.com/cure53/DOMPurify/releases/tag/3.5.3) · [official source 2](https://github.com/cure53/DOMPurify/blob/3.5.3/LICENSE) · [official source 3](https://github.com/cure53/DOMPurify/blob/3.5.3/README.md)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="konvajs-konva"></a>
+### konvajs/konva — #3393 (15,615 stars)
+- المصدر والإصدار: 10.14.0؛ MIT exact root tag (catalog NOASSERTION).
+- الوظيفة: مرشح 1: تركيب عناصر صور rigid layers ذات alpha، قص group عبر clipFunc، transforms/caching/scene graph وتصدير اللقطة. استخدام واحد فعلي: إزاحة صورتين متطابقتي الأبعاد في انتقال مع قناع يمنع ghost وتسرب الحواف، من دون مدّ الصورة أو تحويلها إلى مجسم وهمي.
+- الحدود: Canvas 2D في المتصفح، headless Node يحتاج backend مستقل canvas/skia-canvas/@napi-rs/canvas. لا اشتراك أو license key للمكتبة؛ منتج Polotno منفصل. اختبر CPU فقط في المتصفح المثبت الحالي؛ لا تثبيت backends ولا استخدام wall-clock animations/random demos أو callback من JSON. ليس renderer 3D ولا ضمان headless أسرع.
+- اختبار مقترح غير منفذ: 60 إطاراً اصطناعياً 540×960 بخلفية checkerboard وطبقتي cutout opaque/alpha وصندوق clip لقطة 0..59. استخدم إحداثيات frame ثابتة وseek عشوائي، اختبر تكرار pixel digest عند العودة لنفس frame، موضع mask ±1px، عدم تسرب الخارج/ghost، قارن زمن p50/p95 وذاكرة مع Canvas2D/Givemotion الحالي بنفس الجهاز. هدف مشروط: تحسن 15% زمن أو جودة حواف مثبتة مع عدم regression.
+- القرار: أول A/B مرشح، لكن لا دمج إن لم يتفوق؛ اختر Konva أو Fabric فقط، لا كليهما.
+- المصادر الرسمية: [official source 1](https://github.com/konvajs/konva/releases/tag/10.14.0) · [official source 2](https://github.com/konvajs/konva/blob/10.14.0/LICENSE) · [official source 3](https://github.com/konvajs/konva/blob/10.14.0/README.md) · [official source 4](https://konvajs.org/docs/clipping/Clipping_Function.html)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="vercel-satori"></a>
+### vercel/satori — #3813 (14,349 stars)
+- المصدر والإصدار: 0.67.2؛ MPL-2.0 exact tagged LICENSE; third-party components/font licenses separately.
+- الوظيفة: تحويل تركيب JSX/CSS محدود إلى SVG لإثبات تخطيط بطاقة معلومات أو lower-third مستقل قبل الرندر، وليس استبدال captions libass أو واجهة التطبيق. قد يكشف قص النص مبكراً في preview ثابت.
+- الحدود: Node/browser، font bytes محلية صريحة؛ المستند يوثق HarfBuzz وتشكيل عربي وقيود bidi/inline/أقواس، variable fonts تظهر default instance. MPL ملفي؛ لا خدمة Vercel لازمة للوظيفة المحلية ولا استضافة. تحتاج rasterizer مستقل لقياس pixel. لا افتراض تطابق CSS/Chromium.
+- اختبار مقترح غير منفذ: 6 بطاقات اختبار اصطناعية تشمل 1/2-line English 94px، decimal، سطر طويل، وArabic RTL للتوثيق المستقبلي فقط. rasterize بأداة ثابتة محلية لاحقاً؛ قارن bounding box وclipping والنص مع Chromium/libass المرجعي. ارفض اختلافات القياس >2px أو فقد glyph؛ لا تغيير الكابشن الفعلي حتى proof متوافق.
+- القرار: P2/HOLD لمعاينة ثابتة فقط إذا خفض وقت اكتشاف قص النص؛ لا وضع عربي بالقناة الإنجليزية، لا استبدال libass.
+- المصادر الرسمية: [official source 1](https://github.com/vercel/satori/releases/tag/0.67.2) · [official source 2](https://github.com/vercel/satori/blob/0.67.2/LICENSE) · [official source 3](https://github.com/vercel/satori/blob/0.67.2/README.md)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
