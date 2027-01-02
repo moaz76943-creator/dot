@@ -1,0 +1,12 @@
+{
+  "status": "LAB_REVIEW_ONLY",
+  "files": {
+    ".gitignore": "ddff88214e847ad6132a0303b3e1ed310c63fc246e39e04e85edb0d57d503b76",
+    "README.md": "2093ac5bb4b498f459d9d4cf6fc23f16630454853fae37a08d8e2f2cf425ac61",
+    "state-continuity.mjs": "95682397b01ef437a39b5d6160793f1c3455b6291258f25f9be4af998d2fa00f",
+    "state-continuity.test.mjs": "eb3ddd6f1b45bb5ac047a7012972e2340cb09fe82639e8776ef6e7bdfad0c8ee"
+  },
+  "excluded": [
+    "private-local/"
+  ]
+}
