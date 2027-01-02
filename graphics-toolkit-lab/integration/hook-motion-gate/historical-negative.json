@@ -1,0 +1,80 @@
+{
+  "scope": "Historical actual local decoded media review, conservative intervals. Only the actual movement inspected gets credit. Assets not redistributed. Not a semantic measurement or independent quality score.",
+  "cases": {
+    "rejected_window_review": {
+      "review": {
+        "sha256": "cd6a129f1935e2068d15c09ffc4b61f0209c8d64995f305dfe6613da73b778df",
+        "frames": 842,
+        "fps": 30,
+        "complete_review": true,
+        "topic_useful": true,
+        "hook_understandable_without_audio": false,
+        "owner_rejected": true,
+        "events": [
+          {
+            "role": "exposed_surface_wipe",
+            "start": 180,
+            "end": 309,
+            "kind": "physical_state_change",
+            "decoded_review": true,
+            "specific_visual_change": true,
+            "evidence_sha256": "e89668795e4bc165d87dd565a94802427e8c76a7694b34c6b2966755c9ee07d2",
+            "hook_payoff": false
+          }
+        ]
+      },
+      "result": {
+        "status": "HOLD",
+        "issues": [
+          "causal_action_gap_over_three_seconds",
+          "insufficient_distinct_causal_events",
+          "no_verified_visual_payoff_by_two_seconds",
+          "owner_rejected",
+          "topic_or_visual_hook_unverified"
+        ],
+        "verified_roles": [
+          "exposed_surface_wipe"
+        ],
+        "longest_unexplained_gap_frames": 533,
+        "longest_unexplained_gap_s": 17.766666666666666,
+        "scope": "Declared, independently reviewed event coverage only; no automatic semantic, virality, or release approval."
+      }
+    },
+    "particle_motion_preview": {
+      "review": {
+        "sha256": "65c8eb6e9989784eda2da5fd461c4bef9032735e8e6bc64872ce68bab928df5d",
+        "frames": 60,
+        "fps": 30,
+        "complete_review": false,
+        "topic_useful": true,
+        "hook_understandable_without_audio": false,
+        "events": [
+          {
+            "role": "nearby_particle_moves",
+            "start": 0,
+            "end": 60,
+            "kind": "physical_motion",
+            "decoded_review": true,
+            "specific_visual_change": true,
+            "evidence_sha256": "f57e9759cea112aecc34a0c118586551c9260eefb3b2a9ddc5a44bc634a090f0",
+            "hook_payoff": false
+          }
+        ]
+      },
+      "result": {
+        "status": "HOLD",
+        "issues": [
+          "complete_render_not_reviewed",
+          "no_verified_visual_payoff_by_two_seconds",
+          "topic_or_visual_hook_unverified"
+        ],
+        "verified_roles": [
+          "nearby_particle_moves"
+        ],
+        "longest_unexplained_gap_frames": 0,
+        "longest_unexplained_gap_s": 0.0,
+        "scope": "Declared, independently reviewed event coverage only; no automatic semantic, virality, or release approval."
+      }
+    }
+  }
+}

@@ -406,6 +406,8 @@ CHECKS = (
           ("-m","unittest","-v","test_host_sample"), ("host_sample.py","test_host_sample.py"), isolated=True),
     Check("audio-reuse-synthetic", "performance/audio-reuse-lab", "python",
           ("-m","unittest","-v","test_audio_reuse"), ("audio_reuse.py","test_audio_reuse.py"), isolated=True),
+    Check("hook-visual-event-coverage", "integration/hook-motion-gate", "python",
+          ("-m","unittest","-v","test_gate"), ("gate.py","test_gate.py","historical-negative.json"), isolated=True),
     Check("release-preflight", "integration/release-preflight", "python",
           ("-m","unittest","-v","test_release_preflight"),
           ("release_preflight.py","audit_clean.py","test_release_preflight.py")),
