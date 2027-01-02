@@ -1,0 +1,23 @@
+# Optional sampled motion rehearsal
+Original bounded local NumPy diagnostic for short visual rehearsals and declared cut clocks, before expensive complete rendering. Existing planned information-beat checks inspect declarations; endpoint recurrence diagnosis examines a flagged similarity window. This tool answers a different question: how much sampled motion exists **within each shot**, how long sampled quiet streaks remain, and whether observed cut boundaries follow quiet interiors. The existing actual decoded pulse, motion, SSIM and other QA gates remain unchanged and authoritative. No status clears a warning, authorizes render, or certifies creative quality.
+
+## Input and measurement
+Supply actual decoded grayscale uint8 samples shaped N x H x W, exact integer absolute native-30 frame indices, a list of contiguous half-open shot ranges containing the observed window, and cadence native30 or sampled10. Native30 requires consecutive indices; sampled10 requires every third frame, no interpolation. Max observed span 360 native frames, bounded array elements, exact 9:16 supported dimensions 54x96, 108x192, 270x480, or 540x960. Each shot has id, start, end and optional declared subject rectangle ROI (integer pixel-edge x0,y0,x1,y1 in supplied array). A missing ROI is UNKNOWN, not stationary. Declare subject ROIs before evaluating; avoid captions, unrelated background movement and overlays. This module cannot check whether the input really came from a decoder or native renderer. Caller must verify original clocks and source identity.
+
+The comparable diagnostic uses a common 3-frame/0.1-second lag and explicit sampling phase, including when full native input is available. Whole-frame area-averaged 54x96 luma absolute difference is reported with active-ratio, median and longest/tail quiet runs. The quiet threshold of 1 code-value and burst threshold of 20 match the scale of the existing broad motion diagnostic, but integer-area scaling and sampling phase can differ from FFmpeg; do not compare numbers as if equivalent unless input phase/scaling match. The optional subject ROI reports its own sampled mean difference and fraction of changed pixels (synthetic local support: MAD at least 1, at least 1.5 percent of pixels changing by at least 8 codes). These are advisory, not verified human-perception thresholds. Local motion can coexist with low global motion, or vice versa; camera/light/overlay changes may alter metrics and are not semantic object motion. No camera-registration or object recognition is performed.
+
+A pair crossing one declared cut can flag OBSERVED_QUIET_TO_BURST_RISK when at least three preceding observed within-shot pairs were quiet and the cross-cut difference is at least 20. This describes the pre-cut visual rhythm; an intended hard cut is not automatically proof of good motion or evidence of dropped frames. Multiple crossed boundaries, unobserved boundaries or insufficient preceding samples are explicitly UNKNOWN. Every shot reports sampled coverage versus expected phase coverage; FULL_NATIVE_INPUT means the supplied indices cover that shot, not that the analysis measured every frame pair. Short rehearsals cannot prove unseen sections, full render cadence, semantic change, continuity or visual quality.
+
+## Rehearsal practice
+Choose representative native samples around a planned action and especially the final portion of a shot before a hard cut. Include enough samples on each side of a cut to observe the actual quiet-to-burst sequence; an isolated still cannot measure movement. When a hero region changes but global motion is weak, inspect whether the action is visible at phone scale. When both are quiet for a long stretch, redesign an actual visual event or visible result, not just add zoom, flashing, excessive camera motion or an arbitrary transition. A lingering nearly static shot may be artistically deliberate, but must still face actual review and unchanged production rules.
+
+## Synthetic example
+
+    from test_motion_rehearsal import fixture, shot
+    from motion_rehearsal import inspect
+    frames = fixture()
+    frames[15:] = 150
+    report = inspect(frames, list(range(30)),
+                     [shot('A',0,15), shot('B',15,30)], cadence='native30')
+
+Run python -B -m unittest -v test_motion_rehearsal.py for wholly synthetic static/moving samples, quiet-to-burst, locally moving/global quiet, global moving/local quiet, full/sampled common-phase consistency, partial/multiple-boundary/insufficient coverage, malformed clocks and ROI inputs. No source footage, private production paths, source hashes, local audit results, real per-shot measurements or release approvals are distributed.
