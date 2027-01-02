@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 87 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 89 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -848,3 +848,18 @@ Function: independent CTC acoustic posterior extraction and text/audio segmentat
 Qualification: authorized fixed English CTC artifact only, verify license/hash, dependency/serialization hygiene, CPU offline execution and exact feature stride/offset; compare raw posterior and path on separate annotated examples incl short imperatives and decimal expansions, negative silence, omitted and confusable words, repeated words, score calibration; never credit inserted/blank/interpolated spans. Independent transcript, verified annotations and unchanged 180 ms timing agreement. Measure memory/time and compare against current known-transcript diagnostic; no production admission from documentation.
 Arabic: استخراج احتمالات صوتية ومحاذاة CTC مستقلة؛ الثقة ليست ضماناً للتوقيت، ويلزم اختبار نموذج إنجليزي مرخص وCPU منفصل قبل الاستعمال.
 
+
+## مراجعة وثائق إضافية — المحاكاة الفيزيائية وتدقيق الحركة البصرية
+
+مراجعة وثائق رسمية فقط؛ لا اختبار فعلي ولا اعتماد. الرتب والنجوم من اللقطة المجمدة.
+
+<a id="genesis-embodied-ai-genesis-world"></a>
+### Genesis-Embodied-AI/genesis-world — #1312 · 30,610 stars
+Official main source (exact release/commit unresolved): https://github.com/Genesis-Embodied-AI/genesis-world/blob/main/README.md ; https://github.com/Genesis-Embodied-AI/genesis-world/blob/main/LICENSE ; https://github.com/Genesis-Embodied-AI/genesis-world/blob/main/genesis/engine/solvers/rigid/rigid_solver.py
+Source Apache-2.0; separate compiler, renderer/plugins, dependencies and assets terms need review. Main README identifies multi-physics Rigid/FEM/MPM/PBD/SPH and native x86/ARM64 compiler targets, solver source includes CPU path. Role: optional reference for non-weapon benign textile fold/granular settling, to precompute visible motion tracks while retaining current renderer. This is not proven CPU-only for all solvers/renderer and no claim of laptop cost or deterministic output; expensive JIT/toolchain and memory, separate Nyx/other plugin closure requires review. Do not touch robotics, agent-learning, risky tasks or examples. Proposed benchmark only after exact pin and lawful resource admission: tiny passive folded cloth patch under gravity on a flat tray, fixed uniform mesh/material and no bots; 60 observation poses; compare explicit penetration limits, stable rest, frame-order replay and cost vs manual/simple analytic deform. If CPU build/required solver unsupported or not faster, retain existing. HOLD_HEAVY_DEPENDENCIES.
+
+<a id="pytorch-vision"></a>
+### pytorch/vision — #2786 · 18,095 stars
+Exact v0.29.0 BSD-3-Clause code license: https://github.com/pytorch/vision/blob/v0.29.0/LICENSE ; https://github.com/pytorch/vision/releases/tag/v0.29.0
+Official documented model: https://docs.pytorch.org/vision/stable/models/raft.html ; https://docs.pytorch.org/vision/stable/auto_examples/others/plot_optical_flow.html
+Role: optional dense optical-flow crosscheck for moving object relative to background, to address camera-only false positives. RAFT returns multi-iteration flow predictions; not a test of semantic motion by itself. Official example supports CPU but skips inference on its non-GPU machine due excessive time, so low priority for ordinary laptop. Model/pretrained weights and training rights separate; no model loaded. Exact chosen weights, torch/native CPU dependencies and terms unqualified. Candidate benchmark: independently labeled native test crop pairs (static, camera pan, local hinge rotation, occlusion, cut, caption-only), compare existing local-motion advisory and independent transform/pixel witness, camera registration/control mask fixed, positive support required, reject uncertain tracks rather than filling. Record precision/recall on held-out pairs, CPU p95/time/RSS; no threshold relaxation, no full-frame 1080 inference until evidence. HOLD_MODEL_RIGHTS_CPU_COST.
