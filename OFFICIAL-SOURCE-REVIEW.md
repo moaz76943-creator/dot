@@ -1,4 +1,4 @@
-# مراجعة المصادر الرسمية — 25 أداة من الألف + مراجعة إصدار مستقلة
+# مراجعة المصادر الرسمية — 26 أداة من الألف + مراجعة إصدار مستقلة
 
 هذه معلومات من وثائق عامة؛ ليست تأهيلاً شاملاً للتشغيل أو تدقيق جميع التبعيات والأوزان. الإشارات القصيرة ليست بصمة commit كاملة. لا يوجد تقييم جودة رقمي هنا. توجد نتيجتان محدودتان لاختبار اصطناعي محلي مستقل، موضحتان في الخاتمة.
 
@@ -280,4 +280,18 @@
 - اختبار مقترح غير منفذ: لاحقاً فقط: ملف MP4 اصطناعي 45 ثانية منخفض الدقة، 3 chapters + transcript VTT (أحدها decimal)، جرّب local browser ملف مرجعي وشاشة 360px. التنقل 5 أوقات محددة يجب أن يعود للفصل الصحيح ±0.15s هدف مقترح؛ تبديل captions والتفاعل بالكيبورد دون ازدواجية النص، لا شبكة، source hash لا يتغير. قارن native HTML video ووقت الوصول للنقطة؛ إن لم يعط فائدة، ابق native.
 - القرار: P1 future-only لا عمل في مصنع طويل الآن. استخدام مشغل واحد للمراجعة لا بديل FFmpeg/libass ولا ثقة جودة نهائية.
 - المصادر الرسمية: [official source 1](https://github.com/videojs/video.js/releases/tag/video.js@10.10.0) · [official source 2](https://github.com/videojs/video.js/blob/video.js@10.10.0/LICENSE) · [official source 3](https://github.com/videojs/video.js/blob/video.js@10.10.0/README.md) · [official source 4](https://videojs.org/docs/framework/html/reference/api/feature-text-tracks)
+- الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+## مراجعة وثائق إضافية — المواد والواقعية البصرية: مراجع PBR وهندسة وتلوين
+
+هذه مراجعة الوثائق فقط؛ مراجعة مرجع Three.js الموجود ومراجع مشروطة أخرى؛ لا ادعاء تشغيل جديد أو اعتماد أو درجة رقمية، وكل اختبار جديد HOLD حتى تجربة مستقلة.
+
+<a id="mrdoob-three-js"></a>
+### mrdoob/three.js — #110 (123,878 stars)
+- المصدر والإصدار: r184 / 0.184.0 (existing local source pin d6477d8bdad6a6c815455de5c5697d9ef9a49b5f; not a new install)؛ MIT exact tag; env maps, textures, example mesh, fonts separate.
+- الوظيفة: أفضل قرار فوري معرفي هو إصلاح baseline الحالي، لا استبدال Three. MeshStandardMaterial يحكم roughness/metalness/normal/env reflection. MeshPhysicalMaterial يحتوي خصائص إضافية بتكلفة rendering؛ استخدمها فقط إذا تحتاج glass/transmission أو clearcoat. حجم highlight وبيئة الانعكاس ومقياس bevel والظل المتصل بالأرض عوامل تشخيص toy/plastic، وليست كل مادة metalness=1.
+- الحدود: المحرك الموجود يستخدم WebGL وبيئة CPU software rendering المثبتة في المشروع، ليس ضمان أن كل feature أو HDR جديد مناسب. لا تنزيل. اللون sRGB للخرائط اللونية وبيانات roughness/normal ليست sRGB؛ راجع color management وtone mapping ثابتاً. لا sample textures أو HDR خارج provenance. لا زمن أو تحسين جديد مقاس، لا تغيير engine.
+- اختبار مقترح غير منفذ: مشهد اصطناعي ثابت لا ريلز (سطح مطفي، معدن، زجاج إن لزم، أشكال هندسية bevel بنفس الحجم، shadow contact). A baseline/B material response فقط مع نفس إضاءة/كاميرا/exposure. قارن highlight width/edge contrast/alpha/ground-contact وأربع عينات roughness monotonic، frame time/RSS، وتحكيم بصري أعمى محايد؛ رفض sheen بلا سبب أو عكس roughness، ثم اختبر B مع إضاءة ثانية لقياس الثبات.
+- القرار: P0 تثبيت مبادئ ضمن الموجود مرجعياً، لا أداة إضافية. هذه أول مراجعة focused في الكاتالوج فقط؛ المصدر مستخدم سابقاً. لا ادعاء ناتج جديد.
+- المصادر الرسمية: [official source 1](https://github.com/mrdoob/three.js/releases/tag/r184) · [official source 2](https://github.com/mrdoob/three.js/blob/r184/LICENSE) · [official source 3](https://github.com/mrdoob/three.js/blob/r184/src/materials/MeshStandardMaterial.js) · [official source 4](https://github.com/mrdoob/three.js/blob/r184/src/materials/MeshPhysicalMaterial.js) · [official source 5](https://threejs.org/manual/en/color-management.html)
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
