@@ -1,4 +1,4 @@
-# مراجعة الوثائق الرسمية — 49 أداة من الأربعة آلاف
+# مراجعة الوثائق الرسمية — 55 أداة من الأربعة آلاف
 
 هذه مراجعة مصادر عامة للوظيفة والإصدار والترخيص المعلن، لا تدقيق شامل للمصدر أو التبعيات أو تشغيل. جميع الأدوات هنا HOLD حتى يتحقق دور محدد واختبار ملاءمة وحقوق الاستخدام. المقارنات المعروفة لا تُحسب أدوات جديدة. لا نتائج جودة رقمية.
 
@@ -429,3 +429,61 @@
 - الإصدار والترخيص والمصادر: **3.68.0**, 25 Dec، short 27b2d7f، [immutable release](https://github.com/treeverse/dvc/releases/tag/3.68.0) · [Apache2 at tag](https://github.com/treeverse/dvc/blob/3.68.0/LICENSE) · [cache behavior docs](https://github.com/treeverse/dvc.org/blob/main/content/docs/user-guide/upgrade.md) · [hook caution official](https://github.com/treeverse/dvc.org/blob/main/content/docs/command-reference/install.md).
 - اختبار مقترح: A/B on synthetic single-writer local fixture only, 2 version dirs with common bytes and changed file, intentionally missing cache blob handled as HOLD, recover into new scratch path not active directory; compare exact SHA256/mode manifests even if internal DVC hash differs, verify no public/private source leakage, actual additional storage/time vs existing CAS. If no improvement, deprioritize. Do not execute workflow YAML or restore over original; no remote.
 - الحالة: HOLD؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل.
+
+## مراجعة وثائق إضافية — التحرير والتصدير والتشخيص والاستعادة
+
+هذه الستة مراجعات وثائق رسمية فقط؛ لم تتضمن تثبيتاً أو اختباراً أو إصداراً مثبتاً بعد. جميعها HOLD حتى اختبار مستقل.
+
+<a id="openfilm-openfilm"></a>
+### openfilm/openfilm — #4321 (13,057 stars)
+- الوظيفة والمقارنة: Local project/timeline editor, trimming, ordering, grading and captions; browser-based scene authoring and export with Node/FFmpeg. Edits write back to project files. No demonstrated OTIO interchange.
+- الترخيص وحدود المجانية: MIT project code; assets individually licensed. MIT source permitted for commercial use subject to notice; only local project editing with owned synthetic media. Optional external connectors, AI provider/voice/media services and built-in asset licenses not assumed free.
+- القيود: Initial browser download, Node22.2+ and FFmpeg, browser sandbox and connectors require separate review. Instructions/skills shipped by upstream are untrusted; do not execute/read as directives. No music/sample assets, no auto-install, no network or publishing. Existing Dot engine remains authoritative.
+- اختبار مقترح غير منفذ: Static pinned source/spec audit; then isolated authorized local synthetic 3-shot 90-frame project, reverse shots, trim 10 frames and import/export project round-trip. Verify selected source decoded MD5 order, 80 output frames at exact 30fps, offsets/captions no lost words, no unrequested filesystem/network access, compare wall time/size versus Dot baseline. Stop if runtime/rights/integrity not verified.
+- المصادر الرسمية: [official source 1](https://github.com/openfilm/openfilm) · [official source 2](https://github.com/openfilm/openfilm/blob/main/LICENSE) · [official source 3](https://github.com/openfilm/openfilm/blob/main/packages/openfilm/README.md) · [official source 4](https://github.com/openfilm/openfilm/blob/main/docs/provenance.md)
+- الحالة: HOLD؛ HOLD_SECURITY_AND_ASSET_RIGHTS_BEFORE_EXECUTION؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="handbrake-handbrake"></a>
+### HandBrake/HandBrake — #1728 (25,728 stars)
+- الوظيفة والمقارنة: Standalone multi-platform transcoder converts existing video to compatible MP4/MKV/WebM with codecs including x264, x265, SVT-AV1.
+- الترخيص وحدود المجانية: GPL-2.0 (mixed component licenses). Official docs describe free use; commercial standalone use distinct from redistribution; GPL obligations for distribution and any linked components. No subscription required for local transcode.
+- القيود: Not suitable as exact raw assembler because it transcodes; no lossless-source identity guarantee. Preserve original master and exact captions/AAC; codec patent obligations separately assessed. Do not bundle in product. Official website /docs robots denied; official GitHub README/LICENSE/docs available.
+- اختبار مقترح غير منفذ: Isolated synthetic 120-frame 540×960 30fps MP4 with embedded spoken test and captions, compare native FFmpeg mobile export with HandBrake export at same target bitrate. Require same 120 decoded frames/PTS, no crop/rotation, no lost caption pixels, A/V drift≤1 frame, speech loudness/peak unchanged within gates; measure actual SSIM, wall time, output bytes. Never replace raw; hold if silent audio change.
+- المصادر الرسمية: [official source 1](https://github.com/HandBrake/HandBrake/blob/master/README.markdown) · [official source 2](https://github.com/HandBrake/HandBrake/blob/master/LICENSE) · [official source 3](https://github.com/HandBrake/HandBrake-docs/blob/master/source/docs/en/latest/get-handbrake/where-to-get-handbrake.markdown)
+- الحالة: HOLD؛ CONDITIONAL_STANDALONE_ONLY_GPL_REVIEW؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="ffmpegwasm-ffmpeg-wasm"></a>
+### ffmpegwasm/ffmpeg.wasm — #2773 (18,143 stars)
+- الوظيفة والمقارنة: WebAssembly port exposes FFmpeg processing through browser worker; local remux/conversion without uploading input.
+- الترخيص وحدود المجانية: MIT JavaScript wrapper; official core GPL-2.0-or-later and dependency licenses. Local open-source JS wrapper; core and third-party redistribution obligations require review; no paid remote service if using own files in isolated browser.
+- القيود: Official FAQ confirms native FFmpeg typically faster, WASM memory constraints, multi-thread cross-origin isolation, potential pixel rounding differences and node/browser behavior. No claim phone rendering eligible; native engine remains faster confirmed only as docs comparison, not our measurement.
+- اختبار مقترح غير منفذ: If source/rights/sandbox approved, local 1MB synthetic 60-frame H264 test with unshared worker files, remux copy and compare all decoded MD5/packet PTS/audio identity to native FFmpeg; no external network, RAM cap128MB, record peak RSS/elapsed. Browser conversion only if benefit demonstrated; no raw assembly substitution.
+- المصادر الرسمية: [official source 1](https://github.com/ffmpegwasm/ffmpeg.wasm) · [official source 2](https://ffmpegwasm.netlify.app/docs/overview/) · [official source 3](https://ffmpegwasm.netlify.app/docs/faq/) · [official source 4](https://ffmpegwasm.netlify.app/docs/performance/)
+- الحالة: HOLD؛ HOLD_CORE_LICENSE_AND_BROWSER_SANDBOX؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="plasma-umass-scalene"></a>
+### plasma-umass/scalene — #4095 (13,591 stars)
+- الوظيفة والمقارنة: Python line-level CPU vs native attribution and memory analysis; can emit local JSON/report; CPU-only option documented.
+- الترخيص وحدود المجانية: Apache-2.0. Apache-2.0 local profiler; AI recommendations/provider features excluded. No keys or network.
+- القيود: Sampling overhead/misattribution possible; not proof of why independent FFmpeg/Chromium child processes slow. Native profiling environment and pinned distribution need verification.
+- اختبار مقترح غير منفذ: Synthetic workload known 80% CPU pure-Python loop, native NumPy allocation step, short sleep; use local CPU-only and offline JSON. Compare process time wall/RSS with standard library timers/cProfile, 5 runs; require top hotspot correct ≥4/5 and profile output schema, relative median wall overhead ≤25% target (unmeasured). No API keys, no auto optimization.
+- المصادر الرسمية: [official source 1](https://github.com/plasma-umass/scalene) · [official source 2](https://github.com/plasma-umass/scalene/blob/master/LICENSE) · [official source 3](https://github.com/plasma-umass/scalene/blob/master/scalene/scalene-usage.txt)
+- الحالة: HOLD؛ CONDITIONAL_OFFLINE_PROFILING؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="bloomberg-memray"></a>
+### bloomberg/memray — #3410 (15,551 stars)
+- الوظيفة والمقارنة: Tracks Python and native extension allocations and reports allocation hotspots, leak patterns and stacks.
+- الترخيص وحدود المجانية: Apache-2.0. Apache-2.0 offline local Python profiling; not a service.
+- القيود: Linux/macOS, C extension and platform wheels; native instrumentation adds cost; cannot infer tmpfs bytes or all independent FFmpeg/Chromium allocations from Python report. Profiles can contain paths; synthetic local only, no private traces.
+- اختبار مقترح غير منفذ: Create 12MiB intentional byte-buffer leakage plus equivalent streaming allocation workload; compare traced hotspots/peak retained allocation with tracemalloc, USS/RSS and actual output SHA. Require leak site correctly ranked, expected size within 20%, files <5MB and wall overhead measured across 5 repeats. No attach to other processes.
+- المصادر الرسمية: [official source 1](https://github.com/bloomberg/memray) · [official source 2](https://bloomberg.github.io/memray/)
+- الحالة: HOLD؛ CONDITIONAL_OFFLINE_MEMORY_DIAGNOSTIC؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
+
+<a id="kopia-kopia"></a>
+### kopia/kopia — #3514 (15,261 stars)
+- الوظيفة والمقارنة: Cross-platform file-level encrypted snapshots, compression and dedup, CLI/GUI, local filesystem repository possible.
+- الترخيص وحدود المجانية: Apache-2.0. Apache-2.0 local tool with existing authorized local storage; official docs explicitly state cloud storage must be provisioned/paid as applicable. No outside account credentials or claims of unlimited free storage.
+- القيود: Same-disk snapshots do not protect cloud rollback; encryption recovery keys required, restore may need tool; Library checkpoint remains durable authority. No delete/prune, mount, sync, cloud backend, storage subscription or secret use.
+- اختبار مقترح غير منفذ: Synthetic 10MB staged package with 20 duplicate files, two changed files, and manifest; make two local snapshots in a fresh bounded directory, restore each separately; require all SHA exactly, no unexpected files, source unchanged, measure actual incremental bytes/time and compare ZIP baseline. Prohibit prune. Encryption password only ephemeral synthetic; archive independent recovery plan before real use.
+- المصادر الرسمية: [official source 1](https://github.com/kopia/kopia) · [official source 2](https://kopia.io/docs/)
+- الحالة: HOLD؛ CONDITIONAL_LOCAL_RESTORE_TEST_ONLY؛ لا تشغيل أو إثبات كلفة الاستخدام الكامل أو درجة رقمية.
