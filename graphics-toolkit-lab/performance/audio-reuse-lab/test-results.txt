@@ -1,0 +1,17 @@
+test_absolute_clock_mismatch (test_audio_reuse.TestAudioReuse.test_absolute_clock_mismatch) ... ok
+test_bad_packet_gap_and_unsupported_container (test_audio_reuse.TestAudioReuse.test_bad_packet_gap_and_unsupported_container) ... ok
+test_bad_path_link_and_original_pin_refused (test_audio_reuse.TestAudioReuse.test_bad_path_link_and_original_pin_refused) ... ok
+test_bad_side_data_missing_hash_and_extra_audio (test_audio_reuse.TestAudioReuse.test_bad_side_data_missing_hash_and_extra_audio) ... ok
+test_codec_extradata_and_padding_mismatch (test_audio_reuse.TestAudioReuse.test_codec_extradata_and_padding_mismatch) ... ok
+test_exact_identity (test_audio_reuse.TestAudioReuse.test_exact_identity) ... ok
+test_fixed_enum_and_no_arbitrary_args (test_audio_reuse.TestAudioReuse.test_fixed_enum_and_no_arbitrary_args) ... ok
+test_gap_and_missing_start_end_fail_closed (test_audio_reuse.TestAudioReuse.test_gap_and_missing_start_end_fail_closed) ... ok
+test_missing_or_different_pcm_remains_hold (test_audio_reuse.TestAudioReuse.test_missing_or_different_pcm_remains_hold) ... ok
+test_owned_copy_path_and_fixed_vectors (test_audio_reuse.TestAudioReuse.test_owned_copy_path_and_fixed_vectors) ... ok
+test_packet_hash_and_size_mismatch (test_audio_reuse.TestAudioReuse.test_packet_hash_and_size_mismatch) ... ok
+test_skip_discard_mismatch (test_audio_reuse.TestAudioReuse.test_skip_discard_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK

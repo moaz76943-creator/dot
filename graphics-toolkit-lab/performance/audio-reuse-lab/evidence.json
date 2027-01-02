@@ -1,0 +1,178 @@
+{
+  "checks": {
+    "absolute_packet_pts_dts_duration": true,
+    "absolute_stream_clock": true,
+    "codec_and_extradata": true,
+    "decoded_pcm_exact": true,
+    "packet_flags_and_skip_discard": true,
+    "packet_inventory_and_payloads": true,
+    "stream_padding_fields": true
+  },
+  "copy_attempts": 1,
+  "copy_audio": {
+    "count": 1317,
+    "first_packet": {
+      "dts": -1024,
+      "duration": 1024,
+      "flags": "KD_",
+      "pts": -1024,
+      "sha256": "0e39567e6a376229ff5d7ab6d9b88896f6eca01bf0a44738d280dd7104aef4a5",
+      "size": 432,
+      "skip": [
+        1024,
+        0,
+        0,
+        0
+      ]
+    },
+    "last_packet": {
+      "dts": 1346560,
+      "duration": 608,
+      "flags": "K__",
+      "pts": 1346560,
+      "sha256": "8a487dc722403a9dffef435b459f5afa999401a7623878ad7ab41eeb8ea0609b",
+      "size": 6,
+      "skip": []
+    },
+    "packet_clock_sha256_sequence": "d546d622db4a4f6e7b5e076a0af2f154eaf48c71d31411dcfd2f035eb5ad6400",
+    "packet_end_pts": 1347168,
+    "packet_full_sha256_sequence": "0c1814edffc87e3676b2910e8704be1f29593fc5a56cb6178d5ba713f8349f66",
+    "packet_payload_sha256_sequence": "84ed5c0acbc8782cfd47ee163226b0506721706b4367f8a6e515935d31c5cca5",
+    "packet_side_data_sha256_sequence": "a71a2ca0168eed59d78a5e9f0ff0ee9036a75a53bebb8e34cab1fd7eaf610dbf",
+    "packet_start_pts": -1024,
+    "signature": {
+      "channel_layout": "stereo",
+      "channels": 2,
+      "codec_name": "aac",
+      "codec_tag_string": "mp4a",
+      "extradata_hash": "b3108813350006ef07740046fab14af9c374938867d16db02fe1a8baa5e72f10",
+      "extradata_size": 5,
+      "profile": "LC",
+      "sample_fmt": "fltp",
+      "sample_rate": 48000,
+      "time_base": "1/48000"
+    },
+    "skip_entries": [
+      {
+        "discard_padding": 0,
+        "discard_reason": 0,
+        "index": 0,
+        "skip_reason": 0,
+        "skip_samples": 1024
+      }
+    ],
+    "stream_duration_ts": 1347168,
+    "stream_end_pts": 1347168,
+    "stream_padding": {
+      "initial_padding": 0,
+      "seek_preroll": null,
+      "trailing_padding": null
+    },
+    "stream_start_pts": 0
+  },
+  "copy_bytes": 677140,
+  "copy_pcm": {
+    "bytes": 10780672,
+    "channels": 2,
+    "format": "f32le",
+    "sample_rate": 48000,
+    "samples_per_channel": 1347584,
+    "sha256": "4a98cc2d8859e6e11065d40d4a94bfab1177573aafb861bef8b90cb19245dd44"
+  },
+  "copy_retained": false,
+  "copy_sha256": "13194c32371d87955158e210a45cdbc7108e0376bf16492be3786ecf37f5ba54",
+  "copy_unchanged_during_checks": true,
+  "elapsed_seconds": 0.9059161269979086,
+  "limitations": [
+    "FFmpeg demuxed clock with edit lists applied; raw container edit-list atom equivalence not proven.",
+    "Absent initial/trailing padding is UNKNOWN, not evidence of absence; observed skip/discard compared.",
+    "PCM identity applies to pinned decoder and f32le output only; no complete A/V sync, loudness, or publication QA."
+  ],
+  "production_ready": false,
+  "publish": false,
+  "release_approved": false,
+  "scope": "EXACT_EXISTING_PRIVATE_AAC_COPY_ONLY",
+  "source_audio": {
+    "count": 1317,
+    "first_packet": {
+      "dts": -1024,
+      "duration": 1024,
+      "flags": "KD_",
+      "pts": -1024,
+      "sha256": "0e39567e6a376229ff5d7ab6d9b88896f6eca01bf0a44738d280dd7104aef4a5",
+      "size": 432,
+      "skip": [
+        1024,
+        0,
+        0,
+        0
+      ]
+    },
+    "last_packet": {
+      "dts": 1346560,
+      "duration": 608,
+      "flags": "K__",
+      "pts": 1346560,
+      "sha256": "8a487dc722403a9dffef435b459f5afa999401a7623878ad7ab41eeb8ea0609b",
+      "size": 6,
+      "skip": []
+    },
+    "packet_clock_sha256_sequence": "d546d622db4a4f6e7b5e076a0af2f154eaf48c71d31411dcfd2f035eb5ad6400",
+    "packet_end_pts": 1347168,
+    "packet_full_sha256_sequence": "0c1814edffc87e3676b2910e8704be1f29593fc5a56cb6178d5ba713f8349f66",
+    "packet_payload_sha256_sequence": "84ed5c0acbc8782cfd47ee163226b0506721706b4367f8a6e515935d31c5cca5",
+    "packet_side_data_sha256_sequence": "a71a2ca0168eed59d78a5e9f0ff0ee9036a75a53bebb8e34cab1fd7eaf610dbf",
+    "packet_start_pts": -1024,
+    "signature": {
+      "channel_layout": "stereo",
+      "channels": 2,
+      "codec_name": "aac",
+      "codec_tag_string": "mp4a",
+      "extradata_hash": "b3108813350006ef07740046fab14af9c374938867d16db02fe1a8baa5e72f10",
+      "extradata_size": 5,
+      "profile": "LC",
+      "sample_fmt": "fltp",
+      "sample_rate": 48000,
+      "time_base": "1/48000"
+    },
+    "skip_entries": [
+      {
+        "discard_padding": 0,
+        "discard_reason": 0,
+        "index": 0,
+        "skip_reason": 0,
+        "skip_samples": 1024
+      }
+    ],
+    "stream_duration_ts": 1347168,
+    "stream_end_pts": 1347168,
+    "stream_padding": {
+      "initial_padding": 0,
+      "seek_preroll": null,
+      "trailing_padding": null
+    },
+    "stream_start_pts": 0
+  },
+  "source_bytes": 7918967,
+  "source_pcm": {
+    "bytes": 10780672,
+    "channels": 2,
+    "format": "f32le",
+    "sample_rate": 48000,
+    "samples_per_channel": 1347584,
+    "sha256": "4a98cc2d8859e6e11065d40d4a94bfab1177573aafb861bef8b90cb19245dd44"
+  },
+  "source_sha256": "cd6a129f1935e2068d15c09ffc4b61f0209c8d64995f305dfe6613da73b778df",
+  "source_unchanged": true,
+  "status": "PASS_OBSERVED_AUDIO_IDENTITY",
+  "timings_seconds": {
+    "copy_only": 0.10865799900057027,
+    "copy_probe": 0.14647015900118276,
+    "decoded_pcm_both": 0.4240567529996042,
+    "source_probe": 0.20049721199757187
+  },
+  "tool_sha256": {
+    "ffmpeg": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+    "ffprobe": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1"
+  }
+}

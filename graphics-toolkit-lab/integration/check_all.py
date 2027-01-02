@@ -287,6 +287,22 @@ CHECKS = (
           ("d24ceedc46b7683b354b3d83d37b74d7208d7d84876988ca38a96e4a7e1f16be",
            "8cf5c7eda4dba1d6e212e9769d641a9576f6af19825fab226597078d6425f793"),
           ("README.md","evidence.json"), integrity=True),
+    Check("historical-v18-clean-proof-digest", "integration/release-clean-proof", "digest",
+          ("8c1a5319787327484c8ff35a4bb31b0444acaa8f4903398e7bcd27e5a32be6ac",),
+          ("0969829-proof.json",), integrity=True),
+    Check("audio-reuse-source-evidence-digest", "performance/audio-reuse-lab", "digest",
+          ("6eca483cc19cbc6c83f3f5cbafb01e7e6523b7344be2654b76083c0a9e0d6300",
+           "1e074a71d42bb16d0212f85f5aaaefb70b4de493d1484c02f87026bf467c5c4f",
+           "5844e51d1242a58c9267b11a27e800453412a20db4d05f4edd73d4ed8bdc1a11",
+           "fa42cbce226cc83b846799e2401189f62294d470e16a6439f60dc9a788d55d1b",
+           "8c25d58550edf7af00005a9bf57fc344caf878ea656c51e00a291e17f3c1c464",),
+          ("README.md", "audio_reuse.py", "evidence.json", "test-results.txt", "test_audio_reuse.py",), integrity=True),
+    Check("partial-repair-historical-proof-digest", "integration/partial-repair-proof", "digest",
+          ("e222e403a802cefbe469a0fa8e375c5487ee16038941076cb95911ea19614dba",
+           "e89668795e4bc165d87dd565a94802427e8c76a7694b34c6b2966755c9ee07d2",
+           "76a192691185b42ae2027e0719ff7558511615f4c10643a8e5299c38c4cd7974",
+           "eac45fceaab88fa992a24cf258de6266a01860ec3b960db52abc9c8d3f52bdfb",),
+          ("README.md", "historical-review.md", "raw-split-feasibility.json", "final-split-feasibility.json",), integrity=True),
     Check("vendor-negative", "vendor", "python", ("-m","unittest","-v","test_verify_vendor"),
           ("verify_vendor.py","test_verify_vendor.py","tools_manifest.json")),
     Check("upstream-negative", "upstream-audit", "python", ("-m","unittest","-v","test_verify_upstream"),
@@ -388,6 +404,8 @@ CHECKS = (
     Check("window-wipe-math", "core/window-wipe-lab", "node", ("--test","wipe.test.mjs"), ("wipe.mjs","wipe.test.mjs")),
     Check("host-resource-synthetic", "integration/host-resource-lab", "python",
           ("-m","unittest","-v","test_host_sample"), ("host_sample.py","test_host_sample.py"), isolated=True),
+    Check("audio-reuse-synthetic", "performance/audio-reuse-lab", "python",
+          ("-m","unittest","-v","test_audio_reuse"), ("audio_reuse.py","test_audio_reuse.py"), isolated=True),
     Check("release-preflight", "integration/release-preflight", "python",
           ("-m","unittest","-v","test_release_preflight"),
           ("release_preflight.py","audit_clean.py","test_release_preflight.py")),
@@ -459,7 +477,9 @@ PROTECTED_PRIOR = GENERATED_EVIDENCE + NATIVE_EVIDENCE + (
     "integration/check-all-v16-result.json","integration/check-all-v16-native-result.json",
     "integration/release-clean-proof/0a0e924-proof.json",
     "integration/check-all-v17-result.json","integration/check-all-v17-native-result.json",
-    "integration/release-clean-proof/bf702a6-proof.json")
+    "integration/release-clean-proof/bf702a6-proof.json",
+    "integration/check-all-v18-result.json","integration/check-all-v18-native-result.json",
+    "integration/release-clean-proof/0969829-proof.json")
 
 
 def digest(path):

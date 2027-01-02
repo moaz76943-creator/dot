@@ -1,0 +1,38 @@
+{
+  "source_sha": "cd6a129f1935e2068d15c09ffc4b61f0209c8d64995f305dfe6613da73b778df",
+  "source_frame_count": 842,
+  "scope": "Final captioned video stream-copy feasibility only; no replacement render.",
+  "final-prefix-180": {
+    "selected_range": [
+      0,
+      180
+    ],
+    "actual_frames": 180,
+    "exact_expected_frames": true,
+    "byte_sha": "5dd65afe244dda12b04c3717680c8691e398a87e82ab51a1192a99a78f207c1a",
+    "spec": {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1"
+    }
+  },
+  "final-suffix-573": {
+    "selected_range": [
+      573,
+      842
+    ],
+    "actual_frames": 269,
+    "exact_expected_frames": true,
+    "byte_sha": "5cc5ffe1f4e3a65cad2c3ddddd8cbc9615bad8a6e1d2ff780a3f7aa9c0102694",
+    "spec": {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1"
+    }
+  },
+  "original_aac_adts_sha256": "76fe45e2990bfed42698a6f0bb73bcb746daf6a2b85afa9fc78c1bd7b187cd85"
+}

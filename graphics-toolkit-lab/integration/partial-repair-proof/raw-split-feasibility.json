@@ -1,0 +1,53 @@
+{
+  "source_sha": "f2c1a71f5ab74cdb6c6093959a850a0cb4bc52deb7fb6ff960136e685c95e2bb",
+  "source_frame_count": 842,
+  "scope": "Stream-copy feasibility only; no replacement render.",
+  "prefix-180": {
+    "selected_range": [
+      0,
+      180
+    ],
+    "actual_frames": 180,
+    "exact_expected_frames": true,
+    "byte_sha": "bb1d20de56e56c18ad71ad0788ef003272b0a586cdeb2a10dbdbd13d2220b451",
+    "spec": {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1"
+    }
+  },
+  "suffix-573": {
+    "selected_range": [
+      573,
+      842
+    ],
+    "actual_frames": 269,
+    "exact_expected_frames": true,
+    "byte_sha": "02d4df6d74b1efad696ad81c445f94235572e7c9ff033771624c38904f7b3835",
+    "spec": {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1"
+    }
+  },
+  "prefix-75": {
+    "selected_range": [
+      0,
+      75
+    ],
+    "actual_frames": 75,
+    "exact_expected_frames": true,
+    "byte_sha": "f3a44b0f873bb577e063e353efd132d6f9a578c47a9d0d7667d8ea3b1582340e",
+    "spec": {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1"
+    }
+  }
+}
